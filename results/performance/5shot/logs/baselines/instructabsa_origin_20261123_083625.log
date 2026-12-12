@@ -1,0 +1,46 @@
+TF32 kernels enabled.
+cuDNN benchmark enabled.
+Family: instructabsa | Domain: res | Iteration: 0 | Training samples: 122
+Batch config: micro_bs=8 x accum=1 = effective_bs=8 | steps/epoch=16 | total_steps=320
+Resume state not found: res_all5_origin_mix_sft_iter0_seed123_train_state.bin; starting a fresh run.
+${AUTODL_TMP}/DS2-ABSA-main/utils/seq2seq_train.py:231: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=use_bf16, dtype=torch.bfloat16):
+Passing a tuple of `past_key_values` is deprecated and will be removed in Transformers v4.48.0. You should pass an instance of `EncoderDecoderCache` instead, e.g. `past_key_values=EncoderDecoderCache.from_legacy_cache(past_key_values)`.
+Epoch: [1][0/16] Elapsed 0m 1s (remain 0m 22s) Loss: 0.9232 Grad: 10.7126 LR: 0.00009969
+Epoch: [1][15/16] Elapsed 0m 7s (remain 0m 0s) Loss: 0.5259 Grad: 6.7792 LR: 0.00009500
+Training state saved: res_all5_origin_mix_sft_iter0_seed123_train_state.bin (next epoch 2)
+Epoch 1 - Train loss: 0.673559
+Epoch 1 - Val  Precision: 0.539957 Recall: 0.349162 F1: 0.424088
+Epoch 1 - Test Precision: 0.643782 Recall: 0.439434 F1: 0.522333
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all5_origin_mix_sft_iter0_seed123.jsonl
+Best checkpoint: res_all5_origin_mix_sft_iter0_seed123_best.bin
+Training state saved: res_all5_origin_mix_sft_iter0_seed123_train_state.bin (next epoch 2)
+Epoch: [2][0/16] Elapsed 0m 1s (remain 0m 10s) Loss: 0.2259 Grad: 2.8957 LR: 0.00009469
+Epoch: [2][15/16] Elapsed 0m 6s (remain 0m 0s) Loss: 0.1332 Grad: 3.0531 LR: 0.00009000
+Training state saved: res_all5_origin_mix_sft_iter0_seed123_train_state.bin (next epoch 3)
+Epoch 2 - Train loss: 0.276643
+Epoch 2 - Val  Precision: 0.555874 Recall: 0.541899 F1: 0.548798
+Epoch 2 - Test Precision: 0.637694 Recall: 0.655172 F1: 0.646315
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all5_origin_mix_sft_iter0_seed123.jsonl
+Best checkpoint: res_all5_origin_mix_sft_iter0_seed123_best.bin
+Training state saved: res_all5_origin_mix_sft_iter0_seed123_train_state.bin (next epoch 3)
+Epoch: [3][0/16] Elapsed 0m 1s (remain 0m 8s) Loss: 0.1179 Grad: 2.1990 LR: 0.00008969
+Epoch: [3][15/16] Elapsed 0m 6s (remain 0m 0s) Loss: 0.3910 Grad: 4.5239 LR: 0.00008500
+Training state saved: res_all5_origin_mix_sft_iter0_seed123_train_state.bin (next epoch 4)
+Epoch 3 - Train loss: 0.152874
+Epoch 3 - Val  Precision: 0.627512 Recall: 0.567039 F1: 0.595745
+Epoch 3 - Test Precision: 0.695857 Recall: 0.653404 F1: 0.673963
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all5_origin_mix_sft_iter0_seed123.jsonl
+Best checkpoint: res_all5_origin_mix_sft_iter0_seed123_best.bin
+Training state saved: res_all5_origin_mix_sft_iter0_seed123_train_state.bin (next epoch 4)
+Epoch: [4][0/16] Elapsed 0m 1s (remain 0m 8s) Loss: 0.1320 Grad: 2.4906 LR: 0.00008469
+Epoch: [4][15/16] Elapsed 0m 6s (remain 0m 0s) Loss: 0.0107 Grad: 0.6135 LR: 0.00008000
+Training state saved: res_all5_origin_mix_sft_iter0_seed123_train_state.bin (next epoch 5)
+Epoch 4 - Train loss: 0.087004
+Epoch 4 - Val  Precision: 0.623762 Recall: 0.527933 F1: 0.571861
+Epoch 4 - Test Precision: 0.715423 Recall: 0.635721 F1: 0.673221
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all5_origin_mix_sft_iter0_seed123.jsonl
+Training state saved: res_all5_origin_mix_sft_iter0_seed123_train_state.bin (next epoch 5)
+Epoch: [5][0/16] Elapsed 0m 1s (remain 0m 8s) Loss: 0.0597 Grad: 2.4387 LR: 0.00007969
+Epoch: [5][15/16] Elapsed 0m 6s (remain 0m 0s) Loss: 0.0188 Grad: 1.0105 LR: 0.00007500
+Training state saved: res_all5_origin_mix_sft_iter0_seed123_train_state.bin (next epoch 6)

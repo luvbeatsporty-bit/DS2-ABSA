@@ -1,0 +1,146 @@
+Family: tagbert | Domain: res | Iteration: 0 | Training samples: 219
+Epoch: [1][0/28] Elapsed 0m 1s (remain 0m 32s) Loss: 42.3167 Grad: 167.4322 LR: 0.00004991
+Epoch: [1][27/28] Elapsed 0m 7s (remain 0m 0s) Loss: 9.4895 Grad: 72.8194 LR: 0.00004750
+Epoch 1 - Train loss: 14.404608
+Epoch 1 - Val  loss: 6.584033 Precision: 0.233291 Recall: 0.265043 F1: 0.248156
+Epoch 1 - Test loss: 8.587494 Precision: 0.245539 Recall: 0.307143 F1: 0.272908
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl
+Best checkpoint: res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5_best.bin
+[resume] full training state saved through epoch 1
+Epoch: [2][0/28] Elapsed 0m 0s (remain 0m 13s) Loss: 7.1622 Grad: 35.2144 LR: 0.00004741
+Epoch: [2][27/28] Elapsed 0m 6s (remain 0m 0s) Loss: 4.2735 Grad: 35.2765 LR: 0.00004500
+Epoch 2 - Train loss: 5.179490
+Epoch 2 - Val  loss: 5.455802 Precision: 0.252765 Recall: 0.229226 F1: 0.240421
+Epoch 2 - Test loss: 7.157266 Precision: 0.330964 Recall: 0.291071 F1: 0.309739
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl
+[resume] full training state saved through epoch 2
+Epoch: [3][0/28] Elapsed 0m 1s (remain 0m 14s) Loss: 2.9586 Grad: 16.2719 LR: 0.00004491
+Epoch: [3][27/28] Elapsed 0m 6s (remain 0m 0s) Loss: 1.4564 Grad: 17.6890 LR: 0.00004250
+Epoch 3 - Train loss: 2.563233
+Epoch 3 - Val  loss: 6.450777 Precision: 0.214612 Recall: 0.336676 F1: 0.262131
+Epoch 3 - Test loss: 7.970898 Precision: 0.274864 Recall: 0.407143 F1: 0.328176
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl
+Best checkpoint: res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5_best.bin
+[resume] full training state saved through epoch 3
+Epoch: [4][0/28] Elapsed 0m 1s (remain 0m 14s) Loss: 1.6622 Grad: 12.5621 LR: 0.00004241
+Epoch: [4][27/28] Elapsed 0m 6s (remain 0m 0s) Loss: 0.2420 Grad: 8.7174 LR: 0.00004000
+Epoch 4 - Train loss: 0.973200
+Epoch 4 - Val  loss: 6.540268 Precision: 0.256445 Recall: 0.270774 F1: 0.263415
+Epoch 4 - Test loss: 8.203323 Precision: 0.340541 Recall: 0.337500 F1: 0.339013
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl
+Best checkpoint: res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5_best.bin
+[resume] full training state saved through epoch 4
+Epoch: [5][0/28] Elapsed 0m 0s (remain 0m 13s) Loss: 0.6135 Grad: 8.8511 LR: 0.00003991
+Epoch: [5][27/28] Elapsed 0m 6s (remain 0m 0s) Loss: 0.3908 Grad: 35.1664 LR: 0.00003750
+Epoch 5 - Train loss: 0.403256
+Epoch 5 - Val  loss: 8.350363 Precision: 0.305994 Recall: 0.416905 F1: 0.352941
+Epoch 5 - Test loss: 10.517885 Precision: 0.390397 Recall: 0.500893 F1: 0.438795
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl
+Best checkpoint: res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5_best.bin
+[resume] full training state saved through epoch 5
+Epoch: [6][0/28] Elapsed 0m 0s (remain 0m 12s) Loss: 0.3402 Grad: 9.5710 LR: 0.00003741
+Epoch: [6][27/28] Elapsed 0m 6s (remain 0m 0s) Loss: 0.0218 Grad: 0.3525 LR: 0.00003500
+Epoch 6 - Train loss: 0.074142
+Epoch 6 - Val  loss: 9.900760 Precision: 0.273917 Recall: 0.389685 F1: 0.321703
+Epoch 6 - Test loss: 12.691277 Precision: 0.345695 Recall: 0.466071 F1: 0.396958
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl
+[resume] full training state saved through epoch 6
+Epoch: [7][0/28] Elapsed 0m 0s (remain 0m 12s) Loss: 0.0943 Grad: 17.8028 LR: 0.00003491
+Epoch: [7][27/28] Elapsed 0m 6s (remain 0m 0s) Loss: 0.0089 Grad: 0.1124 LR: 0.00003250
+Epoch 7 - Train loss: 0.022555
+Epoch 7 - Val  loss: 10.817301 Precision: 0.283077 Recall: 0.395415 F1: 0.329946
+Epoch 7 - Test loss: 13.478358 Precision: 0.371429 Recall: 0.499107 F1: 0.425905
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl
+[resume] full training state saved through epoch 7
+Epoch: [8][0/28] Elapsed 0m 1s (remain 0m 14s) Loss: 0.0492 Grad: 2.8953 LR: 0.00003241
+Epoch: [8][27/28] Elapsed 0m 6s (remain 0m 0s) Loss: 0.0079 Grad: 0.1010 LR: 0.00003000
+Epoch 8 - Train loss: 0.023360
+Epoch 8 - Val  loss: 11.564128 Precision: 0.268270 Recall: 0.415473 F1: 0.326026
+Epoch 8 - Test loss: 14.298817 Precision: 0.354268 Recall: 0.518750 F1: 0.421014
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl
+[resume] full training state saved through epoch 8
+Epoch: [9][0/28] Elapsed 0m 0s (remain 0m 13s) Loss: 0.4528 Grad: 35.8174 LR: 0.00002991
+Epoch: [9][27/28] Elapsed 0m 6s (remain 0m 0s) Loss: 0.0061 Grad: 0.0750 LR: 0.00002750
+Epoch 9 - Train loss: 0.041618
+Epoch 9 - Val  loss: 11.813683 Precision: 0.274491 Recall: 0.405444 F1: 0.327357
+Epoch 9 - Test loss: 14.537225 Precision: 0.349027 Recall: 0.496429 F1: 0.409878
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl
+[resume] full training state saved through epoch 9
+Epoch: [10][0/28] Elapsed 0m 0s (remain 0m 13s) Loss: 0.0073 Grad: 0.1090 LR: 0.00002741
+Epoch: [10][27/28] Elapsed 0m 6s (remain 0m 0s) Loss: 0.0049 Grad: 0.0570 LR: 0.00002500
+Epoch 10 - Train loss: 0.005360
+Epoch 10 - Val  loss: 11.329079 Precision: 0.294372 Recall: 0.389685 F1: 0.335388
+Epoch 10 - Test loss: 14.255399 Precision: 0.383427 Recall: 0.487500 F1: 0.429245
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl
+[resume] full training state saved through epoch 10
+Epoch: [11][0/28] Elapsed 0m 0s (remain 0m 12s) Loss: 0.0056 Grad: 0.0661 LR: 0.00002491
+Epoch: [11][27/28] Elapsed 0m 6s (remain 0m 0s) Loss: 0.0048 Grad: 0.0553 LR: 0.00002250
+Epoch 11 - Train loss: 0.047426
+Epoch 11 - Val  loss: 11.680655 Precision: 0.292683 Recall: 0.395415 F1: 0.336380
+Epoch 11 - Test loss: 14.611546 Precision: 0.377488 Recall: 0.491071 F1: 0.426853
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl
+[resume] full training state saved through epoch 11
+Epoch: [12][0/28] Elapsed 0m 1s (remain 0m 17s) Loss: 0.0048 Grad: 0.0659 LR: 0.00002241
+Epoch: [12][27/28] Elapsed 0m 6s (remain 0m 0s) Loss: 0.0043 Grad: 0.0511 LR: 0.00002000
+Epoch 12 - Train loss: 0.004089
+Epoch 12 - Val  loss: 11.892720 Precision: 0.291755 Recall: 0.395415 F1: 0.335766
+Epoch 12 - Test loss: 14.816274 Precision: 0.374915 Recall: 0.491071 F1: 0.425203
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl
+[resume] full training state saved through epoch 12
+Epoch: [13][0/28] Elapsed 0m 1s (remain 0m 20s) Loss: 0.0048 Grad: 0.0549 LR: 0.00001991
+Epoch: [13][27/28] Elapsed 0m 6s (remain 0m 0s) Loss: 0.0041 Grad: 0.0448 LR: 0.00001750
+Epoch 13 - Train loss: 0.003753
+Epoch 13 - Val  loss: 12.019422 Precision: 0.294368 Recall: 0.396848 F1: 0.338011
+Epoch 13 - Test loss: 14.960667 Precision: 0.377823 Recall: 0.492857 F1: 0.427741
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl
+[resume] full training state saved through epoch 13
+Epoch: [14][0/28] Elapsed 0m 0s (remain 0m 12s) Loss: 0.0042 Grad: 0.0538 LR: 0.00001741
+Epoch: [14][27/28] Elapsed 0m 6s (remain 0m 0s) Loss: 0.0041 Grad: 0.0488 LR: 0.00001500
+Epoch 14 - Train loss: 0.003548
+Epoch 14 - Val  loss: 12.190250 Precision: 0.299046 Recall: 0.404011 F1: 0.343693
+Epoch 14 - Test loss: 15.146001 Precision: 0.379452 Recall: 0.494643 F1: 0.429457
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl
+[resume] full training state saved through epoch 14
+Epoch: [15][0/28] Elapsed 0m 0s (remain 0m 13s) Loss: 0.0040 Grad: 0.0635 LR: 0.00001491
+Epoch: [15][27/28] Elapsed 0m 6s (remain 0m 0s) Loss: 0.0037 Grad: 0.0432 LR: 0.00001250
+Epoch 15 - Train loss: 0.003329
+Epoch 15 - Val  loss: 12.322593 Precision: 0.299471 Recall: 0.405444 F1: 0.344492
+Epoch 15 - Test loss: 15.265497 Precision: 0.380658 Recall: 0.495536 F1: 0.430566
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl
+[resume] full training state saved through epoch 15
+Epoch: [16][0/28] Elapsed 0m 1s (remain 0m 14s) Loss: 0.0037 Grad: 0.0368 LR: 0.00001241
+Epoch: [16][27/28] Elapsed 0m 6s (remain 0m 0s) Loss: 0.0034 Grad: 0.0399 LR: 0.00001000
+Epoch 16 - Train loss: 0.003150
+Epoch 16 - Val  loss: 12.394468 Precision: 0.300106 Recall: 0.405444 F1: 0.344912
+Epoch 16 - Test loss: 15.341344 Precision: 0.380920 Recall: 0.495536 F1: 0.430733
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl
+[resume] full training state saved through epoch 16
+Epoch: [17][0/28] Elapsed 0m 0s (remain 0m 12s) Loss: 0.0045 Grad: 0.0722 LR: 0.00000991
+Epoch: [17][27/28] Elapsed 0m 6s (remain 0m 0s) Loss: 0.0037 Grad: 0.0433 LR: 0.00000750
+Epoch 17 - Train loss: 0.003119
+Epoch 17 - Val  loss: 12.414954 Precision: 0.300744 Recall: 0.405444 F1: 0.345333
+Epoch 17 - Test loss: 15.355245 Precision: 0.381706 Recall: 0.495536 F1: 0.431235
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl
+[resume] full training state saved through epoch 17
+Epoch: [18][0/28] Elapsed 0m 0s (remain 0m 12s) Loss: 0.0033 Grad: 0.0417 LR: 0.00000741
+Epoch: [18][27/28] Elapsed 0m 6s (remain 0m 0s) Loss: 0.0029 Grad: 0.0332 LR: 0.00000500
+Epoch 18 - Train loss: 0.002902
+Epoch 18 - Val  loss: 12.437230 Precision: 0.300640 Recall: 0.404011 F1: 0.344743
+Epoch 18 - Test loss: 15.379220 Precision: 0.382393 Recall: 0.496429 F1: 0.432012
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl
+[resume] full training state saved through epoch 18
+Epoch: [19][0/28] Elapsed 0m 1s (remain 0m 17s) Loss: 0.0031 Grad: 0.0388 LR: 0.00000491
+Epoch: [19][27/28] Elapsed 0m 6s (remain 0m 0s) Loss: 0.0032 Grad: 0.0381 LR: 0.00000250
+Epoch 19 - Train loss: 0.002884
+Epoch 19 - Val  loss: 12.475021 Precision: 0.301706 Recall: 0.405444 F1: 0.345966
+Epoch 19 - Test loss: 15.418316 Precision: 0.383345 Recall: 0.497321 F1: 0.432958
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl
+[resume] full training state saved through epoch 19
+Epoch: [20][0/28] Elapsed 0m 1s (remain 0m 20s) Loss: 0.0030 Grad: 0.0480 LR: 0.00000241
+Epoch: [20][27/28] Elapsed 0m 6s (remain 0m 0s) Loss: 0.0032 Grad: 0.0373 LR: 0.00000000
+Epoch 20 - Train loss: 0.002867
+Epoch 20 - Val  loss: 12.484114 Precision: 0.301706 Recall: 0.405444 F1: 0.345966
+Epoch 20 - Test loss: 15.427688 Precision: 0.383345 Recall: 0.497321 F1: 0.432958
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl
+[resume] full training state saved through epoch 20
+Best Val F1: 0.352941 | Paired Test F1: 0.438795 | Checkpoint: res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5_best.bin

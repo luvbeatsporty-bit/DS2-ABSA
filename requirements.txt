@@ -1,0 +1,21 @@
+# DS²-ABSA 研究代码依赖
+# 分类：核心(C) / 标签精炼(L) / 评估(E) / 可选(O)
+# 注：MELM 基线源码已从公开仓库隔离，其专用依赖 tqdm 见 MELM 复现说明（docs/references/README.md）。
+# 说明：版本约束沿用原项目，未做升级；Demo 依赖单独见 demo/Restaurant-Insight/backend/requirements.txt
+
+# 核心：模型与训练（train_*/infer_*.py, model/, utils/）
+torch>=1.13.0,<3.0                 # C 模型/训练
+transformers>=4.28.0,<5.0          # C BERT/Seq2Seq
+sentencepiece>=0.1.99,<1.0         # C tokenizer
+pytorch-crf==0.7.2                 # C TAG-BERT CRF（import 名 torchcrf）
+numpy>=1.24.0,<2.0                 # C 数值基础
+pandas>=1.5.0,<3.0                 # C 数据处理
+
+# 标签精炼（postprocess/label_refine.py）
+fuzzywuzzy==0.18.0                 # L 模糊匹配 process.extractOne
+python-Levenshtein>=0.23.0,<1.0    # O fuzzywuzzy 加速后端（无它则回退 difflib，建议保留）
+editdistance>=0.6.0,<1.0           # L 编辑距离
+
+# 评估与数据预处理（utils/evaluation.py, utils_prompt/, postprocess/）
+nltk>=3.8.0,<4.0                   # E 评估辅助
+spacy>=3.5.0,<4.0                  # E 实例驱动 tokenization

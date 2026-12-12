@@ -1,0 +1,40 @@
+TF32 kernels enabled.
+cuDNN benchmark enabled.
+Family: instructabsa | Domain: res | Iteration: 0 | Training samples: 229
+Batch config: micro_bs=8 x accum=1 = effective_bs=8 | steps/epoch=29 | total_steps=580
+${AUTODL_TMP}/DS2-ABSA-main/utils/seq2seq_train.py:243: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=use_bf16, dtype=torch.bfloat16):
+Passing a tuple of `past_key_values` is deprecated and will be removed in Transformers v4.48.0. You should pass an instance of `EncoderDecoderCache` instead, e.g. `past_key_values=EncoderDecoderCache.from_legacy_cache(past_key_values)`.
+Epoch: [1][0/29] Elapsed 0m 1s (remain 0m 38s) Loss: 1.2975 Grad: 9.9724 LR: 0.00009983
+Epoch: [1][20/29] Elapsed 0m 8s (remain 0m 3s) Loss: 0.1759 Grad: 2.1848 LR: 0.00009638
+Epoch: [1][28/29] Elapsed 0m 11s (remain 0m 0s) Loss: 0.1437 Grad: 2.3723 LR: 0.00009500
+Training state saved: res_all2_melmv3_key_iter0_seed123_train_state.bin (next epoch 2)
+Traceback (most recent call last):
+  File "${AUTODL_TMP}/DS2-ABSA-main/train_instructabsa.py", line 5, in <module>
+    run("instructabsa")
+  File "${AUTODL_TMP}/DS2-ABSA-main/utils/seq2seq_train.py", line 678, in run
+    if not evaluate_and_record(epoch, loss):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "${AUTODL_TMP}/DS2-ABSA-main/utils/seq2seq_train.py", line 567, in evaluate_and_record
+    val_frame = evaluate(
+                ^^^^^^^^^
+  File "${AUTODL_TMP}/DS2-ABSA-main/utils/seq2seq_train.py", line 321, in evaluate
+    return pd.DataFrame(rows, columns=["ID", "sentence", "labels", "preds"])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "${CONDA_PREFIX}/lib/python3.12/site-packages/pandas/core/frame.py", line 850, in __init__
+    columns = ensure_index(columns)
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "${CONDA_PREFIX}/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 7647, in ensure_index
+    return Index(index_like, copy=copy, tupleize_cols=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "${CONDA_PREFIX}/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 565, in __new__
+    arr = sanitize_array(data, None, dtype=dtype, copy=copy)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "${CONDA_PREFIX}/lib/python3.12/site-packages/pandas/core/construction.py", line 654, in sanitize_array
+    subarr = maybe_convert_platform(data)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "${CONDA_PREFIX}/lib/python3.12/site-packages/pandas/core/dtypes/cast.py", line 138, in maybe_convert_platform
+    arr = lib.maybe_convert_objects(arr)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "lib.pyx", line 2538, in pandas._libs.lib.maybe_convert_objects
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray

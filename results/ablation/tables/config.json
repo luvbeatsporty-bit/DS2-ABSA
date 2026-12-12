@@ -1,0 +1,27 @@
+{
+  "variants": [
+    "full",
+    "no-key",
+    "no-instance",
+    "no-normalization",
+    "no-noise"
+  ],
+  "domains": [
+    "res"
+  ],
+  "shots": [
+    2
+  ],
+  "seeds": [
+    123,
+    42,
+    2025
+  ],
+  "iterations": 1,
+  "device": "cuda:0",
+  "bf16": false,
+  "synthetic_batch_size": 32,
+  "eval_batch_size": 16,
+  "model_path": "${AUTODL_TMP}/ds2-ablation-iter1-2b8d8bcb/DS2-ABSA-main/.models/t5-base",
+  "num_workers": 0
+}

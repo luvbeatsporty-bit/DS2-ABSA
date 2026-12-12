@@ -1,0 +1,26 @@
+TF32 kernels enabled.
+cuDNN benchmark enabled.
+Family: instructabsa | Domain: lap | Iteration: 0 | Training samples: 20000
+Batch config: micro_bs=8 x accum=3 = effective_bs=24 | steps/epoch=834 | total_steps=4170
+${AUTODL_TMP}/DS2-ABSA-main/utils/seq2seq_train.py:243: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=use_bf16, dtype=torch.bfloat16):
+Passing a tuple of `past_key_values` is deprecated and will be removed in Transformers v4.48.0. You should pass an instance of `EncoderDecoderCache` instead, e.g. `past_key_values=EncoderDecoderCache.from_legacy_cache(past_key_values)`.
+Epoch: [1][0/2500] Elapsed 0m 2s (remain 66m 59s) Loss: 0.9447 Grad: 0.0000 LR: 0.00002000
+Epoch: [1][30/2500] Elapsed 0m 11s (remain 15m 8s) Loss: 0.3973 Grad: 0.0000 LR: 0.00001995
+Epoch: [1][60/2500] Elapsed 0m 21s (remain 13m 59s) Loss: 0.6009 Grad: 0.0000 LR: 0.00001990
+Epoch: [1][90/2500] Elapsed 0m 31s (remain 13m 38s) Loss: 0.2913 Grad: 0.0000 LR: 0.00001986
+Epoch: [1][120/2500] Elapsed 0m 40s (remain 13m 15s) Loss: 0.5258 Grad: 0.0000 LR: 0.00001981
+Epoch: [1][150/2500] Elapsed 0m 50s (remain 13m 0s) Loss: 0.1529 Grad: 0.0000 LR: 0.00001976
+Epoch: [1][180/2500] Elapsed 1m 0s (remain 12m 50s) Loss: 0.2813 Grad: 0.0000 LR: 0.00001971
+Epoch: [1][210/2500] Elapsed 1m 10s (remain 12m 36s) Loss: 0.5080 Grad: 0.0000 LR: 0.00001966
+Epoch: [1][240/2500] Elapsed 1m 20s (remain 12m 26s) Loss: 0.4304 Grad: 0.0000 LR: 0.00001962
+Epoch: [1][270/2500] Elapsed 1m 29s (remain 12m 15s) Loss: 0.3935 Grad: 0.0000 LR: 0.00001957
+Epoch: [1][300/2500] Elapsed 1m 39s (remain 12m 2s) Loss: 0.3554 Grad: 0.0000 LR: 0.00001952
+Epoch: [1][330/2500] Elapsed 1m 48s (remain 11m 51s) Loss: 0.2697 Grad: 0.0000 LR: 0.00001947
+Epoch: [1][360/2500] Elapsed 1m 58s (remain 11m 39s) Loss: 0.3449 Grad: 0.0000 LR: 0.00001942
+Epoch: [1][390/2500] Elapsed 2m 8s (remain 11m 28s) Loss: 0.4123 Grad: 0.0000 LR: 0.00001938
+Epoch: [1][420/2500] Elapsed 2m 17s (remain 11m 17s) Loss: 0.4334 Grad: 0.0000 LR: 0.00001933
+Epoch: [1][450/2500] Elapsed 2m 27s (remain 11m 6s) Loss: 0.4328 Grad: 0.0000 LR: 0.00001928
+Epoch: [1][480/2500] Elapsed 2m 36s (remain 10m 56s) Loss: 0.3587 Grad: 0.0000 LR: 0.00001923
+Epoch: [1][510/2500] Elapsed 2m 46s (remain 10m 45s) Loss: 0.3105 Grad: 0.0000 LR: 0.00001918
+Epoch: [1][540/2500] Elapsed 2m 55s (remain 10m 35s) Loss: 0.6245 Grad: 0.0000 LR: 0.00001914

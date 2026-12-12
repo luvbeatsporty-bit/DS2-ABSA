@@ -1,0 +1,7 @@
+{"ts":"2026-11-23T11:20:19","cell":"lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123","status":"start","detail":"iter=0 noise=0"}
+{"ts":"2026-11-23T12:30:16","cell":"lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123","status":"done","detail":"metrics appended to logs/table5/table5_metrics.jsonl"}
+{"ts":"2026-11-23T12:30:18","cell":"lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123","status":"start","detail":"iter=1 noise=0"}
+{"ts":"2026-11-23T13:40:09","cell":"lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123","status":"done","detail":"metrics appended to logs/table5/table5_metrics.jsonl"}
+{"ts":"2026-11-23T13:40:12","cell":"lap_all5_gpt-3.5-turbo-0125_ins_iter0_seed123","status":"start","detail":"iter=0 noise=0"}
+{"ts":"2026-11-23T14:02:32","cell":"lap_all5_gpt-3.5-turbo-0125_ins_iter0_seed123","status":"done","detail":"metrics appended to logs/table5/table5_metrics.jsonl"}
+{"ts":"2026-11-23T14:02:34","cell":"lap_all5_gpt-3.5-turbo-0125_ins_iter1_seed123","status":"start","detail":"iter=1 noise=0"}

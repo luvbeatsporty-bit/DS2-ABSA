@@ -1,0 +1,87 @@
+# Table 5 运行进度
+
+- 2026-11-23 11:41:27 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [2][1290/2500] | 轮次 2/5 | 完成 0/8 | GPU 69%,25984MiB | 剩余 21G
+- 2026-11-23 11:41:40 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [2][1320/2500] | 轮次 2/5 | 完成 0/8 | GPU 72%,25984MiB | 剩余 21G
+- 2026-11-23 11:41:55 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [2][1350/2500] | 轮次 1/5 | 完成 0/8 | GPU 98%,25984MiB | 剩余 21G
+[supervise] 2026-11-23 11:41:56 启动，快照间隔 120s，日志 logs/table5
+- 2026-11-23 11:41:56 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [2][1380/2500] | 轮次 1/5 | 完成 0/8 | GPU 85%,25984MiB | 剩余 21G
+- 2026-11-23 11:42:22 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [2][1440/2500] | 轮次 1/5 | 完成 0/8 | GPU 63%,25984MiB | 剩余 21G
+[supervise] 2026-11-23 11:42:22 启动，快照间隔 120s，日志 logs/table5
+- 2026-11-23 11:42:22 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [2][1440/2500] | 轮次 1/5 | 完成 0/8 | GPU 95%,25984MiB | 剩余 21G
+[supervise] 2026-11-23 11:48:15 启动，快照间隔 120s，日志 logs/table5
+- 2026-11-23 11:48:15 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [2][2499/2500] | 轮次 1/5 | 完成 0/8 | GPU 46%,11624MiB | 剩余 21G
+- 2026-11-23 11:50:16 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [3][360/2500] | 轮次 2/5 | 完成 0/8 | GPU 79%,25984MiB | 剩余 21G
+- 2026-11-23 11:52:16 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [3][720/2500] | 轮次 2/5 | 完成 0/8 | GPU 100%,25984MiB | 剩余 21G
+- 2026-11-23 11:54:17 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [3][1110/2500] | 轮次 2/5 | 完成 0/8 | GPU 87%,25984MiB | 剩余 21G
+- 2026-11-23 11:56:17 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [3][1500/2500] | 轮次 2/5 | 完成 0/8 | GPU 100%,25984MiB | 剩余 21G
+- 2026-11-23 11:58:18 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [3][1890/2500] | 轮次 2/5 | 完成 0/8 | GPU 98%,25984MiB | 剩余 21G
+- 2026-11-23 12:00:18 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [3][2250/2500] | 轮次 2/5 | 完成 0/8 | GPU 94%,25984MiB | 剩余 21G
+- 2026-11-23 12:02:19 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [4][30/2500] | 轮次 3/5 | 完成 0/8 | GPU 81%,25984MiB | 剩余 21G
+- 2026-11-23 12:04:19 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [4][390/2500] | 轮次 3/5 | 完成 0/8 | GPU 83%,25984MiB | 剩余 21G
+- 2026-11-23 12:06:20 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [4][780/2500] | 轮次 3/5 | 完成 0/8 | GPU 69%,25984MiB | 剩余 21G
+- 2026-11-23 12:08:20 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [4][1140/2500] | 轮次 3/5 | 完成 0/8 | GPU 93%,25984MiB | 剩余 21G
+- 2026-11-23 12:10:21 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [4][1530/2500] | 轮次 3/5 | 完成 0/8 | GPU 98%,25984MiB | 剩余 21G
+- 2026-11-23 12:12:21 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [4][1920/2500] | 轮次 3/5 | 完成 0/8 | GPU 92%,25984MiB | 剩余 21G
+- 2026-11-23 12:14:22 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [4][2280/2500] | 轮次 3/5 | 完成 0/8 | GPU 100%,25984MiB | 剩余 21G
+- 2026-11-23 12:16:22 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [5][60/2500] | 轮次 4/5 | 完成 0/8 | GPU 94%,25984MiB | 剩余 21G
+- 2026-11-23 12:18:23 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [5][450/2500] | 轮次 4/5 | 完成 0/8 | GPU 100%,25984MiB | 剩余 21G
+- 2026-11-23 12:20:23 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [5][840/2500] | 轮次 4/5 | 完成 0/8 | GPU 98%,25984MiB | 剩余 21G
+- 2026-11-23 12:22:24 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [5][1200/2500] | 轮次 4/5 | 完成 0/8 | GPU 95%,25984MiB | 剩余 21G
+- 2026-11-23 12:24:24 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [5][1590/2500] | 轮次 4/5 | 完成 0/8 | GPU 96%,25984MiB | 剩余 21G
+- 2026-11-23 12:26:25 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [5][1980/2500] | 轮次 4/5 | 完成 0/8 | GPU 98%,25984MiB | 剩余 21G
+- 2026-11-23 12:28:25 | lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123 | Epoch: [5][2340/2500] | 轮次 4/5 | 完成 0/8 | GPU 77%,25984MiB | 剩余 21G
+- 2026-11-23 12:30:25 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | (正在加载/评测) | 轮次 0/5 | 完成 1/8 | GPU 17%,498MiB | 剩余 23G
+- 2026-11-23 12:32:26 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [1][360/2500] | 轮次 0/5 | 完成 1/8 | GPU 89%,25966MiB | 剩余 23G
+- 2026-11-23 12:34:27 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [1][720/2500] | 轮次 0/5 | 完成 1/8 | GPU 63%,25966MiB | 剩余 23G
+- 2026-11-23 12:36:27 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [1][1110/2500] | 轮次 0/5 | 完成 1/8 | GPU 70%,25966MiB | 剩余 23G
+- 2026-11-23 12:38:28 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [1][1470/2500] | 轮次 0/5 | 完成 1/8 | GPU 97%,25966MiB | 剩余 23G
+[supervise] 2026-11-23 12:39:24 启动，快照间隔 120s，日志 logs/table5
+- 2026-11-23 12:39:24 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [1][1650/2500] | 轮次 0/5 | 完成 1/8 | GPU 87%,25966MiB | 剩余 23G
+[supervise] 2026-11-23 12:39:35 启动，快照间隔 120s，日志 logs/table5
+- 2026-11-23 12:39:35 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [1][1680/2500] | 轮次 0/5 | 完成 1/8 | GPU 66%,25966MiB | 剩余 23G
+- 2026-11-23 12:41:35 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [1][2070/2500] | 轮次 0/5 | 完成 1/8 | GPU 97%,25966MiB | 剩余 23G
+- 2026-11-23 12:43:36 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [1][2460/2500] | 轮次 0/5 | 完成 1/8 | GPU 96%,25966MiB | 剩余 23G
+- 2026-11-23 12:45:36 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [2][210/2500] | 轮次 1/5 | 完成 1/8 | GPU 82%,25984MiB | 剩余 21G
+- 2026-11-23 12:47:37 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [2][600/2500] | 轮次 1/5 | 完成 1/8 | GPU 87%,25984MiB | 剩余 21G
+- 2026-11-23 12:49:37 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [2][990/2500] | 轮次 1/5 | 完成 1/8 | GPU 95%,25984MiB | 剩余 21G
+- 2026-11-23 12:51:38 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [2][1350/2500] | 轮次 1/5 | 完成 1/8 | GPU 90%,25984MiB | 剩余 21G
+- 2026-11-23 12:53:38 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [2][1740/2500] | 轮次 1/5 | 完成 1/8 | GPU 97%,25984MiB | 剩余 21G
+- 2026-11-23 12:55:39 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [2][2100/2500] | 轮次 1/5 | 完成 1/8 | GPU 100%,25984MiB | 剩余 21G
+- 2026-11-23 12:57:39 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [2][2499/2500] | 轮次 1/5 | 完成 1/8 | GPU 56%,26464MiB | 剩余 21G
+- 2026-11-23 12:59:40 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [3][270/2500] | 轮次 2/5 | 完成 1/8 | GPU 95%,25984MiB | 剩余 20G
+- 2026-11-23 13:01:40 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [3][660/2500] | 轮次 2/5 | 完成 1/8 | GPU 96%,25984MiB | 剩余 20G
+- 2026-11-23 13:03:41 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [3][1050/2500] | 轮次 2/5 | 完成 1/8 | GPU 73%,25984MiB | 剩余 21G
+- 2026-11-23 13:05:41 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [3][1410/2500] | 轮次 2/5 | 完成 1/8 | GPU 94%,25984MiB | 剩余 21G
+- 2026-11-23 13:07:42 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [3][1800/2500] | 轮次 2/5 | 完成 1/8 | GPU 88%,25984MiB | 剩余 21G
+- 2026-11-23 13:09:42 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [3][2160/2500] | 轮次 2/5 | 完成 1/8 | GPU 94%,25984MiB | 剩余 21G
+- 2026-11-23 13:11:43 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [3][2499/2500] | 轮次 2/5 | 完成 1/8 | GPU 52%,11624MiB | 剩余 21G
+- 2026-11-23 13:13:43 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [4][330/2500] | 轮次 3/5 | 完成 1/8 | GPU 93%,25984MiB | 剩余 20G
+- 2026-11-23 13:15:44 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [4][720/2500] | 轮次 3/5 | 完成 1/8 | GPU 100%,25984MiB | 剩余 20G
+- 2026-11-23 13:17:44 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [4][1110/2500] | 轮次 3/5 | 完成 1/8 | GPU 97%,25984MiB | 剩余 21G
+- 2026-11-23 13:19:45 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [4][1470/2500] | 轮次 3/5 | 完成 1/8 | GPU 88%,25984MiB | 剩余 21G
+- 2026-11-23 13:21:45 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [4][1860/2500] | 轮次 3/5 | 完成 1/8 | GPU 90%,25984MiB | 剩余 21G
+- 2026-11-23 13:23:46 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [4][2250/2500] | 轮次 3/5 | 完成 1/8 | GPU 98%,25984MiB | 剩余 21G
+- 2026-11-23 13:25:46 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [5][30/2500] | 轮次 4/5 | 完成 1/8 | GPU 96%,25984MiB | 剩余 21G
+- 2026-11-23 13:27:47 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [5][420/2500] | 轮次 4/5 | 完成 1/8 | GPU 91%,25984MiB | 剩余 21G
+- 2026-11-23 13:29:47 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [5][780/2500] | 轮次 4/5 | 完成 1/8 | GPU 72%,25984MiB | 剩余 21G
+- 2026-11-23 13:31:48 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [5][1170/2500] | 轮次 4/5 | 完成 1/8 | GPU 95%,25984MiB | 剩余 21G
+- 2026-11-23 13:33:48 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [5][1530/2500] | 轮次 4/5 | 完成 1/8 | GPU 59%,25984MiB | 剩余 21G
+- 2026-11-23 13:35:49 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [5][1890/2500] | 轮次 4/5 | 完成 1/8 | GPU 100%,25984MiB | 剩余 21G
+- 2026-11-23 13:37:49 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [5][2280/2500] | 轮次 4/5 | 完成 1/8 | GPU 92%,25984MiB | 剩余 21G
+- 2026-11-23 13:39:50 | lap_all5_gpt-3.5-turbo-0125_key_iter1_seed123 | Epoch: [5][2499/2500] | 轮次 5/5 | 完成 1/8 | GPU 87%,5136MiB | 剩余 21G
+- 2026-11-23 13:41:50 | lap_all5_gpt-3.5-turbo-0125_ins_iter0_seed123 | Epoch: [1][240/648] | 轮次 0/5 | 完成 2/8 | GPU 97%,25940MiB | 剩余 23G
+- 2026-11-23 13:43:50 | lap_all5_gpt-3.5-turbo-0125_ins_iter0_seed123 | Epoch: [1][600/648] | 轮次 0/5 | 完成 2/8 | GPU 100%,25940MiB | 剩余 23G
+- 2026-11-23 13:45:51 | lap_all5_gpt-3.5-turbo-0125_ins_iter0_seed123 | Epoch: [2][180/648] | 轮次 1/5 | 完成 2/8 | GPU 74%,25998MiB | 剩余 21G
+- 2026-11-23 13:47:51 | lap_all5_gpt-3.5-turbo-0125_ins_iter0_seed123 | Epoch: [2][540/648] | 轮次 1/5 | 完成 2/8 | GPU 98%,25998MiB | 剩余 21G
+- 2026-11-23 13:49:52 | lap_all5_gpt-3.5-turbo-0125_ins_iter0_seed123 | Epoch: [3][120/648] | 轮次 2/5 | 完成 2/8 | GPU 97%,25998MiB | 剩余 21G
+- 2026-11-23 13:51:52 | lap_all5_gpt-3.5-turbo-0125_ins_iter0_seed123 | Epoch: [3][480/648] | 轮次 2/5 | 完成 2/8 | GPU 86%,25998MiB | 剩余 21G
+- 2026-11-23 13:53:53 | lap_all5_gpt-3.5-turbo-0125_ins_iter0_seed123 | Epoch: [4][90/648] | 轮次 3/5 | 完成 2/8 | GPU 93%,25998MiB | 剩余 21G
+- 2026-11-23 13:55:53 | lap_all5_gpt-3.5-turbo-0125_ins_iter0_seed123 | Epoch: [4][450/648] | 轮次 3/5 | 完成 2/8 | GPU 72%,25998MiB | 剩余 21G
+- 2026-11-23 13:57:54 | lap_all5_gpt-3.5-turbo-0125_ins_iter0_seed123 | Epoch: [5][30/648] | 轮次 4/5 | 完成 2/8 | GPU 78%,25998MiB | 剩余 21G
+- 2026-11-23 13:59:54 | lap_all5_gpt-3.5-turbo-0125_ins_iter0_seed123 | Epoch: [5][390/648] | 轮次 4/5 | 完成 2/8 | GPU 91%,25998MiB | 剩余 21G
+- 2026-11-23 14:01:55 | lap_all5_gpt-3.5-turbo-0125_ins_iter0_seed123 | Epoch: [5][647/648] | 轮次 5/5 | 完成 2/8 | GPU 0%,1MiB | 剩余 21G
+- 2026-11-23 14:03:55 | lap_all5_gpt-3.5-turbo-0125_ins_iter1_seed123 | Epoch: [1][210/648] | 轮次 0/5 | 完成 3/8 | GPU 97%,25940MiB | 剩余 23G
+- 2026-11-23 14:05:56 | lap_all5_gpt-3.5-turbo-0125_ins_iter1_seed123 | Epoch: [1][570/648] | 轮次 0/5 | 完成 3/8 | GPU 95%,25940MiB | 剩余 23G
+- 2026-11-23 14:07:56 | lap_all5_gpt-3.5-turbo-0125_ins_iter1_seed123 | Epoch: [2][180/648] | 轮次 1/5 | 完成 3/8 | GPU 90%,25998MiB | 剩余 21G
+- 2026-11-23 14:09:57 | lap_all5_gpt-3.5-turbo-0125_ins_iter1_seed123 | Epoch: [2][570/648] | 轮次 1/5 | 完成 3/8 | GPU 77%,25998MiB | 剩余 21G
+- 2026-11-23 14:11:57 | lap_all5_gpt-3.5-turbo-0125_ins_iter1_seed123 | Epoch: [3][150/648] | 轮次 2/5 | 完成 3/8 | GPU 100%,25998MiB | 剩余 21G

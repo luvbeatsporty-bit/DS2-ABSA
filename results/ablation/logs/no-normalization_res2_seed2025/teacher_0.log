@@ -1,0 +1,113 @@
+Family: paraphrase | Domain: res | Iteration: 0 | Training samples: 49
+Loading checkpoint: res_all2_gpt-3.5-turbo-0125_mix_iter0_seed2025_best.bin
+${AUTODL_TMP}/ds2-ablation-iter1-2b8d8bcb/DS2-ABSA-main/utils/seq2seq_train.py:229: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  torch.load(ckpt_path(args.pre, family), map_location=device)
+${AUTODL_TMP}/ds2-ablation-iter1-2b8d8bcb/DS2-ABSA-main/utils/seq2seq_train.py:116: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=use_bf16, dtype=torch.bfloat16):
+Epoch: [1][0/7] Elapsed 0m 1s (remain 0m 3s) Loss: 1.2191 Grad: 4.2465 LR: 0.00009929
+Epoch: [1][6/7] Elapsed 0m 1s (remain 0m 0s) Loss: 6.0822 Grad: 32.0772 LR: 0.00009500
+Epoch 1 - Train loss: 1.547630
+Epoch 1 - Val  Precision: 0.436280 Recall: 0.527046 F1: 0.477387
+Epoch 1 - Test Precision: 0.551559 Recall: 0.608466 F1: 0.578616
+Best checkpoint: res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed2025_best.bin
+Epoch: [2][0/7] Elapsed 0m 0s (remain 0m 1s) Loss: 0.3655 Grad: 1.9842 LR: 0.00009429
+Epoch: [2][6/7] Elapsed 0m 1s (remain 0m 0s) Loss: 0.0057 Grad: 0.1595 LR: 0.00009000
+Epoch 2 - Train loss: 0.371532
+Epoch 2 - Val  Precision: 0.402534 Recall: 0.572816 F1: 0.472811
+Epoch 2 - Test Precision: 0.504431 Recall: 0.652557 F1: 0.569012
+Epoch: [3][0/7] Elapsed 0m 0s (remain 0m 1s) Loss: 0.1211 Grad: 1.5135 LR: 0.00008929
+Epoch: [3][6/7] Elapsed 0m 1s (remain 0m 0s) Loss: 1.0888 Grad: 20.5210 LR: 0.00008500
+Epoch 3 - Train loss: 0.342116
+Epoch 3 - Val  Precision: 0.434021 Recall: 0.583911 F1: 0.497930
+Epoch 3 - Test Precision: 0.530422 Recall: 0.653439 F1: 0.585539
+Best checkpoint: res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed2025_best.bin
+Epoch: [4][0/7] Elapsed 0m 0s (remain 0m 1s) Loss: 0.1037 Grad: 2.0089 LR: 0.00008429
+Epoch: [4][6/7] Elapsed 0m 1s (remain 0m 0s) Loss: 0.0131 Grad: 0.4541 LR: 0.00008000
+Epoch 4 - Train loss: 0.079818
+Epoch 4 - Val  Precision: 0.531339 Recall: 0.517337 F1: 0.524245
+Epoch 4 - Test Precision: 0.620362 Recall: 0.634039 F1: 0.627126
+Best checkpoint: res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed2025_best.bin
+Epoch: [5][0/7] Elapsed 0m 0s (remain 0m 1s) Loss: 0.0251 Grad: 1.2583 LR: 0.00007929
+Epoch: [5][6/7] Elapsed 0m 1s (remain 0m 0s) Loss: 0.0134 Grad: 0.7204 LR: 0.00007500
+Epoch 5 - Train loss: 0.023708
+Epoch 5 - Val  Precision: 0.578151 Recall: 0.477115 F1: 0.522796
+Epoch 5 - Test Precision: 0.650713 Recall: 0.563492 F1: 0.603970
+Epoch: [6][0/7] Elapsed 0m 0s (remain 0m 1s) Loss: 0.0248 Grad: 0.7579 LR: 0.00007429
+Epoch: [6][6/7] Elapsed 0m 1s (remain 0m 0s) Loss: 0.0151 Grad: 0.7840 LR: 0.00007000
+Epoch 6 - Train loss: 0.019753
+Epoch 6 - Val  Precision: 0.575758 Recall: 0.500693 F1: 0.535608
+Epoch 6 - Test Precision: 0.640777 Recall: 0.582011 F1: 0.609982
+Best checkpoint: res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed2025_best.bin
+Epoch: [7][0/7] Elapsed 0m 0s (remain 0m 1s) Loss: 0.0038 Grad: 0.0839 LR: 0.00006929
+Epoch: [7][6/7] Elapsed 0m 1s (remain 0m 0s) Loss: 0.0018 Grad: 0.0605 LR: 0.00006500
+Epoch 7 - Train loss: 0.004274
+Epoch 7 - Val  Precision: 0.549928 Recall: 0.527046 F1: 0.538244
+Epoch 7 - Test Precision: 0.624000 Recall: 0.619048 F1: 0.621514
+Best checkpoint: res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed2025_best.bin
+Epoch: [8][0/7] Elapsed 0m 0s (remain 0m 1s) Loss: 0.0095 Grad: 0.2286 LR: 0.00006429
+Epoch: [8][6/7] Elapsed 0m 1s (remain 0m 0s) Loss: 0.0039 Grad: 0.1759 LR: 0.00006000
+Epoch 8 - Train loss: 0.008046
+Epoch 8 - Val  Precision: 0.537190 Recall: 0.540915 F1: 0.539046
+Epoch 8 - Test Precision: 0.601023 Recall: 0.621693 F1: 0.611183
+Best checkpoint: res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed2025_best.bin
+Epoch: [9][0/7] Elapsed 0m 0s (remain 0m 1s) Loss: 0.0024 Grad: 0.1677 LR: 0.00005929
+Epoch: [9][6/7] Elapsed 0m 1s (remain 0m 0s) Loss: 0.0002 Grad: 0.0077 LR: 0.00005500
+Epoch 9 - Train loss: 0.018178
+Epoch 9 - Val  Precision: 0.518519 Recall: 0.543689 F1: 0.530806
+Epoch 9 - Test Precision: 0.593904 Recall: 0.635802 F1: 0.614140
+Epoch: [10][0/7] Elapsed 0m 0s (remain 0m 1s) Loss: 0.0013 Grad: 0.0296 LR: 0.00005429
+Epoch: [10][6/7] Elapsed 0m 1s (remain 0m 0s) Loss: 0.0104 Grad: 0.4269 LR: 0.00005000
+Epoch 10 - Train loss: 0.005412
+Epoch 10 - Val  Precision: 0.517555 Recall: 0.552011 F1: 0.534228
+Epoch 10 - Test Precision: 0.593826 Recall: 0.644621 F1: 0.618182
+Epoch: [11][0/7] Elapsed 0m 0s (remain 0m 1s) Loss: 0.0013 Grad: 0.0283 LR: 0.00004929
+Epoch: [11][6/7] Elapsed 0m 1s (remain 0m 0s) Loss: 0.0119 Grad: 0.6401 LR: 0.00004500
+Epoch 11 - Train loss: 0.004095
+Epoch 11 - Val  Precision: 0.520368 Recall: 0.549237 F1: 0.534413
+Epoch 11 - Test Precision: 0.604538 Recall: 0.657848 F1: 0.630068
+Epoch: [12][0/7] Elapsed 0m 0s (remain 0m 1s) Loss: 0.0021 Grad: 0.0356 LR: 0.00004429
+Epoch: [12][6/7] Elapsed 0m 1s (remain 0m 0s) Loss: 0.0027 Grad: 0.2614 LR: 0.00004000
+Epoch 12 - Train loss: 0.002371
+Epoch 12 - Val  Precision: 0.526667 Recall: 0.547850 F1: 0.537050
+Epoch 12 - Test Precision: 0.606383 Recall: 0.653439 F1: 0.629032
+Epoch: [13][0/7] Elapsed 0m 0s (remain 0m 1s) Loss: 0.0021 Grad: 0.2120 LR: 0.00003929
+Epoch: [13][6/7] Elapsed 0m 1s (remain 0m 0s) Loss: 0.0567 Grad: 9.2547 LR: 0.00003500
+Epoch 13 - Train loss: 0.010510
+Epoch 13 - Val  Precision: 0.519789 Recall: 0.546463 F1: 0.532792
+Epoch 13 - Test Precision: 0.602917 Recall: 0.656085 F1: 0.628378
+Epoch: [14][0/7] Elapsed 0m 0s (remain 0m 1s) Loss: 0.0026 Grad: 0.0885 LR: 0.00003429
+Epoch: [14][6/7] Elapsed 0m 1s (remain 0m 0s) Loss: 0.0010 Grad: 0.0780 LR: 0.00003000
+Epoch 14 - Train loss: 0.003400
+Epoch 14 - Val  Precision: 0.515748 Recall: 0.545076 F1: 0.530007
+Epoch 14 - Test Precision: 0.593125 Recall: 0.654321 F1: 0.622222
+Epoch: [15][0/7] Elapsed 0m 0s (remain 0m 1s) Loss: 0.0019 Grad: 0.0616 LR: 0.00002929
+Epoch: [15][6/7] Elapsed 0m 1s (remain 0m 0s) Loss: 0.0136 Grad: 0.5881 LR: 0.00002500
+Epoch 15 - Train loss: 0.003643
+Epoch 15 - Val  Precision: 0.513761 Recall: 0.543689 F1: 0.528302
+Epoch 15 - Test Precision: 0.587009 Recall: 0.645503 F1: 0.614868
+Epoch: [16][0/7] Elapsed 0m 0s (remain 0m 1s) Loss: 0.0009 Grad: 0.0168 LR: 0.00002429
+Epoch: [16][6/7] Elapsed 0m 1s (remain 0m 0s) Loss: 0.0027 Grad: 0.1341 LR: 0.00002000
+Epoch 16 - Train loss: 0.002224
+Epoch 16 - Val  Precision: 0.521563 Recall: 0.536755 F1: 0.529050
+Epoch 16 - Test Precision: 0.585028 Recall: 0.634039 F1: 0.608548
+Epoch: [17][0/7] Elapsed 0m 0s (remain 0m 1s) Loss: 0.0019 Grad: 0.0767 LR: 0.00001929
+Epoch: [17][6/7] Elapsed 0m 1s (remain 0m 0s) Loss: 0.0004 Grad: 0.0167 LR: 0.00001500
+Epoch 17 - Train loss: 0.002825
+Epoch 17 - Val  Precision: 0.523681 Recall: 0.536755 F1: 0.530137
+Epoch 17 - Test Precision: 0.591283 Recall: 0.634039 F1: 0.611915
+Epoch: [18][0/7] Elapsed 0m 0s (remain 0m 1s) Loss: 0.0014 Grad: 0.0359 LR: 0.00001429
+Epoch: [18][6/7] Elapsed 0m 1s (remain 0m 0s) Loss: 0.0125 Grad: 0.9088 LR: 0.00001000
+Epoch 18 - Train loss: 0.003332
+Epoch 18 - Val  Precision: 0.524523 Recall: 0.533981 F1: 0.529210
+Epoch 18 - Test Precision: 0.592898 Recall: 0.633157 F1: 0.612367
+Epoch: [19][0/7] Elapsed 0m 0s (remain 0m 1s) Loss: 0.0027 Grad: 0.1178 LR: 0.00000929
+Epoch: [19][6/7] Elapsed 0m 1s (remain 0m 0s) Loss: 0.0005 Grad: 0.0422 LR: 0.00000500
+Epoch 19 - Train loss: 0.002059
+Epoch 19 - Val  Precision: 0.525886 Recall: 0.535368 F1: 0.530584
+Epoch 19 - Test Precision: 0.600496 Recall: 0.640212 F1: 0.619718
+Epoch: [20][0/7] Elapsed 0m 0s (remain 0m 1s) Loss: 0.0014 Grad: 0.0473 LR: 0.00000429
+Epoch: [20][6/7] Elapsed 0m 1s (remain 0m 0s) Loss: 0.0049 Grad: 0.2231 LR: 0.00000000
+Epoch 20 - Train loss: 0.002248
+Epoch 20 - Val  Precision: 0.528610 Recall: 0.538141 F1: 0.533333
+Epoch 20 - Test Precision: 0.601323 Recall: 0.641093 F1: 0.620572
+Best Val F1: 0.539046 | Paired Test F1: 0.611183 | Checkpoint: res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed2025_best.bin

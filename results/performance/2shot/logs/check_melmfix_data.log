@@ -1,0 +1,25 @@
+2% gold seeds: 49 sentences, 34 with aspects
+
+== old 2% MELM (plain BERT-MLM, non-aspect masking)
+   records            : 294 (gold 49 + augmented 245)
+   span validity      : 391/391 = 100.00%
+   mean aspects/sent  : 1.33
+   duplicated sentences: 7 (2.38%)
+   augmented w/ novel aspect (unseen in seeds): 0/245 = 0.00%
+   augmented near-identical to a seed (>0.95 Jaccard): 35/173 = 20.23%
+
+== new 2% MELM (masked-entity, MELM recipe)
+   records            : 219 (gold 49 + augmented 170)
+   span validity      : 396/396 = 100.00%
+   mean aspects/sent  : 1.81
+   duplicated sentences: 36 (16.44%)
+   augmented w/ novel aspect (unseen in seeds): 63/170 = 37.06%
+   augmented near-identical to a seed (>0.95 Jaccard): 3/170 = 1.76%
+
+== official 5% MELM (reference)
+   records            : 704 (gold 122 + augmented 582)
+   span validity      : 776/776 = 100.00%
+   mean aspects/sent  : 1.10
+   duplicated sentences: 232 (32.95%)
+   augmented w/ novel aspect (unseen in seeds): 161/582 = 27.66%
+   augmented near-identical to a seed (>0.95 Jaccard): 10/352 = 2.84%

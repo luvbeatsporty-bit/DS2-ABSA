@@ -1,0 +1,32 @@
+BertForMaskedLM has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+Some weights of the model checkpoint at ${AUTODL_TMP}/models/bert-base-uncased were not used when initializing BertForMaskedLM: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'cls.seq_relationship.bias', 'cls.seq_relationship.weight']
+- This IS expected if you are initializing BertForMaskedLM from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing BertForMaskedLM from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+[melm-train] epoch 1/20 loss=0.4839
+[melm-train] epoch 2/20 loss=0.0839
+[melm-train] epoch 3/20 loss=0.0338
+[melm-train] epoch 4/20 loss=0.0121
+[melm-train] epoch 5/20 loss=0.0060
+[melm-train] epoch 6/20 loss=0.0037
+[melm-train] epoch 7/20 loss=0.0025
+[melm-train] epoch 8/20 loss=0.0018
+[melm-train] epoch 9/20 loss=0.0014
+[melm-train] epoch 10/20 loss=0.0011
+[melm-train] epoch 11/20 loss=0.0009
+[melm-train] epoch 12/20 loss=0.0008
+[melm-train] epoch 13/20 loss=0.0006
+[melm-train] epoch 14/20 loss=0.0005
+[melm-train] epoch 15/20 loss=0.0005
+[melm-train] epoch 16/20 loss=0.0004
+[melm-train] epoch 17/20 loss=0.0003
+[melm-train] epoch 18/20 loss=0.0003
+[melm-train] epoch 19/20 loss=0.0003
+[melm-train] epoch 20/20 loss=0.0002
+wrote 294 records (49 gold + 245 MELM variants) -> data_synthetic_norm/res/all2_melmfix_key.json
+  sample: 49 winnie and her great staff staff are the best great crew crew you can find positive serving serving you. [{'from': 21, 'to': 26, 'target': 'staff', 'polarity': 'positive'}, {'from': 52, 'to': 56, 'target': 'crew', 'polarity': 'positive'}]
+  sample: 50 winnie and her great staff staff are the best good crew crew you can find positive serving serving you. [{'from': 21, 'to': 26, 'target': 'staff', 'polarity': 'positive'}, {'from': 51, 'to': 55, 'target': 'crew', 'polarity': 'positive'}]
+  sample: 51 winnie and her positive staff staff are the best good crew crew you can find good serving serving you. [{'from': 24, 'to': 29, 'target': 'staff', 'polarity': 'positive'}, {'from': 54, 'to': 58, 'target': 'crew', 'polarity': 'positive'}]

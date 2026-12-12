@@ -1,0 +1,231 @@
+TF32 kernels enabled.
+cuDNN benchmark enabled.
+Family: instructabsa | Domain: res | Iteration: 0 | Training samples: 229
+Batch config: micro_bs=8 x accum=1 = effective_bs=8 | steps/epoch=29 | total_steps=580
+${AUTODL_TMP}/DS2-ABSA-main/utils/seq2seq_train.py:243: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=use_bf16, dtype=torch.bfloat16):
+Passing a tuple of `past_key_values` is deprecated and will be removed in Transformers v4.48.0. You should pass an instance of `EncoderDecoderCache` instead, e.g. `past_key_values=EncoderDecoderCache.from_legacy_cache(past_key_values)`.
+Epoch: [1][0/29] Elapsed 0m 1s (remain 0m 40s) Loss: 1.7530 Grad: 9.3568 LR: 0.00009983
+Epoch: [1][20/29] Elapsed 0m 8s (remain 0m 3s) Loss: 0.1138 Grad: 2.8889 LR: 0.00009638
+Epoch: [1][28/29] Elapsed 0m 11s (remain 0m 0s) Loss: 0.0076 Grad: 0.2571 LR: 0.00009500
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 2)
+Epoch 1 - Train loss: 0.447625
+Epoch 1 - Val  Precision: 0.582090 Recall: 0.490223 F1: 0.532221
+Epoch 1 - Test Precision: 0.656155 Recall: 0.570292 F1: 0.610218
+Epoch 1 - Val  Asp F1: 0.710167 Senti macro-F1: 0.301820 Pair F1: 0.532221
+Epoch 1 - Test Asp F1: 0.743019 Senti macro-F1: 0.332951 Pair F1: 0.610218
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmv3_key_iter0_seed456.jsonl
+Best checkpoint: res_all2_melmv3_key_iter0_seed456_best.bin
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 2)
+Epoch: [2][0/29] Elapsed 0m 1s (remain 0m 15s) Loss: 0.0460 Grad: 1.6392 LR: 0.00009483
+Epoch: [2][20/29] Elapsed 0m 8s (remain 0m 3s) Loss: 0.0765 Grad: 2.2326 LR: 0.00009138
+Epoch: [2][28/29] Elapsed 0m 10s (remain 0m 0s) Loss: 0.0429 Grad: 1.7700 LR: 0.00009000
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 3)
+Epoch 2 - Train loss: 0.099204
+Epoch 2 - Val  Precision: 0.554765 Recall: 0.544693 F1: 0.549683
+Epoch 2 - Test Precision: 0.631068 Recall: 0.632184 F1: 0.631625
+Epoch 2 - Val  Asp F1: 0.737659 Senti macro-F1: 0.317763 Pair F1: 0.549683
+Epoch 2 - Test Asp F1: 0.768891 Senti macro-F1: 0.357705 Pair F1: 0.631625
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmv3_key_iter0_seed456.jsonl
+Best checkpoint: res_all2_melmv3_key_iter0_seed456_best.bin
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 3)
+Epoch: [3][0/29] Elapsed 0m 1s (remain 0m 15s) Loss: 0.0729 Grad: 1.1210 LR: 0.00008983
+Epoch: [3][20/29] Elapsed 0m 8s (remain 0m 3s) Loss: 0.0032 Grad: 0.1988 LR: 0.00008638
+Epoch: [3][28/29] Elapsed 0m 10s (remain 0m 0s) Loss: 0.0020 Grad: 0.1164 LR: 0.00008500
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 4)
+Epoch 3 - Train loss: 0.043046
+Epoch 3 - Val  Precision: 0.608903 Recall: 0.534916 F1: 0.569517
+Epoch 3 - Test Precision: 0.684676 Recall: 0.616269 F1: 0.648674
+Epoch 3 - Val  Asp F1: 0.747024 Senti macro-F1: 0.337697 Pair F1: 0.569517
+Epoch 3 - Test Asp F1: 0.776898 Senti macro-F1: 0.360771 Pair F1: 0.648674
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmv3_key_iter0_seed456.jsonl
+Best checkpoint: res_all2_melmv3_key_iter0_seed456_best.bin
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 4)
+Epoch: [4][0/29] Elapsed 0m 1s (remain 0m 15s) Loss: 0.0086 Grad: 0.6346 LR: 0.00008483
+Epoch: [4][20/29] Elapsed 0m 8s (remain 0m 3s) Loss: 0.0004 Grad: 0.0219 LR: 0.00008138
+Epoch: [4][28/29] Elapsed 0m 10s (remain 0m 0s) Loss: 0.0002 Grad: 0.0079 LR: 0.00008000
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 5)
+Epoch 4 - Train loss: 0.012420
+Epoch 4 - Val  Precision: 0.550512 Recall: 0.525140 F1: 0.537527
+Epoch 4 - Test Precision: 0.651418 Recall: 0.629531 F1: 0.640288
+Epoch 4 - Val  Asp F1: 0.741059 Senti macro-F1: 0.359014 Pair F1: 0.537527
+Epoch 4 - Test Asp F1: 0.792079 Senti macro-F1: 0.399154 Pair F1: 0.640288
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmv3_key_iter0_seed456.jsonl
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 5)
+Epoch: [5][0/29] Elapsed 0m 1s (remain 0m 15s) Loss: 0.0006 Grad: 0.0279 LR: 0.00007983
+Epoch: [5][20/29] Elapsed 0m 8s (remain 0m 3s) Loss: 0.0111 Grad: 2.7272 LR: 0.00007638
+Epoch: [5][28/29] Elapsed 0m 10s (remain 0m 0s) Loss: 0.0016 Grad: 0.1351 LR: 0.00007500
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 6)
+Epoch 5 - Train loss: 0.008787
+Epoch 5 - Val  Precision: 0.578584 Recall: 0.467877 F1: 0.517375
+Epoch 5 - Test Precision: 0.671795 Recall: 0.579134 F1: 0.622032
+Epoch 5 - Val  Asp F1: 0.714065 Senti macro-F1: 0.350128 Pair F1: 0.517375
+Epoch 5 - Test Asp F1: 0.769962 Senti macro-F1: 0.390279 Pair F1: 0.622032
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmv3_key_iter0_seed456.jsonl
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 6)
+Epoch: [6][0/29] Elapsed 0m 1s (remain 0m 15s) Loss: 0.0001 Grad: 0.0071 LR: 0.00007483
+Epoch: [6][20/29] Elapsed 0m 8s (remain 0m 3s) Loss: 0.0013 Grad: 0.1587 LR: 0.00007138
+Epoch: [6][28/29] Elapsed 0m 10s (remain 0m 0s) Loss: 0.0002 Grad: 0.0120 LR: 0.00007000
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 7)
+Epoch 6 - Train loss: 0.012632
+Epoch 6 - Val  Precision: 0.505051 Recall: 0.488827 F1: 0.496806
+Epoch 6 - Test Precision: 0.613879 Recall: 0.610080 F1: 0.611973
+Epoch 6 - Val  Asp F1: 0.717330 Senti macro-F1: 0.323655 Pair F1: 0.496806
+Epoch 6 - Test Asp F1: 0.772304 Senti macro-F1: 0.370173 Pair F1: 0.611973
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmv3_key_iter0_seed456.jsonl
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 7)
+Epoch: [7][0/29] Elapsed 0m 1s (remain 0m 15s) Loss: 0.0012 Grad: 0.1207 LR: 0.00006983
+Epoch: [7][20/29] Elapsed 0m 8s (remain 0m 3s) Loss: 0.0013 Grad: 0.0620 LR: 0.00006638
+Epoch: [7][28/29] Elapsed 0m 10s (remain 0m 0s) Loss: 0.0152 Grad: 8.9896 LR: 0.00006500
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 8)
+Epoch 7 - Train loss: 0.008866
+Epoch 7 - Val  Precision: 0.578333 Recall: 0.484637 F1: 0.527356
+Epoch 7 - Test Precision: 0.664980 Recall: 0.580902 F1: 0.620104
+Epoch 7 - Val  Asp F1: 0.723954 Senti macro-F1: 0.344287 Pair F1: 0.527356
+Epoch 7 - Test Asp F1: 0.768650 Senti macro-F1: 0.375347 Pair F1: 0.620104
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmv3_key_iter0_seed456.jsonl
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 8)
+Epoch: [8][0/29] Elapsed 0m 1s (remain 0m 16s) Loss: 0.0113 Grad: 2.4869 LR: 0.00006483
+Epoch: [8][20/29] Elapsed 0m 8s (remain 0m 3s) Loss: 0.0199 Grad: 2.7903 LR: 0.00006138
+Epoch: [8][28/29] Elapsed 0m 10s (remain 0m 0s) Loss: 0.0001 Grad: 0.0068 LR: 0.00006000
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 9)
+Epoch 8 - Train loss: 0.012850
+Epoch 8 - Val  Precision: 0.558074 Recall: 0.550279 F1: 0.554149
+Epoch 8 - Test Precision: 0.632404 Recall: 0.641910 F1: 0.637122
+Epoch 8 - Val  Asp F1: 0.730471 Senti macro-F1: 0.358311 Pair F1: 0.554149
+Epoch 8 - Test Asp F1: 0.783143 Senti macro-F1: 0.381380 Pair F1: 0.637122
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmv3_key_iter0_seed456.jsonl
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 9)
+Epoch: [9][0/29] Elapsed 0m 1s (remain 0m 15s) Loss: 0.0002 Grad: 0.0115 LR: 0.00005983
+Epoch: [9][20/29] Elapsed 0m 8s (remain 0m 3s) Loss: 0.0002 Grad: 0.0144 LR: 0.00005638
+Epoch: [9][28/29] Elapsed 0m 10s (remain 0m 0s) Loss: 0.0000 Grad: 0.0031 LR: 0.00005500
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 10)
+Epoch 9 - Train loss: 0.006218
+Epoch 9 - Val  Precision: 0.555205 Recall: 0.491620 F1: 0.521481
+Epoch 9 - Test Precision: 0.653992 Recall: 0.608311 F1: 0.630325
+Epoch 9 - Val  Asp F1: 0.738325 Senti macro-F1: 0.341418 Pair F1: 0.521481
+Epoch 9 - Test Asp F1: 0.786795 Senti macro-F1: 0.394865 Pair F1: 0.630325
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmv3_key_iter0_seed456.jsonl
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 10)
+Epoch: [10][0/29] Elapsed 0m 1s (remain 0m 16s) Loss: 0.0004 Grad: 0.0257 LR: 0.00005483
+Epoch: [10][20/29] Elapsed 0m 8s (remain 0m 3s) Loss: 0.0003 Grad: 0.0158 LR: 0.00005138
+Epoch: [10][28/29] Elapsed 0m 10s (remain 0m 0s) Loss: 0.0017 Grad: 0.2301 LR: 0.00005000
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 11)
+Epoch 10 - Train loss: 0.005667
+Epoch 10 - Val  Precision: 0.543027 Recall: 0.511173 F1: 0.526619
+Epoch 10 - Test Precision: 0.649123 Recall: 0.621574 F1: 0.635050
+Epoch 10 - Val  Asp F1: 0.744420 Senti macro-F1: 0.346528 Pair F1: 0.526619
+Epoch 10 - Test Asp F1: 0.791685 Senti macro-F1: 0.388313 Pair F1: 0.635050
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmv3_key_iter0_seed456.jsonl
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 11)
+Epoch: [11][0/29] Elapsed 0m 1s (remain 0m 16s) Loss: 0.0122 Grad: 2.0237 LR: 0.00004983
+Epoch: [11][20/29] Elapsed 0m 8s (remain 0m 3s) Loss: 0.0003 Grad: 0.0144 LR: 0.00004638
+Epoch: [11][28/29] Elapsed 0m 10s (remain 0m 0s) Loss: 0.0001 Grad: 0.0209 LR: 0.00004500
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 12)
+Epoch 11 - Train loss: 0.010957
+Epoch 11 - Val  Precision: 0.540000 Recall: 0.527933 F1: 0.533898
+Epoch 11 - Test Precision: 0.649315 Recall: 0.628647 F1: 0.638814
+Epoch 11 - Val  Asp F1: 0.751061 Senti macro-F1: 0.372582 Pair F1: 0.533898
+Epoch 11 - Test Asp F1: 0.787416 Senti macro-F1: 0.410055 Pair F1: 0.638814
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmv3_key_iter0_seed456.jsonl
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 12)
+Epoch: [12][0/29] Elapsed 0m 1s (remain 0m 15s) Loss: 0.0276 Grad: 8.2733 LR: 0.00004483
+Epoch: [12][20/29] Elapsed 0m 8s (remain 0m 3s) Loss: 0.0002 Grad: 0.0276 LR: 0.00004138
+Epoch: [12][28/29] Elapsed 0m 10s (remain 0m 0s) Loss: 0.0000 Grad: 0.0010 LR: 0.00004000
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 13)
+Epoch 12 - Train loss: 0.004842
+Epoch 12 - Val  Precision: 0.505391 Recall: 0.523743 F1: 0.514403
+Epoch 12 - Test Precision: 0.625325 Recall: 0.637489 F1: 0.631349
+Epoch 12 - Val  Asp F1: 0.733013 Senti macro-F1: 0.344505 Pair F1: 0.514403
+Epoch 12 - Test Asp F1: 0.785808 Senti macro-F1: 0.397467 Pair F1: 0.631349
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmv3_key_iter0_seed456.jsonl
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 13)
+Epoch: [13][0/29] Elapsed 0m 1s (remain 0m 15s) Loss: 0.0002 Grad: 0.0129 LR: 0.00003983
+Epoch: [13][20/29] Elapsed 0m 8s (remain 0m 3s) Loss: 0.0007 Grad: 0.0456 LR: 0.00003638
+Epoch: [13][28/29] Elapsed 0m 10s (remain 0m 0s) Loss: 0.0000 Grad: 0.0023 LR: 0.00003500
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 14)
+Epoch 13 - Train loss: 0.000751
+Epoch 13 - Val  Precision: 0.545326 Recall: 0.537709 F1: 0.541491
+Epoch 13 - Test Precision: 0.643823 Recall: 0.631300 F1: 0.637500
+Epoch 13 - Val  Asp F1: 0.741731 Senti macro-F1: 0.347227 Pair F1: 0.541491
+Epoch 13 - Test Asp F1: 0.785172 Senti macro-F1: 0.384105 Pair F1: 0.637500
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmv3_key_iter0_seed456.jsonl
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 14)
+Epoch: [14][0/29] Elapsed 0m 1s (remain 0m 16s) Loss: 0.0001 Grad: 0.0031 LR: 0.00003483
+Epoch: [14][20/29] Elapsed 0m 8s (remain 0m 3s) Loss: 0.0002 Grad: 0.0084 LR: 0.00003138
+Epoch: [14][28/29] Elapsed 0m 10s (remain 0m 0s) Loss: 0.0000 Grad: 0.0027 LR: 0.00003000
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 15)
+Epoch 14 - Train loss: 0.001454
+Epoch 14 - Val  Precision: 0.535920 Recall: 0.520950 F1: 0.528329
+Epoch 14 - Test Precision: 0.629596 Recall: 0.605659 F1: 0.617395
+Epoch 14 - Val  Asp F1: 0.738483 Senti macro-F1: 0.364848 Pair F1: 0.528329
+Epoch 14 - Test Asp F1: 0.781588 Senti macro-F1: 0.394538 Pair F1: 0.617395
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmv3_key_iter0_seed456.jsonl
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 15)
+Epoch: [15][0/29] Elapsed 0m 1s (remain 0m 18s) Loss: 0.0001 Grad: 0.0057 LR: 0.00002983
+Epoch: [15][20/29] Elapsed 0m 8s (remain 0m 3s) Loss: 0.0003 Grad: 0.0317 LR: 0.00002638
+Epoch: [15][28/29] Elapsed 0m 11s (remain 0m 0s) Loss: 0.0000 Grad: 0.0017 LR: 0.00002500
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 16)
+Epoch 15 - Train loss: 0.002866
+Epoch 15 - Val  Precision: 0.542980 Recall: 0.529330 F1: 0.536068
+Epoch 15 - Test Precision: 0.643184 Recall: 0.621574 F1: 0.632194
+Epoch 15 - Val  Asp F1: 0.743100 Senti macro-F1: 0.354702 Pair F1: 0.536068
+Epoch 15 - Test Asp F1: 0.782726 Senti macro-F1: 0.393442 Pair F1: 0.632194
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmv3_key_iter0_seed456.jsonl
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 16)
+Epoch: [16][0/29] Elapsed 0m 1s (remain 0m 16s) Loss: 0.0001 Grad: 0.0063 LR: 0.00002483
+Epoch: [16][20/29] Elapsed 0m 8s (remain 0m 3s) Loss: 0.0000 Grad: 0.0020 LR: 0.00002138
+Epoch: [16][28/29] Elapsed 0m 10s (remain 0m 0s) Loss: 0.0000 Grad: 0.0007 LR: 0.00002000
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 17)
+Epoch 16 - Train loss: 0.000226
+Epoch 16 - Val  Precision: 0.538787 Recall: 0.533520 F1: 0.536140
+Epoch 16 - Test Precision: 0.640820 Recall: 0.635721 F1: 0.638260
+Epoch 16 - Val  Asp F1: 0.744905 Senti macro-F1: 0.352769 Pair F1: 0.536140
+Epoch 16 - Test Asp F1: 0.789520 Senti macro-F1: 0.396783 Pair F1: 0.638260
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmv3_key_iter0_seed456.jsonl
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 17)
+Epoch: [17][0/29] Elapsed 0m 1s (remain 0m 16s) Loss: 0.0000 Grad: 0.0012 LR: 0.00001983
+Epoch: [17][20/29] Elapsed 0m 8s (remain 0m 3s) Loss: 0.0001 Grad: 0.0062 LR: 0.00001638
+Epoch: [17][28/29] Elapsed 0m 11s (remain 0m 0s) Loss: 0.0005 Grad: 0.0316 LR: 0.00001500
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 18)
+Epoch 17 - Train loss: 0.000354
+Epoch 17 - Val  Precision: 0.538678 Recall: 0.534916 F1: 0.536790
+Epoch 17 - Test Precision: 0.635638 Recall: 0.633952 F1: 0.634794
+Epoch 17 - Val  Asp F1: 0.741935 Senti macro-F1: 0.355525 Pair F1: 0.536790
+Epoch 17 - Test Asp F1: 0.789194 Senti macro-F1: 0.392726 Pair F1: 0.634794
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmv3_key_iter0_seed456.jsonl
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 18)
+Epoch: [18][0/29] Elapsed 0m 1s (remain 0m 16s) Loss: 0.0002 Grad: 0.0104 LR: 0.00001483
+Epoch: [18][20/29] Elapsed 0m 8s (remain 0m 3s) Loss: 0.0001 Grad: 0.0078 LR: 0.00001138
+Epoch: [18][28/29] Elapsed 0m 10s (remain 0m 0s) Loss: 0.0001 Grad: 0.0097 LR: 0.00001000
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 19)
+Epoch 18 - Train loss: 0.000249
+Epoch 18 - Val  Precision: 0.530154 Recall: 0.527933 F1: 0.529041
+Epoch 18 - Test Precision: 0.636847 Recall: 0.635721 F1: 0.636283
+Epoch 18 - Val  Asp F1: 0.740896 Senti macro-F1: 0.352686 Pair F1: 0.529041
+Epoch 18 - Test Asp F1: 0.788845 Senti macro-F1: 0.395744 Pair F1: 0.636283
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmv3_key_iter0_seed456.jsonl
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 19)
+Epoch: [19][0/29] Elapsed 0m 1s (remain 0m 17s) Loss: 0.0007 Grad: 0.1121 LR: 0.00000983
+Epoch: [19][20/29] Elapsed 0m 8s (remain 0m 3s) Loss: 0.0001 Grad: 0.0029 LR: 0.00000638
+Epoch: [19][28/29] Elapsed 0m 10s (remain 0m 0s) Loss: 0.0003 Grad: 0.0328 LR: 0.00000500
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 20)
+Epoch 19 - Train loss: 0.000356
+Epoch 19 - Val  Precision: 0.532033 Recall: 0.533520 F1: 0.532775
+Epoch 19 - Test Precision: 0.633540 Recall: 0.631300 F1: 0.632418
+Epoch 19 - Val  Asp F1: 0.743894 Senti macro-F1: 0.355377 Pair F1: 0.532775
+Epoch 19 - Test Asp F1: 0.788658 Senti macro-F1: 0.393453 Pair F1: 0.632418
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmv3_key_iter0_seed456.jsonl
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 20)
+Epoch: [20][0/29] Elapsed 0m 1s (remain 0m 20s) Loss: 0.0002 Grad: 0.0127 LR: 0.00000483
+Epoch: [20][20/29] Elapsed 0m 8s (remain 0m 3s) Loss: 0.0001 Grad: 0.0073 LR: 0.00000138
+Epoch: [20][28/29] Elapsed 0m 11s (remain 0m 0s) Loss: 0.0000 Grad: 0.0031 LR: 0.00000000
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 21)
+Epoch 20 - Train loss: 0.000124
+Epoch 20 - Val  Precision: 0.534075 Recall: 0.536313 F1: 0.535192
+Epoch 20 - Test Precision: 0.633540 Recall: 0.631300 F1: 0.632418
+Epoch 20 - Val  Asp F1: 0.744770 Senti macro-F1: 0.358595 Pair F1: 0.535192
+Epoch 20 - Test Asp F1: 0.789544 Senti macro-F1: 0.393453 Pair F1: 0.632418
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmv3_key_iter0_seed456.jsonl
+Training state saved: res_all2_melmv3_key_iter0_seed456_train_state.bin (next epoch 21)
+Best Val pair score: 0.569517 | Paired Test F1: 0.648674 | Checkpoint: res_all2_melmv3_key_iter0_seed456_best.bin

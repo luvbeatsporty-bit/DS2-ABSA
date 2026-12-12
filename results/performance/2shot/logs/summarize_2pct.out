@@ -1,0 +1,17 @@
+${AUTODL_TMP}/DS2-ABSA-main/logs/baselines/final_results_2pct.md
+# 2%-shot 实验结果汇总（Res14，5 折验证口径不变）
+
+生成时间：2026-11-23T22:56:02
+
+| Backbone | 方法 | Best epoch | Val F1 | Test F1 | 配置 |
+|---|---|---:|---:|---:|---|
+| TAG-BERT | Origin | 1 | 0.006599 | 0.007800 | gold 49, BS8 LR5e-6 20ep |
+| TAG-BERT | MELM | 20 | 0.280186 | 0.339820 | MELM 294, BS8 LR5e-6 20ep |
+| TAG-BERT | DS²-ABSA | 7 | 0.533632 | 0.577919 | 5ep BS32 LR3e-6 → gold 20ep BS8 LR5e-6 ×2 |
+| PARAPHRASE | Origin | 14 | 0.435352 | 0.547536 | gold 49, BS8 LR1e-4 20ep |
+| PARAPHRASE | MELM | 7 | 0.457600 | 0.508238 | MELM 294, BS8 LR1e-4 20ep |
+| PARAPHRASE | DS²-ABSA | 9 | 0.571633 | 0.634720 | 5ep BS32 LR3e-5 → gold 20ep BS8 LR1e-4 |
+| INSTRUCTABSA | Origin | 13 | 0.566248 | 0.641071 | gold 49, BS8 LR1e-4 20ep |
+| INSTRUCTABSA | MELM | 4 | 0.523741 | 0.595315 | MELM 294, BS8 LR1e-4 20ep |
+| INSTRUCTABSA | DS²-ABSA | 8 | 0.619335 | 0.694030 | 5ep effBS24 LR2e-5 → gold 20ep BS8 LR1e-4 |
+

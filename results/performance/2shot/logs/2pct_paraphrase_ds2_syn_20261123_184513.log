@@ -1,0 +1,256 @@
+TF32 kernels enabled.
+cuDNN benchmark enabled.
+Family: paraphrase | Domain: res | Iteration: 1 | Training samples: 25168
+Batch config: micro_bs=32 x accum=1 = effective_bs=32 | steps/epoch=787 | total_steps=3935
+Resume state not found: res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123_train_state.bin; starting a fresh run.
+${AUTODL_TMP}/DS2-ABSA-main/utils/seq2seq_train.py:243: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=use_bf16, dtype=torch.bfloat16):
+Passing a tuple of `past_key_values` is deprecated and will be removed in Transformers v4.48.0. You should pass an instance of `EncoderDecoderCache` instead, e.g. `past_key_values=EncoderDecoderCache.from_legacy_cache(past_key_values)`.
+Epoch: [1][0/787] Elapsed 0m 1s (remain 16m 26s) Loss: 5.8876 Grad: 10.8458 LR: 0.00002999
+Epoch: [1][20/787] Elapsed 0m 6s (remain 3m 32s) Loss: 2.3271 Grad: 3.9879 LR: 0.00002984
+Epoch: [1][40/787] Elapsed 0m 10s (remain 3m 9s) Loss: 1.0313 Grad: 3.0755 LR: 0.00002969
+Epoch: [1][60/787] Elapsed 0m 15s (remain 2m 58s) Loss: 0.6725 Grad: 2.1252 LR: 0.00002953
+Epoch: [1][80/787] Elapsed 0m 20s (remain 2m 50s) Loss: 0.4659 Grad: 2.4681 LR: 0.00002938
+Epoch: [1][100/787] Elapsed 0m 24s (remain 2m 44s) Loss: 0.4348 Grad: 2.5302 LR: 0.00002923
+Epoch: [1][120/787] Elapsed 0m 29s (remain 2m 38s) Loss: 0.3800 Grad: 2.1083 LR: 0.00002908
+Epoch: [1][140/787] Elapsed 0m 33s (remain 2m 32s) Loss: 0.3304 Grad: 2.0492 LR: 0.00002893
+Epoch: [1][160/787] Elapsed 0m 38s (remain 2m 27s) Loss: 0.4007 Grad: 1.9619 LR: 0.00002877
+Epoch: [1][180/787] Elapsed 0m 42s (remain 2m 22s) Loss: 0.3950 Grad: 2.0683 LR: 0.00002862
+Epoch: [1][200/787] Elapsed 0m 47s (remain 2m 17s) Loss: 0.2607 Grad: 1.7003 LR: 0.00002847
+Epoch: [1][220/787] Elapsed 0m 52s (remain 2m 12s) Loss: 0.2339 Grad: 1.5505 LR: 0.00002832
+Epoch: [1][240/787] Elapsed 0m 56s (remain 2m 7s) Loss: 0.1997 Grad: 1.7289 LR: 0.00002816
+Epoch: [1][260/787] Elapsed 1m 1s (remain 2m 2s) Loss: 0.3178 Grad: 1.9916 LR: 0.00002801
+Epoch: [1][280/787] Elapsed 1m 5s (remain 1m 58s) Loss: 0.2384 Grad: 2.2575 LR: 0.00002786
+Epoch: [1][300/787] Elapsed 1m 10s (remain 1m 53s) Loss: 0.2082 Grad: 1.7639 LR: 0.00002771
+Epoch: [1][320/787] Elapsed 1m 14s (remain 1m 48s) Loss: 0.2529 Grad: 1.3348 LR: 0.00002755
+Epoch: [1][340/787] Elapsed 1m 19s (remain 1m 43s) Loss: 0.2438 Grad: 1.5259 LR: 0.00002740
+Epoch: [1][360/787] Elapsed 1m 24s (remain 1m 39s) Loss: 0.1768 Grad: 1.3464 LR: 0.00002725
+Epoch: [1][380/787] Elapsed 1m 28s (remain 1m 34s) Loss: 0.0970 Grad: 1.0960 LR: 0.00002710
+Epoch: [1][400/787] Elapsed 1m 33s (remain 1m 29s) Loss: 0.2018 Grad: 1.7015 LR: 0.00002694
+Epoch: [1][420/787] Elapsed 1m 37s (remain 1m 25s) Loss: 0.1630 Grad: 1.5015 LR: 0.00002679
+Epoch: [1][440/787] Elapsed 1m 42s (remain 1m 20s) Loss: 0.1729 Grad: 1.8454 LR: 0.00002664
+Epoch: [1][460/787] Elapsed 1m 47s (remain 1m 15s) Loss: 0.1447 Grad: 1.5884 LR: 0.00002649
+Epoch: [1][480/787] Elapsed 1m 51s (remain 1m 11s) Loss: 0.1720 Grad: 1.7404 LR: 0.00002633
+Epoch: [1][500/787] Elapsed 1m 56s (remain 1m 6s) Loss: 0.2003 Grad: 2.2361 LR: 0.00002618
+Epoch: [1][520/787] Elapsed 2m 0s (remain 1m 1s) Loss: 0.1928 Grad: 38.4393 LR: 0.00002603
+Epoch: [1][540/787] Elapsed 2m 5s (remain 0m 57s) Loss: 0.1079 Grad: 1.1452 LR: 0.00002588
+Epoch: [1][560/787] Elapsed 2m 9s (remain 0m 52s) Loss: 0.1168 Grad: 1.3976 LR: 0.00002572
+Epoch: [1][580/787] Elapsed 2m 14s (remain 0m 48s) Loss: 0.1766 Grad: 1.1770 LR: 0.00002557
+Epoch: [1][600/787] Elapsed 2m 19s (remain 0m 43s) Loss: 0.0833 Grad: 1.5949 LR: 0.00002542
+Epoch: [1][620/787] Elapsed 2m 23s (remain 0m 38s) Loss: 0.0989 Grad: 1.2263 LR: 0.00002527
+Epoch: [1][640/787] Elapsed 2m 28s (remain 0m 34s) Loss: 0.0759 Grad: 1.1414 LR: 0.00002511
+Epoch: [1][660/787] Elapsed 2m 32s (remain 0m 29s) Loss: 0.1274 Grad: 1.6587 LR: 0.00002496
+Epoch: [1][680/787] Elapsed 2m 37s (remain 0m 24s) Loss: 0.0889 Grad: 1.4164 LR: 0.00002481
+Epoch: [1][700/787] Elapsed 2m 42s (remain 0m 20s) Loss: 0.1058 Grad: 1.7620 LR: 0.00002466
+Epoch: [1][720/787] Elapsed 2m 46s (remain 0m 15s) Loss: 0.0843 Grad: 0.8257 LR: 0.00002450
+Epoch: [1][740/787] Elapsed 2m 51s (remain 0m 11s) Loss: 0.1273 Grad: 1.2945 LR: 0.00002435
+Epoch: [1][760/787] Elapsed 2m 55s (remain 0m 6s) Loss: 0.1205 Grad: 1.6443 LR: 0.00002420
+Epoch: [1][780/787] Elapsed 2m 60s (remain 0m 1s) Loss: 0.0906 Grad: 0.9266 LR: 0.00002405
+Epoch: [1][786/787] Elapsed 3m 1s (remain 0m 0s) Loss: 0.0903 Grad: 1.2192 LR: 0.00002400
+Training state saved: res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123_train_state.bin (next epoch 2)
+Epoch 1 - Train loss: 0.337604
+Epoch 1 - Val  Precision: 0.471380 Recall: 0.586592 F1: 0.522713
+Epoch 1 - Test Precision: 0.572650 Recall: 0.651636 F1: 0.609595
+Epoch 1 - Val  Asp F1: 0.696139 Senti macro-F1: 0.336128 Pair F1: 0.522713
+Epoch 1 - Test Asp F1: 0.743377 Senti macro-F1: 0.365875 Pair F1: 0.609595
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/paraphrase_res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123.jsonl
+Best checkpoint: res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123_best.bin
+Training state saved: res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123_train_state.bin (next epoch 2)
+Epoch: [2][0/787] Elapsed 0m 1s (remain 6m 42s) Loss: 0.0616 Grad: 0.7718 LR: 0.00002399
+Epoch: [2][20/787] Elapsed 0m 5s (remain 3m 6s) Loss: 0.0647 Grad: 0.8086 LR: 0.00002384
+Epoch: [2][40/787] Elapsed 0m 10s (remain 2m 56s) Loss: 0.1088 Grad: 1.0701 LR: 0.00002369
+Epoch: [2][60/787] Elapsed 0m 14s (remain 2m 50s) Loss: 0.0850 Grad: 1.0889 LR: 0.00002353
+Epoch: [2][80/787] Elapsed 0m 19s (remain 2m 44s) Loss: 0.1296 Grad: 1.5933 LR: 0.00002338
+Epoch: [2][100/787] Elapsed 0m 23s (remain 2m 39s) Loss: 0.0658 Grad: 0.9506 LR: 0.00002323
+Epoch: [2][120/787] Elapsed 0m 28s (remain 2m 34s) Loss: 0.1613 Grad: 1.2555 LR: 0.00002308
+Epoch: [2][140/787] Elapsed 0m 33s (remain 2m 29s) Loss: 0.0852 Grad: 0.9895 LR: 0.00002293
+Epoch: [2][160/787] Elapsed 0m 37s (remain 2m 24s) Loss: 0.1446 Grad: 1.4492 LR: 0.00002277
+Epoch: [2][180/787] Elapsed 0m 42s (remain 2m 20s) Loss: 0.0586 Grad: 0.7609 LR: 0.00002262
+Epoch: [2][200/787] Elapsed 0m 46s (remain 2m 15s) Loss: 0.0464 Grad: 2.1766 LR: 0.00002247
+Epoch: [2][220/787] Elapsed 0m 51s (remain 2m 10s) Loss: 0.0860 Grad: 1.1165 LR: 0.00002232
+Epoch: [2][240/787] Elapsed 0m 55s (remain 2m 6s) Loss: 0.0630 Grad: 0.7740 LR: 0.00002216
+Epoch: [2][260/787] Elapsed 1m 0s (remain 2m 1s) Loss: 0.1206 Grad: 0.8409 LR: 0.00002201
+Epoch: [2][280/787] Elapsed 1m 5s (remain 1m 56s) Loss: 0.0855 Grad: 1.0633 LR: 0.00002186
+Epoch: [2][300/787] Elapsed 1m 9s (remain 1m 52s) Loss: 0.0474 Grad: 0.8496 LR: 0.00002171
+Epoch: [2][320/787] Elapsed 1m 14s (remain 1m 47s) Loss: 0.0709 Grad: 1.1928 LR: 0.00002155
+Epoch: [2][340/787] Elapsed 1m 18s (remain 1m 42s) Loss: 0.0738 Grad: 0.8978 LR: 0.00002140
+Epoch: [2][360/787] Elapsed 1m 23s (remain 1m 38s) Loss: 0.0880 Grad: 1.0960 LR: 0.00002125
+Epoch: [2][380/787] Elapsed 1m 28s (remain 1m 33s) Loss: 0.0919 Grad: 1.1604 LR: 0.00002110
+Epoch: [2][400/787] Elapsed 1m 32s (remain 1m 29s) Loss: 0.0593 Grad: 1.1519 LR: 0.00002094
+Epoch: [2][420/787] Elapsed 1m 37s (remain 1m 24s) Loss: 0.0874 Grad: 1.3105 LR: 0.00002079
+Epoch: [2][440/787] Elapsed 1m 41s (remain 1m 19s) Loss: 0.0684 Grad: 1.1335 LR: 0.00002064
+Epoch: [2][460/787] Elapsed 1m 46s (remain 1m 15s) Loss: 0.1235 Grad: 1.8698 LR: 0.00002049
+Epoch: [2][480/787] Elapsed 1m 50s (remain 1m 10s) Loss: 0.0327 Grad: 0.7190 LR: 0.00002033
+Epoch: [2][500/787] Elapsed 1m 55s (remain 1m 6s) Loss: 0.1167 Grad: 1.3516 LR: 0.00002018
+Epoch: [2][520/787] Elapsed 1m 60s (remain 1m 1s) Loss: 0.0588 Grad: 0.6593 LR: 0.00002003
+Epoch: [2][540/787] Elapsed 2m 4s (remain 0m 56s) Loss: 0.1099 Grad: 1.4729 LR: 0.00001988
+Epoch: [2][560/787] Elapsed 2m 9s (remain 0m 52s) Loss: 0.0772 Grad: 0.9500 LR: 0.00001972
+Epoch: [2][580/787] Elapsed 2m 13s (remain 0m 47s) Loss: 0.0757 Grad: 1.3314 LR: 0.00001957
+Epoch: [2][600/787] Elapsed 2m 18s (remain 0m 43s) Loss: 0.1157 Grad: 1.0773 LR: 0.00001942
+Epoch: [2][620/787] Elapsed 2m 22s (remain 0m 38s) Loss: 0.1395 Grad: 1.8284 LR: 0.00001927
+Epoch: [2][640/787] Elapsed 2m 27s (remain 0m 33s) Loss: 0.0478 Grad: 0.9461 LR: 0.00001911
+Epoch: [2][660/787] Elapsed 2m 32s (remain 0m 29s) Loss: 0.1219 Grad: 1.6074 LR: 0.00001896
+Epoch: [2][680/787] Elapsed 2m 36s (remain 0m 24s) Loss: 0.0674 Grad: 0.8077 LR: 0.00001881
+Epoch: [2][700/787] Elapsed 2m 41s (remain 0m 20s) Loss: 0.0438 Grad: 0.8192 LR: 0.00001866
+Epoch: [2][720/787] Elapsed 2m 45s (remain 0m 15s) Loss: 0.1014 Grad: 1.2095 LR: 0.00001850
+Epoch: [2][740/787] Elapsed 2m 50s (remain 0m 11s) Loss: 0.0483 Grad: 1.0663 LR: 0.00001835
+Epoch: [2][760/787] Elapsed 2m 54s (remain 0m 6s) Loss: 0.0383 Grad: 0.6906 LR: 0.00001820
+Epoch: [2][780/787] Elapsed 2m 59s (remain 0m 1s) Loss: 0.0397 Grad: 0.6747 LR: 0.00001805
+Epoch: [2][786/787] Elapsed 3m 0s (remain 0m 0s) Loss: 0.0403 Grad: 0.9771 LR: 0.00001800
+Training state saved: res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123_train_state.bin (next epoch 3)
+Epoch 2 - Train loss: 0.087322
+Epoch 2 - Val  Precision: 0.480942 Recall: 0.599162 F1: 0.533582
+Epoch 2 - Test Precision: 0.571094 Recall: 0.646331 F1: 0.606387
+Epoch 2 - Val  Asp F1: 0.698195 Senti macro-F1: 0.358935 Pair F1: 0.533582
+Epoch 2 - Test Asp F1: 0.740556 Senti macro-F1: 0.379722 Pair F1: 0.606387
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/paraphrase_res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123.jsonl
+Best checkpoint: res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123_best.bin
+Training state saved: res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123_train_state.bin (next epoch 3)
+Epoch: [3][0/787] Elapsed 0m 1s (remain 6m 46s) Loss: 0.0660 Grad: 1.2871 LR: 0.00001799
+Epoch: [3][20/787] Elapsed 0m 5s (remain 3m 6s) Loss: 0.0891 Grad: 1.0614 LR: 0.00001784
+Epoch: [3][40/787] Elapsed 0m 10s (remain 2m 56s) Loss: 0.0373 Grad: 0.7773 LR: 0.00001769
+Epoch: [3][60/787] Elapsed 0m 14s (remain 2m 49s) Loss: 0.0499 Grad: 0.7880 LR: 0.00001753
+Epoch: [3][80/787] Elapsed 0m 19s (remain 2m 44s) Loss: 0.0301 Grad: 1.0411 LR: 0.00001738
+Epoch: [3][100/787] Elapsed 0m 23s (remain 2m 39s) Loss: 0.0573 Grad: 1.4247 LR: 0.00001723
+Epoch: [3][120/787] Elapsed 0m 28s (remain 2m 34s) Loss: 0.0643 Grad: 1.1413 LR: 0.00001708
+Epoch: [3][140/787] Elapsed 0m 33s (remain 2m 29s) Loss: 0.0551 Grad: 0.9460 LR: 0.00001693
+Epoch: [3][160/787] Elapsed 0m 37s (remain 2m 24s) Loss: 0.0740 Grad: 1.2852 LR: 0.00001677
+Epoch: [3][180/787] Elapsed 0m 42s (remain 2m 20s) Loss: 0.0812 Grad: 1.3999 LR: 0.00001662
+Epoch: [3][200/787] Elapsed 0m 46s (remain 2m 15s) Loss: 0.0760 Grad: 0.9658 LR: 0.00001647
+Epoch: [3][220/787] Elapsed 0m 51s (remain 2m 10s) Loss: 0.0377 Grad: 0.6111 LR: 0.00001632
+Epoch: [3][240/787] Elapsed 0m 55s (remain 2m 6s) Loss: 0.1051 Grad: 1.3081 LR: 0.00001616
+Epoch: [3][260/787] Elapsed 1m 0s (remain 2m 1s) Loss: 0.0548 Grad: 1.2394 LR: 0.00001601
+Epoch: [3][280/787] Elapsed 1m 5s (remain 1m 56s) Loss: 0.0846 Grad: 1.1846 LR: 0.00001586
+Epoch: [3][300/787] Elapsed 1m 9s (remain 1m 52s) Loss: 0.0794 Grad: 0.8634 LR: 0.00001571
+Epoch: [3][320/787] Elapsed 1m 14s (remain 1m 47s) Loss: 0.0642 Grad: 0.9032 LR: 0.00001555
+Epoch: [3][340/787] Elapsed 1m 18s (remain 1m 43s) Loss: 0.1026 Grad: 1.4300 LR: 0.00001540
+Epoch: [3][360/787] Elapsed 1m 23s (remain 1m 38s) Loss: 0.0857 Grad: 1.3391 LR: 0.00001525
+Epoch: [3][380/787] Elapsed 1m 28s (remain 1m 33s) Loss: 0.0641 Grad: 0.8626 LR: 0.00001510
+Epoch: [3][400/787] Elapsed 1m 32s (remain 1m 29s) Loss: 0.0752 Grad: 1.0522 LR: 0.00001494
+Epoch: [3][420/787] Elapsed 1m 37s (remain 1m 24s) Loss: 0.0641 Grad: 0.7418 LR: 0.00001479
+Epoch: [3][440/787] Elapsed 1m 41s (remain 1m 19s) Loss: 0.0675 Grad: 1.4105 LR: 0.00001464
+Epoch: [3][460/787] Elapsed 1m 46s (remain 1m 15s) Loss: 0.0845 Grad: 1.2473 LR: 0.00001449
+Epoch: [3][480/787] Elapsed 1m 50s (remain 1m 10s) Loss: 0.0837 Grad: 2.2337 LR: 0.00001433
+Epoch: [3][500/787] Elapsed 1m 55s (remain 1m 6s) Loss: 0.0928 Grad: 1.1591 LR: 0.00001418
+Epoch: [3][520/787] Elapsed 1m 60s (remain 1m 1s) Loss: 0.0580 Grad: 0.7809 LR: 0.00001403
+Epoch: [3][540/787] Elapsed 2m 4s (remain 0m 56s) Loss: 0.0634 Grad: 0.9808 LR: 0.00001388
+Epoch: [3][560/787] Elapsed 2m 9s (remain 0m 52s) Loss: 0.1134 Grad: 0.9984 LR: 0.00001372
+Epoch: [3][580/787] Elapsed 2m 13s (remain 0m 47s) Loss: 0.0824 Grad: 0.9791 LR: 0.00001357
+Epoch: [3][600/787] Elapsed 2m 18s (remain 0m 43s) Loss: 0.0776 Grad: 1.0627 LR: 0.00001342
+Epoch: [3][620/787] Elapsed 2m 23s (remain 0m 38s) Loss: 0.0404 Grad: 0.7011 LR: 0.00001327
+Epoch: [3][640/787] Elapsed 2m 27s (remain 0m 34s) Loss: 0.0921 Grad: 1.1441 LR: 0.00001311
+Epoch: [3][660/787] Elapsed 2m 32s (remain 0m 29s) Loss: 0.1113 Grad: 1.4519 LR: 0.00001296
+Epoch: [3][680/787] Elapsed 2m 36s (remain 0m 24s) Loss: 0.0482 Grad: 0.9844 LR: 0.00001281
+Epoch: [3][700/787] Elapsed 2m 41s (remain 0m 20s) Loss: 0.0540 Grad: 1.0779 LR: 0.00001266
+Epoch: [3][720/787] Elapsed 2m 45s (remain 0m 15s) Loss: 0.0681 Grad: 0.9273 LR: 0.00001250
+Epoch: [3][740/787] Elapsed 2m 50s (remain 0m 11s) Loss: 0.0632 Grad: 1.1405 LR: 0.00001235
+Epoch: [3][760/787] Elapsed 2m 55s (remain 0m 6s) Loss: 0.0447 Grad: 0.7124 LR: 0.00001220
+Epoch: [3][780/787] Elapsed 2m 59s (remain 0m 1s) Loss: 0.0276 Grad: 0.7600 LR: 0.00001205
+Epoch: [3][786/787] Elapsed 3m 0s (remain 0m 0s) Loss: 0.0998 Grad: 2.0967 LR: 0.00001200
+Training state saved: res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123_train_state.bin (next epoch 4)
+Epoch 3 - Train loss: 0.065907
+Epoch 3 - Val  Precision: 0.467760 Recall: 0.597765 F1: 0.524831
+Epoch 3 - Test Precision: 0.550265 Recall: 0.643678 F1: 0.593317
+Epoch 3 - Val  Asp F1: 0.685890 Senti macro-F1: 0.360664 Pair F1: 0.524831
+Epoch 3 - Test Asp F1: 0.738989 Senti macro-F1: 0.366889 Pair F1: 0.593317
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/paraphrase_res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123.jsonl
+Training state saved: res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123_train_state.bin (next epoch 4)
+Epoch: [4][0/787] Elapsed 0m 0s (remain 6m 30s) Loss: 0.0619 Grad: 0.9216 LR: 0.00001199
+Epoch: [4][20/787] Elapsed 0m 5s (remain 3m 5s) Loss: 0.0738 Grad: 1.3500 LR: 0.00001184
+Epoch: [4][40/787] Elapsed 0m 10s (remain 2m 55s) Loss: 0.0498 Grad: 0.6643 LR: 0.00001169
+Epoch: [4][60/787] Elapsed 0m 14s (remain 2m 49s) Loss: 0.0504 Grad: 0.9022 LR: 0.00001153
+Epoch: [4][80/787] Elapsed 0m 19s (remain 2m 44s) Loss: 0.0402 Grad: 0.7137 LR: 0.00001138
+Epoch: [4][100/787] Elapsed 0m 23s (remain 2m 39s) Loss: 0.0399 Grad: 0.6987 LR: 0.00001123
+Epoch: [4][120/787] Elapsed 0m 28s (remain 2m 34s) Loss: 0.0681 Grad: 1.2628 LR: 0.00001108
+Epoch: [4][140/787] Elapsed 0m 33s (remain 2m 29s) Loss: 0.0722 Grad: 0.9558 LR: 0.00001093
+Epoch: [4][160/787] Elapsed 0m 37s (remain 2m 24s) Loss: 0.0582 Grad: 0.6800 LR: 0.00001077
+Epoch: [4][180/787] Elapsed 0m 42s (remain 2m 20s) Loss: 0.1176 Grad: 0.7997 LR: 0.00001062
+Epoch: [4][200/787] Elapsed 0m 46s (remain 2m 15s) Loss: 0.1142 Grad: 1.0921 LR: 0.00001047
+Epoch: [4][220/787] Elapsed 0m 51s (remain 2m 10s) Loss: 0.0803 Grad: 1.1988 LR: 0.00001032
+Epoch: [4][240/787] Elapsed 0m 55s (remain 2m 6s) Loss: 0.0356 Grad: 0.8735 LR: 0.00001016
+Epoch: [4][260/787] Elapsed 1m 0s (remain 2m 1s) Loss: 0.0882 Grad: 1.1416 LR: 0.00001001
+Epoch: [4][280/787] Elapsed 1m 5s (remain 1m 56s) Loss: 0.1054 Grad: 1.2523 LR: 0.00000986
+Epoch: [4][300/787] Elapsed 1m 9s (remain 1m 52s) Loss: 0.0373 Grad: 0.6940 LR: 0.00000971
+Epoch: [4][320/787] Elapsed 1m 14s (remain 1m 47s) Loss: 0.0631 Grad: 1.0125 LR: 0.00000955
+Epoch: [4][340/787] Elapsed 1m 18s (remain 1m 43s) Loss: 0.0399 Grad: 0.7899 LR: 0.00000940
+Epoch: [4][360/787] Elapsed 1m 23s (remain 1m 38s) Loss: 0.0855 Grad: 1.0017 LR: 0.00000925
+Epoch: [4][380/787] Elapsed 1m 28s (remain 1m 33s) Loss: 0.0428 Grad: 0.6778 LR: 0.00000910
+Epoch: [4][400/787] Elapsed 1m 32s (remain 1m 29s) Loss: 0.0384 Grad: 1.2421 LR: 0.00000894
+Epoch: [4][420/787] Elapsed 1m 37s (remain 1m 24s) Loss: 0.0337 Grad: 0.5739 LR: 0.00000879
+Epoch: [4][440/787] Elapsed 1m 41s (remain 1m 19s) Loss: 0.0759 Grad: 1.3136 LR: 0.00000864
+Epoch: [4][460/787] Elapsed 1m 46s (remain 1m 15s) Loss: 0.0343 Grad: 0.7251 LR: 0.00000849
+Epoch: [4][480/787] Elapsed 1m 50s (remain 1m 10s) Loss: 0.0666 Grad: 1.2427 LR: 0.00000833
+Epoch: [4][500/787] Elapsed 1m 55s (remain 1m 6s) Loss: 0.0544 Grad: 0.8592 LR: 0.00000818
+Epoch: [4][520/787] Elapsed 1m 60s (remain 1m 1s) Loss: 0.0329 Grad: 0.6697 LR: 0.00000803
+Epoch: [4][540/787] Elapsed 2m 4s (remain 0m 56s) Loss: 0.0446 Grad: 0.7404 LR: 0.00000788
+Epoch: [4][560/787] Elapsed 2m 9s (remain 0m 52s) Loss: 0.0366 Grad: 0.7470 LR: 0.00000772
+Epoch: [4][580/787] Elapsed 2m 13s (remain 0m 47s) Loss: 0.0735 Grad: 1.2219 LR: 0.00000757
+Epoch: [4][600/787] Elapsed 2m 18s (remain 0m 43s) Loss: 0.0270 Grad: 0.6428 LR: 0.00000742
+Epoch: [4][620/787] Elapsed 2m 22s (remain 0m 38s) Loss: 0.0748 Grad: 1.0078 LR: 0.00000727
+Epoch: [4][640/787] Elapsed 2m 27s (remain 0m 33s) Loss: 0.0414 Grad: 0.8227 LR: 0.00000711
+Epoch: [4][660/787] Elapsed 2m 32s (remain 0m 29s) Loss: 0.0938 Grad: 1.6874 LR: 0.00000696
+Epoch: [4][680/787] Elapsed 2m 36s (remain 0m 24s) Loss: 0.0540 Grad: 1.1629 LR: 0.00000681
+Epoch: [4][700/787] Elapsed 2m 41s (remain 0m 20s) Loss: 0.0511 Grad: 1.2024 LR: 0.00000666
+Epoch: [4][720/787] Elapsed 2m 45s (remain 0m 15s) Loss: 0.0333 Grad: 0.9277 LR: 0.00000650
+Epoch: [4][740/787] Elapsed 2m 50s (remain 0m 11s) Loss: 0.0563 Grad: 0.7118 LR: 0.00000635
+Epoch: [4][760/787] Elapsed 2m 55s (remain 0m 6s) Loss: 0.0608 Grad: 1.0976 LR: 0.00000620
+Epoch: [4][780/787] Elapsed 2m 59s (remain 0m 1s) Loss: 0.0705 Grad: 0.9679 LR: 0.00000605
+Epoch: [4][786/787] Elapsed 3m 0s (remain 0m 0s) Loss: 0.0298 Grad: 0.5409 LR: 0.00000600
+Training state saved: res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123_train_state.bin (next epoch 5)
+Epoch 4 - Train loss: 0.056968
+Epoch 4 - Val  Precision: 0.466304 Recall: 0.599162 F1: 0.524450
+Epoch 4 - Test Precision: 0.562548 Recall: 0.648099 F1: 0.602301
+Epoch 4 - Val  Asp F1: 0.692355 Senti macro-F1: 0.356320 Pair F1: 0.524450
+Epoch 4 - Test Asp F1: 0.740954 Senti macro-F1: 0.376934 Pair F1: 0.602301
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/paraphrase_res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123.jsonl
+Training state saved: res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123_train_state.bin (next epoch 5)
+Epoch: [5][0/787] Elapsed 0m 1s (remain 6m 46s) Loss: 0.0311 Grad: 0.6100 LR: 0.00000599
+Epoch: [5][20/787] Elapsed 0m 5s (remain 3m 6s) Loss: 0.0879 Grad: 1.1716 LR: 0.00000584
+Epoch: [5][40/787] Elapsed 0m 10s (remain 2m 56s) Loss: 0.0311 Grad: 0.5909 LR: 0.00000569
+Epoch: [5][60/787] Elapsed 0m 14s (remain 2m 50s) Loss: 0.0480 Grad: 1.1806 LR: 0.00000553
+Epoch: [5][80/787] Elapsed 0m 19s (remain 2m 44s) Loss: 0.0479 Grad: 0.9637 LR: 0.00000538
+Epoch: [5][100/787] Elapsed 0m 23s (remain 2m 39s) Loss: 0.0565 Grad: 0.9096 LR: 0.00000523
+Epoch: [5][120/787] Elapsed 0m 28s (remain 2m 34s) Loss: 0.0447 Grad: 0.6351 LR: 0.00000508
+Epoch: [5][140/787] Elapsed 0m 33s (remain 2m 29s) Loss: 0.0624 Grad: 0.7817 LR: 0.00000493
+Epoch: [5][160/787] Elapsed 0m 37s (remain 2m 25s) Loss: 0.1013 Grad: 1.0762 LR: 0.00000477
+Epoch: [5][180/787] Elapsed 0m 42s (remain 2m 20s) Loss: 0.0413 Grad: 0.7723 LR: 0.00000462
+Epoch: [5][200/787] Elapsed 0m 46s (remain 2m 15s) Loss: 0.0569 Grad: 1.1862 LR: 0.00000447
+Epoch: [5][220/787] Elapsed 0m 51s (remain 2m 10s) Loss: 0.0335 Grad: 0.6382 LR: 0.00000432
+Epoch: [5][240/787] Elapsed 0m 55s (remain 2m 6s) Loss: 0.0299 Grad: 0.9757 LR: 0.00000416
+Epoch: [5][260/787] Elapsed 1m 0s (remain 2m 1s) Loss: 0.0619 Grad: 0.9569 LR: 0.00000401
+Epoch: [5][280/787] Elapsed 1m 5s (remain 1m 56s) Loss: 0.0342 Grad: 0.5793 LR: 0.00000386
+Epoch: [5][300/787] Elapsed 1m 9s (remain 1m 52s) Loss: 0.0445 Grad: 1.0632 LR: 0.00000371
+Epoch: [5][320/787] Elapsed 1m 14s (remain 1m 47s) Loss: 0.0700 Grad: 0.9045 LR: 0.00000355
+Epoch: [5][340/787] Elapsed 1m 18s (remain 1m 43s) Loss: 0.0536 Grad: 1.2215 LR: 0.00000340
+Epoch: [5][360/787] Elapsed 1m 23s (remain 1m 38s) Loss: 0.0529 Grad: 0.9587 LR: 0.00000325
+Epoch: [5][380/787] Elapsed 1m 28s (remain 1m 33s) Loss: 0.0443 Grad: 1.0301 LR: 0.00000310
+Epoch: [5][400/787] Elapsed 1m 32s (remain 1m 29s) Loss: 0.0596 Grad: 1.0743 LR: 0.00000294
+Epoch: [5][420/787] Elapsed 1m 37s (remain 1m 24s) Loss: 0.0235 Grad: 0.7118 LR: 0.00000279
+Epoch: [5][440/787] Elapsed 1m 41s (remain 1m 19s) Loss: 0.0231 Grad: 0.4657 LR: 0.00000264
+Epoch: [5][460/787] Elapsed 1m 46s (remain 1m 15s) Loss: 0.0513 Grad: 0.9358 LR: 0.00000249
+Epoch: [5][480/787] Elapsed 1m 50s (remain 1m 10s) Loss: 0.0312 Grad: 0.5041 LR: 0.00000233
+Epoch: [5][500/787] Elapsed 1m 55s (remain 1m 6s) Loss: 0.0593 Grad: 0.9428 LR: 0.00000218
+Epoch: [5][520/787] Elapsed 1m 60s (remain 1m 1s) Loss: 0.0767 Grad: 0.8827 LR: 0.00000203
+Epoch: [5][540/787] Elapsed 2m 4s (remain 0m 56s) Loss: 0.0845 Grad: 0.9936 LR: 0.00000188
+Epoch: [5][560/787] Elapsed 2m 9s (remain 0m 52s) Loss: 0.0549 Grad: 0.8302 LR: 0.00000172
+Epoch: [5][580/787] Elapsed 2m 13s (remain 0m 47s) Loss: 0.0210 Grad: 0.5936 LR: 0.00000157
+Epoch: [5][600/787] Elapsed 2m 18s (remain 0m 43s) Loss: 0.0252 Grad: 0.5399 LR: 0.00000142
+Epoch: [5][620/787] Elapsed 2m 23s (remain 0m 38s) Loss: 0.0653 Grad: 0.9568 LR: 0.00000127
+Epoch: [5][640/787] Elapsed 2m 27s (remain 0m 34s) Loss: 0.0614 Grad: 1.0278 LR: 0.00000111
+Epoch: [5][660/787] Elapsed 2m 32s (remain 0m 29s) Loss: 0.0353 Grad: 0.6281 LR: 0.00000096
+Epoch: [5][680/787] Elapsed 2m 36s (remain 0m 24s) Loss: 0.0352 Grad: 0.7515 LR: 0.00000081
+Epoch: [5][700/787] Elapsed 2m 41s (remain 0m 20s) Loss: 0.0676 Grad: 1.1374 LR: 0.00000066
+Epoch: [5][720/787] Elapsed 2m 45s (remain 0m 15s) Loss: 0.0568 Grad: 0.8430 LR: 0.00000050
+Epoch: [5][740/787] Elapsed 2m 50s (remain 0m 11s) Loss: 0.0397 Grad: 0.7800 LR: 0.00000035
+Epoch: [5][760/787] Elapsed 2m 55s (remain 0m 6s) Loss: 0.0472 Grad: 0.8053 LR: 0.00000020
+Epoch: [5][780/787] Elapsed 2m 59s (remain 0m 1s) Loss: 0.0334 Grad: 1.0611 LR: 0.00000005
+Epoch: [5][786/787] Elapsed 3m 0s (remain 0m 0s) Loss: 0.0277 Grad: 0.8155 LR: 0.00000000
+Training state saved: res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123_train_state.bin (next epoch 6)
+Epoch 5 - Train loss: 0.053561
+Epoch 5 - Val  Precision: 0.468716 Recall: 0.596369 F1: 0.524892
+Epoch 5 - Test Precision: 0.562357 Recall: 0.649867 F1: 0.602953
+Epoch 5 - Val  Asp F1: 0.690037 Senti macro-F1: 0.355372 Pair F1: 0.524892
+Epoch 5 - Test Asp F1: 0.738095 Senti macro-F1: 0.375612 Pair F1: 0.602953
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/paraphrase_res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123.jsonl
+Training state saved: res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123_train_state.bin (next epoch 6)
+Best Val pair score: 0.533582 | Paired Test F1: 0.606387 | Checkpoint: res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123_best.bin

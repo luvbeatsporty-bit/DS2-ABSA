@@ -1,0 +1,9 @@
+{
+  "checkpoint_path": "<PROJECT_ROOT>/outputs/res14_e3a_oversample_20261206/checkpoints/best_dev_four_class.bin",
+  "bert_model_path": "bert-base-uncased",
+  "device": "mps",
+  "max_length": 128,
+  "random_seed": 123,
+  "upload_dir": "data/uploads",
+  "result_dir": "data/results"
+}

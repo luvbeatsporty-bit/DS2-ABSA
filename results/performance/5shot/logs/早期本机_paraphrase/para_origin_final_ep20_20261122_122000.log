@@ -1,0 +1,54 @@
+
+===== para_origin_final_ep20 START 20261122_122000 =====
+CMD: ${CONDA_PREFIX}/envs/ai_env/bin/python train_paraphrase.py --model_path ${HOME}/Desktop/复现论文（2）/models/t5-base --domain res --dataset all --mode train_sft --engine origin --num_shots 5 --type mix --iter 0 --pre outputs/checkpoints/paraphrase/t5_origin_init_seed123.bin --epochs 20 --batch_size 8 --learning_rate 1e-4 --val_batch_size 64 --max_len 128 --seed 123 --device mps --log_step 30 --num_warmup_steps 0 --max_grad_norm 1.0 --num_workers 4 --resume auto
+MEMGUARD WARMUP: first 90s using hard floor 2.50 GiB (model loading peak tolerated; normal line 3.00 GiB)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${CONDA_PREFIX}/envs/ai_env/lib/python3.10/site-packages/torchvision/io/image.py:14: UserWarning: Failed to load image Python extension: 'dlopen(${CONDA_PREFIX}/envs/ai_env/lib/python3.10/site-packages/torchvision/image.so, 0x0006): Library not loaded: @rpath/libjpeg.9.dylib
+  Referenced from: <0B7EB158-53DC-3403-8A49-22178CAB4612> ${CONDA_PREFIX}/envs/ai_env/lib/python3.10/site-packages/torchvision/image.so
+  Reason: tried: '${CONDA_PREFIX}/envs/ai_env/lib/python3.10/site-packages/torchvision/../../../libjpeg.9.dylib' (no such file), '${CONDA_PREFIX}/envs/ai_env/lib/python3.10/site-packages/torchvision/../../../libjpeg.9.dylib' (no such file), '${CONDA_PREFIX}/envs/ai_env/lib/python3.10/lib-dynload/../../libjpeg.9.dylib' (no such file), '${CONDA_PREFIX}/envs/ai_env/bin/../lib/libjpeg.9.dylib' (no such file)'If you don't plan on using image functionality from `torchvision.io`, you can ignore this warning. Otherwise, there might be something wrong with your environment. Did you have `libjpeg` or `libpng` installed before building `torchvision` from source?
+  warn(
+${HOME}/Desktop/复现论文（2）/DS2-ABSA-main/utils/seq2seq_train.py:340: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  torch.load(ckpt_path(args.pre, family), map_location=device)
+${HOME}/Desktop/复现论文（2）/DS2-ABSA-main/utils/seq2seq_train.py:360: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state = torch.load(resume_path, map_location="cpu")
+Family: paraphrase | Domain: res | Iteration: 0 | Training samples: 122
+Loading checkpoint: t5_origin_init_seed123.bin
+Resumed from res_all5_origin_mix_sft_iter0_seed123_train_state.bin at epoch 20 (best Val F1 0.523529)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/DS2-ABSA-main/utils/seq2seq_train.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=use_bf16, dtype=torch.bfloat16):
+Passing a tuple of `past_key_values` is deprecated and will be removed in Transformers v4.48.0. You should pass an instance of `EncoderDecoderCache` instead, e.g. `past_key_values=EncoderDecoderCache.from_legacy_cache(past_key_values)`.
+Epoch: [20][0/16] Elapsed 0m 5s (remain 1m 14s) Loss: 0.0029 Grad: 0.1692 LR: 0.00000000
+Epoch: [20][15/16] Elapsed 0m 17s (remain 0m 0s) Loss: 0.0077 Grad: 0.4026 LR: 0.00000000
+Training state saved: res_all5_origin_mix_sft_iter0_seed123_train_state.bin (next epoch 21)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+MEMGUARD WARMUP END: resuming normal line 3.00 GiB
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch 20 - Train loss: 0.021367
+Epoch 20 - Val  Precision: 0.528788 Recall: 0.487430 F1: 0.507267
+Epoch 20 - Test Precision: 0.625000 Recall: 0.579134 F1: 0.601193
+Training state saved: res_all5_origin_mix_sft_iter0_seed123_train_state.bin (next epoch 21)
+Best Val F1: 0.523529 | Paired Test F1: 0.604995 | Checkpoint: res_all5_origin_mix_sft_iter0_seed123_best.bin
+===== para_origin_final_ep20 END 20261122_122301 RC=0 =====

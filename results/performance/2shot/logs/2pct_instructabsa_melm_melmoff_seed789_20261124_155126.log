@@ -1,0 +1,233 @@
+TF32 kernels enabled.
+cuDNN benchmark enabled.
+Family: instructabsa | Domain: res | Iteration: 0 | Training samples: 278
+Batch config: micro_bs=8 x accum=1 = effective_bs=8 | steps/epoch=35 | total_steps=700
+${AUTODL_TMP}/DS2-ABSA-main/utils/seq2seq_train.py:243: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=use_bf16, dtype=torch.bfloat16):
+Passing a tuple of `past_key_values` is deprecated and will be removed in Transformers v4.48.0. You should pass an instance of `EncoderDecoderCache` instead, e.g. `past_key_values=EncoderDecoderCache.from_legacy_cache(past_key_values)`.
+Epoch: [1][0/35] Elapsed 0m 2s (remain 0m 51s) Loss: 1.5812 Grad: 9.1567 LR: 0.00009986
+Epoch: [1][20/35] Elapsed 0m 9s (remain 0m 6s) Loss: 0.3424 Grad: 3.7125 LR: 0.00009700
+Epoch: [1][34/35] Elapsed 0m 13s (remain 0m 0s) Loss: 0.0644 Grad: 1.7398 LR: 0.00009500
+Training state skipped (--no_save_state); finished epoch 1
+Epoch 1 - Train loss: 0.437681
+Epoch 1 - Val  Precision: 0.608247 Recall: 0.412011 F1: 0.491257
+Epoch 1 - Test Precision: 0.700240 Recall: 0.516357 F1: 0.594402
+Epoch 1 - Val  Asp F1: 0.695000 Senti macro-F1: 0.322375 Pair F1: 0.491257
+Epoch 1 - Test Asp F1: 0.751527 Senti macro-F1: 0.355658 Pair F1: 0.594402
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmoff_key_iter0_seed789.jsonl
+Best checkpoint skipped (DS2_SKIP_CKPT=1): res_all2_melmoff_key_iter0_seed789_best.bin
+Training state skipped (--no_save_state); finished epoch 1
+Epoch: [2][0/35] Elapsed 0m 1s (remain 0m 18s) Loss: 0.1962 Grad: 3.1488 LR: 0.00009486
+Epoch: [2][20/35] Elapsed 0m 8s (remain 0m 5s) Loss: 0.0449 Grad: 11.6488 LR: 0.00009200
+Epoch: [2][34/35] Elapsed 0m 13s (remain 0m 0s) Loss: 0.0315 Grad: 2.2570 LR: 0.00009000
+Training state skipped (--no_save_state); finished epoch 2
+Epoch 2 - Train loss: 0.079871
+Epoch 2 - Val  Precision: 0.603839 Recall: 0.483240 F1: 0.536850
+Epoch 2 - Test Precision: 0.702419 Recall: 0.590628 F1: 0.641691
+Epoch 2 - Val  Asp F1: 0.717391 Senti macro-F1: 0.347537 Pair F1: 0.536850
+Epoch 2 - Test Asp F1: 0.770783 Senti macro-F1: 0.387884 Pair F1: 0.641691
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmoff_key_iter0_seed789.jsonl
+Best checkpoint skipped (DS2_SKIP_CKPT=1): res_all2_melmoff_key_iter0_seed789_best.bin
+Training state skipped (--no_save_state); finished epoch 2
+Epoch: [3][0/35] Elapsed 0m 1s (remain 0m 18s) Loss: 0.0036 Grad: 0.1665 LR: 0.00008986
+Epoch: [3][20/35] Elapsed 0m 8s (remain 0m 5s) Loss: 0.0375 Grad: 4.2014 LR: 0.00008700
+Epoch: [3][34/35] Elapsed 0m 13s (remain 0m 0s) Loss: 0.0224 Grad: 1.7124 LR: 0.00008500
+Training state skipped (--no_save_state); finished epoch 3
+Epoch 3 - Train loss: 0.060491
+Epoch 3 - Val  Precision: 0.551242 Recall: 0.495810 F1: 0.522059
+Epoch 3 - Test Precision: 0.660681 Recall: 0.618037 F1: 0.638648
+Epoch 3 - Val  Asp F1: 0.709345 Senti macro-F1: 0.326791 Pair F1: 0.522059
+Epoch 3 - Test Asp F1: 0.755027 Senti macro-F1: 0.390436 Pair F1: 0.638648
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmoff_key_iter0_seed789.jsonl
+Training state skipped (--no_save_state); finished epoch 3
+Epoch: [4][0/35] Elapsed 0m 1s (remain 0m 21s) Loss: 0.0009 Grad: 0.0516 LR: 0.00008486
+Epoch: [4][20/35] Elapsed 0m 8s (remain 0m 5s) Loss: 0.0031 Grad: 0.2598 LR: 0.00008200
+Epoch: [4][34/35] Elapsed 0m 13s (remain 0m 0s) Loss: 0.0002 Grad: 0.0169 LR: 0.00008000
+Training state skipped (--no_save_state); finished epoch 4
+Epoch 4 - Train loss: 0.023046
+Epoch 4 - Val  Precision: 0.495130 Recall: 0.425978 F1: 0.457958
+Epoch 4 - Test Precision: 0.624236 Recall: 0.541998 F1: 0.580218
+Epoch 4 - Val  Asp F1: 0.728775 Senti macro-F1: 0.291811 Pair F1: 0.457958
+Epoch 4 - Test Asp F1: 0.775936 Senti macro-F1: 0.338156 Pair F1: 0.580218
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmoff_key_iter0_seed789.jsonl
+Training state skipped (--no_save_state); finished epoch 4
+Epoch: [5][0/35] Elapsed 0m 1s (remain 0m 20s) Loss: 0.0132 Grad: 1.3944 LR: 0.00007986
+Epoch: [5][20/35] Elapsed 0m 8s (remain 0m 5s) Loss: 0.0208 Grad: 1.1321 LR: 0.00007700
+Epoch: [5][34/35] Elapsed 0m 13s (remain 0m 0s) Loss: 0.0037 Grad: 0.3737 LR: 0.00007500
+Training state skipped (--no_save_state); finished epoch 5
+Epoch 5 - Train loss: 0.020798
+Epoch 5 - Val  Precision: 0.584848 Recall: 0.539106 F1: 0.561047
+Epoch 5 - Test Precision: 0.657547 Recall: 0.616269 F1: 0.636239
+Epoch 5 - Val  Asp F1: 0.730182 Senti macro-F1: 0.364623 Pair F1: 0.561047
+Epoch 5 - Test Asp F1: 0.772603 Senti macro-F1: 0.391592 Pair F1: 0.636239
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmoff_key_iter0_seed789.jsonl
+Best checkpoint skipped (DS2_SKIP_CKPT=1): res_all2_melmoff_key_iter0_seed789_best.bin
+Training state skipped (--no_save_state); finished epoch 5
+Epoch: [6][0/35] Elapsed 0m 1s (remain 0m 19s) Loss: 0.0170 Grad: 1.4959 LR: 0.00007486
+Epoch: [6][20/35] Elapsed 0m 8s (remain 0m 5s) Loss: 0.0035 Grad: 0.1867 LR: 0.00007200
+Epoch: [6][34/35] Elapsed 0m 13s (remain 0m 0s) Loss: 0.0006 Grad: 0.0234 LR: 0.00007000
+Training state skipped (--no_save_state); finished epoch 6
+Epoch 6 - Train loss: 0.022899
+Epoch 6 - Val  Precision: 0.602236 Recall: 0.526536 F1: 0.561848
+Epoch 6 - Test Precision: 0.697395 Recall: 0.615385 F1: 0.653828
+Epoch 6 - Val  Asp F1: 0.721849 Senti macro-F1: 0.370299 Pair F1: 0.561848
+Epoch 6 - Test Asp F1: 0.781015 Senti macro-F1: 0.408175 Pair F1: 0.653828
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmoff_key_iter0_seed789.jsonl
+Best checkpoint skipped (DS2_SKIP_CKPT=1): res_all2_melmoff_key_iter0_seed789_best.bin
+Training state skipped (--no_save_state); finished epoch 6
+Epoch: [7][0/35] Elapsed 0m 1s (remain 0m 20s) Loss: 0.0037 Grad: 0.2654 LR: 0.00006986
+Epoch: [7][20/35] Elapsed 0m 8s (remain 0m 5s) Loss: 0.0202 Grad: 0.9101 LR: 0.00006700
+Epoch: [7][34/35] Elapsed 0m 13s (remain 0m 0s) Loss: 0.0010 Grad: 0.0781 LR: 0.00006500
+Training state skipped (--no_save_state); finished epoch 7
+Epoch 7 - Train loss: 0.018452
+Epoch 7 - Val  Precision: 0.628623 Recall: 0.484637 F1: 0.547319
+Epoch 7 - Test Precision: 0.718478 Recall: 0.584439 F1: 0.644564
+Epoch 7 - Val  Asp F1: 0.715075 Senti macro-F1: 0.368576 Pair F1: 0.547319
+Epoch 7 - Test Asp F1: 0.763902 Senti macro-F1: 0.405915 Pair F1: 0.644564
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmoff_key_iter0_seed789.jsonl
+Training state skipped (--no_save_state); finished epoch 7
+Epoch: [8][0/35] Elapsed 0m 1s (remain 0m 20s) Loss: 0.0015 Grad: 0.1331 LR: 0.00006486
+Epoch: [8][20/35] Elapsed 0m 8s (remain 0m 5s) Loss: 0.0496 Grad: 1.2986 LR: 0.00006200
+Epoch: [8][34/35] Elapsed 0m 13s (remain 0m 0s) Loss: 0.0001 Grad: 0.0038 LR: 0.00006000
+Training state skipped (--no_save_state); finished epoch 8
+Epoch 8 - Train loss: 0.006819
+Epoch 8 - Val  Precision: 0.597561 Recall: 0.547486 F1: 0.571429
+Epoch 8 - Test Precision: 0.683712 Recall: 0.638373 F1: 0.660265
+Epoch 8 - Val  Asp F1: 0.752735 Senti macro-F1: 0.386993 Pair F1: 0.571429
+Epoch 8 - Test Asp F1: 0.796339 Senti macro-F1: 0.419879 Pair F1: 0.660265
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmoff_key_iter0_seed789.jsonl
+Best checkpoint skipped (DS2_SKIP_CKPT=1): res_all2_melmoff_key_iter0_seed789_best.bin
+Training state skipped (--no_save_state); finished epoch 8
+Epoch: [9][0/35] Elapsed 0m 1s (remain 0m 18s) Loss: 0.0351 Grad: 1.7538 LR: 0.00005986
+Epoch: [9][20/35] Elapsed 0m 8s (remain 0m 5s) Loss: 0.0009 Grad: 0.0555 LR: 0.00005700
+Epoch: [9][34/35] Elapsed 0m 13s (remain 0m 0s) Loss: 0.0013 Grad: 0.0750 LR: 0.00005500
+Training state skipped (--no_save_state); finished epoch 9
+Epoch 9 - Train loss: 0.016428
+Epoch 9 - Val  Precision: 0.502398 Recall: 0.585196 F1: 0.540645
+Epoch 9 - Test Precision: 0.587869 Recall: 0.668435 F1: 0.625569
+Epoch 9 - Val  Asp F1: 0.715300 Senti macro-F1: 0.357841 Pair F1: 0.540645
+Epoch 9 - Test Asp F1: 0.769677 Senti macro-F1: 0.383399 Pair F1: 0.625569
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmoff_key_iter0_seed789.jsonl
+Training state skipped (--no_save_state); finished epoch 9
+Epoch: [10][0/35] Elapsed 0m 1s (remain 0m 21s) Loss: 0.0040 Grad: 0.3016 LR: 0.00005486
+Epoch: [10][20/35] Elapsed 0m 8s (remain 0m 5s) Loss: 0.0008 Grad: 0.0474 LR: 0.00005200
+Epoch: [10][34/35] Elapsed 0m 13s (remain 0m 0s) Loss: 0.0008 Grad: 0.0443 LR: 0.00005000
+Training state skipped (--no_save_state); finished epoch 10
+Epoch 10 - Train loss: 0.004827
+Epoch 10 - Val  Precision: 0.547550 Recall: 0.530726 F1: 0.539007
+Epoch 10 - Test Precision: 0.664804 Recall: 0.631300 F1: 0.647619
+Epoch 10 - Val  Asp F1: 0.736693 Senti macro-F1: 0.364751 Pair F1: 0.539007
+Epoch 10 - Test Asp F1: 0.792556 Senti macro-F1: 0.417233 Pair F1: 0.647619
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmoff_key_iter0_seed789.jsonl
+Training state skipped (--no_save_state); finished epoch 10
+Epoch: [11][0/35] Elapsed 0m 1s (remain 0m 19s) Loss: 0.0057 Grad: 0.6932 LR: 0.00004986
+Epoch: [11][20/35] Elapsed 0m 8s (remain 0m 5s) Loss: 0.0002 Grad: 0.0248 LR: 0.00004700
+Epoch: [11][34/35] Elapsed 0m 13s (remain 0m 0s) Loss: 0.0001 Grad: 0.0082 LR: 0.00004500
+Training state skipped (--no_save_state); finished epoch 11
+Epoch 11 - Train loss: 0.006899
+Epoch 11 - Val  Precision: 0.581967 Recall: 0.495810 F1: 0.535445
+Epoch 11 - Test Precision: 0.678711 Recall: 0.614500 F1: 0.645012
+Epoch 11 - Val  Asp F1: 0.731118 Senti macro-F1: 0.364276 Pair F1: 0.535445
+Epoch 11 - Test Asp F1: 0.780307 Senti macro-F1: 0.413721 Pair F1: 0.645012
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmoff_key_iter0_seed789.jsonl
+Training state skipped (--no_save_state); finished epoch 11
+Epoch: [12][0/35] Elapsed 0m 1s (remain 0m 18s) Loss: 0.0001 Grad: 0.0033 LR: 0.00004486
+Epoch: [12][20/35] Elapsed 0m 8s (remain 0m 5s) Loss: 0.0323 Grad: 1.5684 LR: 0.00004200
+Epoch: [12][34/35] Elapsed 0m 13s (remain 0m 0s) Loss: 0.0010 Grad: 0.1295 LR: 0.00004000
+Training state skipped (--no_save_state); finished epoch 12
+Epoch 12 - Train loss: 0.005441
+Epoch 12 - Val  Precision: 0.594855 Recall: 0.516760 F1: 0.553064
+Epoch 12 - Test Precision: 0.681907 Recall: 0.619805 F1: 0.649375
+Epoch 12 - Val  Asp F1: 0.727001 Senti macro-F1: 0.368371 Pair F1: 0.553064
+Epoch 12 - Test Asp F1: 0.779787 Senti macro-F1: 0.402530 Pair F1: 0.649375
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmoff_key_iter0_seed789.jsonl
+Training state skipped (--no_save_state); finished epoch 12
+Epoch: [13][0/35] Elapsed 0m 1s (remain 0m 20s) Loss: 0.0015 Grad: 0.0568 LR: 0.00003986
+Epoch: [13][20/35] Elapsed 0m 8s (remain 0m 5s) Loss: 0.0002 Grad: 0.0156 LR: 0.00003700
+Epoch: [13][34/35] Elapsed 0m 13s (remain 0m 0s) Loss: 0.0001 Grad: 0.0234 LR: 0.00003500
+Training state skipped (--no_save_state); finished epoch 13
+Epoch 13 - Train loss: 0.001821
+Epoch 13 - Val  Precision: 0.593651 Recall: 0.522346 F1: 0.555721
+Epoch 13 - Test Precision: 0.682171 Recall: 0.622458 F1: 0.650948
+Epoch 13 - Val  Asp F1: 0.725651 Senti macro-F1: 0.369780 Pair F1: 0.555721
+Epoch 13 - Test Asp F1: 0.779833 Senti macro-F1: 0.404627 Pair F1: 0.650948
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmoff_key_iter0_seed789.jsonl
+Training state skipped (--no_save_state); finished epoch 13
+Epoch: [14][0/35] Elapsed 0m 1s (remain 0m 22s) Loss: 0.0109 Grad: 0.3833 LR: 0.00003486
+Epoch: [14][20/35] Elapsed 0m 8s (remain 0m 5s) Loss: 0.0019 Grad: 0.2704 LR: 0.00003200
+Epoch: [14][34/35] Elapsed 0m 13s (remain 0m 0s) Loss: 0.0001 Grad: 0.0049 LR: 0.00003000
+Training state skipped (--no_save_state); finished epoch 14
+Epoch 14 - Train loss: 0.002594
+Epoch 14 - Val  Precision: 0.581465 Recall: 0.543296 F1: 0.561733
+Epoch 14 - Test Precision: 0.678673 Recall: 0.633068 F1: 0.655078
+Epoch 14 - Val  Asp F1: 0.738439 Senti macro-F1: 0.374217 Pair F1: 0.561733
+Epoch 14 - Test Asp F1: 0.785355 Senti macro-F1: 0.407665 Pair F1: 0.655078
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmoff_key_iter0_seed789.jsonl
+Training state skipped (--no_save_state); finished epoch 14
+Epoch: [15][0/35] Elapsed 0m 1s (remain 0m 18s) Loss: 0.0000 Grad: 0.0022 LR: 0.00002986
+Epoch: [15][20/35] Elapsed 0m 8s (remain 0m 5s) Loss: 0.0003 Grad: 0.0241 LR: 0.00002700
+Epoch: [15][34/35] Elapsed 0m 13s (remain 0m 0s) Loss: 0.0001 Grad: 0.0072 LR: 0.00002500
+Training state skipped (--no_save_state); finished epoch 15
+Epoch 15 - Train loss: 0.007652
+Epoch 15 - Val  Precision: 0.576296 Recall: 0.543296 F1: 0.559310
+Epoch 15 - Test Precision: 0.674551 Recall: 0.630416 F1: 0.651737
+Epoch 15 - Val  Asp F1: 0.745324 Senti macro-F1: 0.375816 Pair F1: 0.559310
+Epoch 15 - Test Asp F1: 0.787740 Senti macro-F1: 0.407237 Pair F1: 0.651737
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmoff_key_iter0_seed789.jsonl
+Training state skipped (--no_save_state); finished epoch 15
+Epoch: [16][0/35] Elapsed 0m 1s (remain 0m 20s) Loss: 0.0002 Grad: 0.0366 LR: 0.00002486
+Epoch: [16][20/35] Elapsed 0m 8s (remain 0m 5s) Loss: 0.0002 Grad: 0.0176 LR: 0.00002200
+Epoch: [16][34/35] Elapsed 0m 13s (remain 0m 0s) Loss: 0.0005 Grad: 0.0432 LR: 0.00002000
+Training state skipped (--no_save_state); finished epoch 16
+Epoch 16 - Train loss: 0.000832
+Epoch 16 - Val  Precision: 0.565538 Recall: 0.536313 F1: 0.550538
+Epoch 16 - Test Precision: 0.669166 Recall: 0.631300 F1: 0.649682
+Epoch 16 - Val  Asp F1: 0.747489 Senti macro-F1: 0.370882 Pair F1: 0.550538
+Epoch 16 - Test Asp F1: 0.788707 Senti macro-F1: 0.414239 Pair F1: 0.649682
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmoff_key_iter0_seed789.jsonl
+Training state skipped (--no_save_state); finished epoch 16
+Epoch: [17][0/35] Elapsed 0m 1s (remain 0m 20s) Loss: 0.0001 Grad: 0.0097 LR: 0.00001986
+Epoch: [17][20/35] Elapsed 0m 8s (remain 0m 5s) Loss: 0.0002 Grad: 0.0103 LR: 0.00001700
+Epoch: [17][34/35] Elapsed 0m 13s (remain 0m 0s) Loss: 0.0002 Grad: 0.0374 LR: 0.00001500
+Training state skipped (--no_save_state); finished epoch 17
+Epoch 17 - Train loss: 0.003959
+Epoch 17 - Val  Precision: 0.558571 Recall: 0.546089 F1: 0.552260
+Epoch 17 - Test Precision: 0.658447 Recall: 0.637489 F1: 0.647799
+Epoch 17 - Val  Asp F1: 0.750530 Senti macro-F1: 0.379584 Pair F1: 0.552260
+Epoch 17 - Test Asp F1: 0.788669 Senti macro-F1: 0.417887 Pair F1: 0.647799
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmoff_key_iter0_seed789.jsonl
+Training state skipped (--no_save_state); finished epoch 17
+Epoch: [18][0/35] Elapsed 0m 1s (remain 0m 21s) Loss: 0.0003 Grad: 0.0433 LR: 0.00001486
+Epoch: [18][20/35] Elapsed 0m 8s (remain 0m 5s) Loss: 0.0001 Grad: 0.0021 LR: 0.00001200
+Epoch: [18][34/35] Elapsed 0m 13s (remain 0m 0s) Loss: 0.0001 Grad: 0.0083 LR: 0.00001000
+Training state skipped (--no_save_state); finished epoch 18
+Epoch 18 - Train loss: 0.002298
+Epoch 18 - Val  Precision: 0.563037 Recall: 0.548883 F1: 0.555870
+Epoch 18 - Test Precision: 0.659652 Recall: 0.637489 F1: 0.648381
+Epoch 18 - Val  Asp F1: 0.753008 Senti macro-F1: 0.382201 Pair F1: 0.555870
+Epoch 18 - Test Asp F1: 0.789379 Senti macro-F1: 0.414810 Pair F1: 0.648381
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmoff_key_iter0_seed789.jsonl
+Training state skipped (--no_save_state); finished epoch 18
+Epoch: [19][0/35] Elapsed 0m 1s (remain 0m 18s) Loss: 0.0002 Grad: 0.0103 LR: 0.00000986
+Epoch: [19][20/35] Elapsed 0m 8s (remain 0m 5s) Loss: 0.0000 Grad: 0.0021 LR: 0.00000700
+Epoch: [19][34/35] Elapsed 0m 13s (remain 0m 0s) Loss: 0.0000 Grad: 0.0018 LR: 0.00000500
+Training state skipped (--no_save_state); finished epoch 19
+Epoch 19 - Train loss: 0.000411
+Epoch 19 - Val  Precision: 0.563481 Recall: 0.551676 F1: 0.557516
+Epoch 19 - Test Precision: 0.655738 Recall: 0.636605 F1: 0.646030
+Epoch 19 - Val  Asp F1: 0.754237 Senti macro-F1: 0.382624 Pair F1: 0.557516
+Epoch 19 - Test Asp F1: 0.784912 Senti macro-F1: 0.414454 Pair F1: 0.646030
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmoff_key_iter0_seed789.jsonl
+Training state skipped (--no_save_state); finished epoch 19
+Epoch: [20][0/35] Elapsed 0m 1s (remain 0m 22s) Loss: 0.0005 Grad: 0.0934 LR: 0.00000486
+Epoch: [20][20/35] Elapsed 0m 8s (remain 0m 5s) Loss: 0.0101 Grad: 0.2433 LR: 0.00000200
+Epoch: [20][34/35] Elapsed 0m 13s (remain 0m 0s) Loss: 0.0001 Grad: 0.0047 LR: 0.00000000
+Training state skipped (--no_save_state); finished epoch 20
+Epoch 20 - Train loss: 0.000663
+Epoch 20 - Val  Precision: 0.564286 Recall: 0.551676 F1: 0.557910
+Epoch 20 - Test Precision: 0.657247 Recall: 0.637489 F1: 0.647217
+Epoch 20 - Val  Asp F1: 0.756184 Senti macro-F1: 0.379699 Pair F1: 0.557910
+Epoch 20 - Test Asp F1: 0.783468 Senti macro-F1: 0.413110 Pair F1: 0.647217
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmoff_key_iter0_seed789.jsonl
+Training state skipped (--no_save_state); finished epoch 20
+Best Val pair score: 0.571429 | Paired Test F1: 0.660265 | Checkpoint: res_all2_melmoff_key_iter0_seed789_best.bin

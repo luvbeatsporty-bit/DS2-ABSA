@@ -1,0 +1,9 @@
+===== TAG-BERT 2% corrected runs | Mon Nov 23 22:56:29 CST 2026 =====
+[skip] origin seed=123 already done
+[skip] origin seed=456 already done
+[skip] origin seed=789 already done
+[skip] melm seed=123 already done
+[skip] melm seed=456 already done
+[skip] melm seed=789 already done
+logs/baselines/tagbert_2pct_paperfix_summary.md
+===== TAG-BERT 2% corrected runs finished | Mon Nov 23 22:56:29 CST 2026 =====

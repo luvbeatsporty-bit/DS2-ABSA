@@ -1,0 +1,522 @@
+﻿backbone,method,seed,说明,file,epoch,val_P,val_R,val_F1,test_P,test_R,test_F1
+TAG-BERT,Origin,123,修正前（LR 5e-6 + 全 O 样本，单 seed）,tagbert_res_all2_origin_mix_sft_iter0_seed123.jsonl,1,0.41,1.72,0.66,0.51,1.7,0.78
+TAG-BERT,Origin,123,修正前（LR 5e-6 + 全 O 样本，单 seed）,tagbert_res_all2_origin_mix_sft_iter0_seed123.jsonl,2,0.32,0.29,0.3,0.77,0.45,0.56
+TAG-BERT,Origin,123,修正前（LR 5e-6 + 全 O 样本，单 seed）,tagbert_res_all2_origin_mix_sft_iter0_seed123.jsonl,3,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,123,修正前（LR 5e-6 + 全 O 样本，单 seed）,tagbert_res_all2_origin_mix_sft_iter0_seed123.jsonl,4,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,123,修正前（LR 5e-6 + 全 O 样本，单 seed）,tagbert_res_all2_origin_mix_sft_iter0_seed123.jsonl,5,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,123,修正前（LR 5e-6 + 全 O 样本，单 seed）,tagbert_res_all2_origin_mix_sft_iter0_seed123.jsonl,6,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,123,修正前（LR 5e-6 + 全 O 样本，单 seed）,tagbert_res_all2_origin_mix_sft_iter0_seed123.jsonl,7,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,123,修正前（LR 5e-6 + 全 O 样本，单 seed）,tagbert_res_all2_origin_mix_sft_iter0_seed123.jsonl,8,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,123,修正前（LR 5e-6 + 全 O 样本，单 seed）,tagbert_res_all2_origin_mix_sft_iter0_seed123.jsonl,9,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,123,修正前（LR 5e-6 + 全 O 样本，单 seed）,tagbert_res_all2_origin_mix_sft_iter0_seed123.jsonl,10,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,123,修正前（LR 5e-6 + 全 O 样本，单 seed）,tagbert_res_all2_origin_mix_sft_iter0_seed123.jsonl,11,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,123,修正前（LR 5e-6 + 全 O 样本，单 seed）,tagbert_res_all2_origin_mix_sft_iter0_seed123.jsonl,12,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,123,修正前（LR 5e-6 + 全 O 样本，单 seed）,tagbert_res_all2_origin_mix_sft_iter0_seed123.jsonl,13,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,123,修正前（LR 5e-6 + 全 O 样本，单 seed）,tagbert_res_all2_origin_mix_sft_iter0_seed123.jsonl,14,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,123,修正前（LR 5e-6 + 全 O 样本，单 seed）,tagbert_res_all2_origin_mix_sft_iter0_seed123.jsonl,15,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,123,修正前（LR 5e-6 + 全 O 样本，单 seed）,tagbert_res_all2_origin_mix_sft_iter0_seed123.jsonl,16,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,123,修正前（LR 5e-6 + 全 O 样本，单 seed）,tagbert_res_all2_origin_mix_sft_iter0_seed123.jsonl,17,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,123,修正前（LR 5e-6 + 全 O 样本，单 seed）,tagbert_res_all2_origin_mix_sft_iter0_seed123.jsonl,18,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,123,修正前（LR 5e-6 + 全 O 样本，单 seed）,tagbert_res_all2_origin_mix_sft_iter0_seed123.jsonl,19,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,123,修正前（LR 5e-6 + 全 O 样本，单 seed）,tagbert_res_all2_origin_mix_sft_iter0_seed123.jsonl,20,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,123,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed123_paperfix_lr5e5.jsonl,1,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,123,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed123_paperfix_lr5e5.jsonl,2,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,123,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed123_paperfix_lr5e5.jsonl,3,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,123,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed123_paperfix_lr5e5.jsonl,4,25.25,18.19,21.15,25.93,21.7,23.63
+TAG-BERT,Origin,123,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed123_paperfix_lr5e5.jsonl,5,27.37,21.06,23.81,30.75,25.18,27.69
+TAG-BERT,Origin,123,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed123_paperfix_lr5e5.jsonl,6,24.71,24.79,24.75,28.57,28.93,28.75
+TAG-BERT,Origin,123,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed123_paperfix_lr5e5.jsonl,7,25.12,23.07,24.05,28.95,28.3,28.62
+TAG-BERT,Origin,123,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed123_paperfix_lr5e5.jsonl,8,24.06,24.79,24.42,29.76,31.96,30.82
+TAG-BERT,Origin,123,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed123_paperfix_lr5e5.jsonl,9,28.91,26.22,27.5,36.3,32.77,34.44
+TAG-BERT,Origin,123,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed123_paperfix_lr5e5.jsonl,10,27.91,26.07,26.96,34.38,33.3,33.83
+TAG-BERT,Origin,123,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed123_paperfix_lr5e5.jsonl,11,27.84,28.08,27.96,34.85,35.54,35.19
+TAG-BERT,Origin,123,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed123_paperfix_lr5e5.jsonl,12,30.22,29.66,29.93,39.41,38.39,38.9
+TAG-BERT,Origin,123,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed123_paperfix_lr5e5.jsonl,13,31.47,30.66,31.06,39.13,37.95,38.53
+TAG-BERT,Origin,123,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed123_paperfix_lr5e5.jsonl,14,32.1,30.95,31.51,41.05,39.11,40.05
+TAG-BERT,Origin,123,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed123_paperfix_lr5e5.jsonl,15,31.53,30.09,30.79,41.28,38.66,39.93
+TAG-BERT,Origin,123,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed123_paperfix_lr5e5.jsonl,16,32.14,30.95,31.53,40.9,39.11,39.98
+TAG-BERT,Origin,123,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed123_paperfix_lr5e5.jsonl,17,31.4,31.81,31.6,40.5,40.36,40.43
+TAG-BERT,Origin,123,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed123_paperfix_lr5e5.jsonl,18,31.5,32.09,31.8,40.3,40.45,40.37
+TAG-BERT,Origin,123,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed123_paperfix_lr5e5.jsonl,19,31.72,31.95,31.83,39.8,39.91,39.86
+TAG-BERT,Origin,123,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed123_paperfix_lr5e5.jsonl,20,31.06,31.38,31.22,39.57,39.64,39.61
+TAG-BERT,Origin,456,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed456_paperfix_lr5e5.jsonl,1,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,456,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed456_paperfix_lr5e5.jsonl,2,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,456,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed456_paperfix_lr5e5.jsonl,3,61.29,2.72,5.21,77.19,3.93,7.48
+TAG-BERT,Origin,456,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed456_paperfix_lr5e5.jsonl,4,26.01,21.2,23.36,28.49,25.36,26.83
+TAG-BERT,Origin,456,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed456_paperfix_lr5e5.jsonl,5,28.82,23.78,26.06,33.76,28.3,30.79
+TAG-BERT,Origin,456,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed456_paperfix_lr5e5.jsonl,6,27.0,24.21,25.53,32.75,30.09,31.36
+TAG-BERT,Origin,456,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed456_paperfix_lr5e5.jsonl,7,29.97,26.79,28.29,36.31,32.68,34.4
+TAG-BERT,Origin,456,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed456_paperfix_lr5e5.jsonl,8,29.4,28.22,28.8,35.95,34.73,35.33
+TAG-BERT,Origin,456,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed456_paperfix_lr5e5.jsonl,9,31.14,27.79,29.37,36.92,34.02,35.41
+TAG-BERT,Origin,456,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed456_paperfix_lr5e5.jsonl,10,30.33,29.94,30.14,37.06,36.07,36.56
+TAG-BERT,Origin,456,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed456_paperfix_lr5e5.jsonl,11,29.81,29.08,29.44,36.78,36.16,36.47
+TAG-BERT,Origin,456,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed456_paperfix_lr5e5.jsonl,12,31.79,31.38,31.58,39.67,38.57,39.11
+TAG-BERT,Origin,456,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed456_paperfix_lr5e5.jsonl,13,30.03,33.81,31.81,38.91,42.14,40.46
+TAG-BERT,Origin,456,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed456_paperfix_lr5e5.jsonl,14,30.54,32.95,31.7,38.95,40.89,39.9
+TAG-BERT,Origin,456,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed456_paperfix_lr5e5.jsonl,15,30.21,31.38,30.78,38.82,40.0,39.4
+TAG-BERT,Origin,456,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed456_paperfix_lr5e5.jsonl,16,30.37,31.81,31.07,38.54,40.09,39.3
+TAG-BERT,Origin,456,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed456_paperfix_lr5e5.jsonl,17,31.31,33.95,32.58,38.83,41.43,40.09
+TAG-BERT,Origin,456,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed456_paperfix_lr5e5.jsonl,18,30.76,34.24,32.41,38.63,42.14,40.31
+TAG-BERT,Origin,456,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed456_paperfix_lr5e5.jsonl,19,31.11,34.67,32.79,38.69,42.14,40.34
+TAG-BERT,Origin,456,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed456_paperfix_lr5e5.jsonl,20,30.6,34.24,32.32,38.51,42.05,40.2
+TAG-BERT,Origin,789,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed789_paperfix_lr5e5.jsonl,1,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,789,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed789_paperfix_lr5e5.jsonl,2,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,789,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed789_paperfix_lr5e5.jsonl,3,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,Origin,789,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed789_paperfix_lr5e5.jsonl,4,24.31,20.06,21.98,28.08,24.64,26.25
+TAG-BERT,Origin,789,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed789_paperfix_lr5e5.jsonl,5,27.8,20.63,23.68,31.53,23.93,27.21
+TAG-BERT,Origin,789,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed789_paperfix_lr5e5.jsonl,6,23.84,24.93,24.37,29.25,29.64,29.45
+TAG-BERT,Origin,789,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed789_paperfix_lr5e5.jsonl,7,27.56,23.93,25.61,33.23,29.82,31.44
+TAG-BERT,Origin,789,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed789_paperfix_lr5e5.jsonl,8,26.88,24.64,25.71,32.9,31.61,32.24
+TAG-BERT,Origin,789,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed789_paperfix_lr5e5.jsonl,9,30.81,26.79,28.66,40.47,33.57,36.7
+TAG-BERT,Origin,789,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed789_paperfix_lr5e5.jsonl,10,25.9,27.94,26.88,32.27,35.27,33.7
+TAG-BERT,Origin,789,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed789_paperfix_lr5e5.jsonl,11,28.57,27.79,28.18,35.32,34.46,34.88
+TAG-BERT,Origin,789,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed789_paperfix_lr5e5.jsonl,12,32.04,30.8,31.41,39.81,37.86,38.81
+TAG-BERT,Origin,789,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed789_paperfix_lr5e5.jsonl,13,31.77,33.95,32.83,38.14,39.64,38.88
+TAG-BERT,Origin,789,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed789_paperfix_lr5e5.jsonl,14,30.95,32.23,31.58,35.67,38.21,36.9
+TAG-BERT,Origin,789,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed789_paperfix_lr5e5.jsonl,15,31.76,32.81,32.28,37.53,39.38,38.43
+TAG-BERT,Origin,789,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed789_paperfix_lr5e5.jsonl,16,32.33,32.38,32.36,38.54,39.02,38.78
+TAG-BERT,Origin,789,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed789_paperfix_lr5e5.jsonl,17,31.68,32.09,31.89,37.41,38.48,37.94
+TAG-BERT,Origin,789,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed789_paperfix_lr5e5.jsonl,18,31.35,32.38,31.85,37.5,39.11,38.29
+TAG-BERT,Origin,789,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed789_paperfix_lr5e5.jsonl,19,31.3,32.38,31.83,38.08,39.64,38.85
+TAG-BERT,Origin,789,最终：LR 5e-5 + seed-filter,tagbert_res_all2_origin_mix_sft_iter0_seed789_paperfix_lr5e5.jsonl,20,31.93,32.66,32.29,38.19,39.55,38.86
+TAG-BERT,MELM,123,修正前（LR 5e-6，单 seed）,tagbert_res_all2_melm_key_iter0_seed123.jsonl,1,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,MELM,123,修正前（LR 5e-6，单 seed）,tagbert_res_all2_melm_key_iter0_seed123.jsonl,2,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,MELM,123,修正前（LR 5e-6，单 seed）,tagbert_res_all2_melm_key_iter0_seed123.jsonl,3,0.0,0.0,0.0,0.0,0.0,0.0
+TAG-BERT,MELM,123,修正前（LR 5e-6，单 seed）,tagbert_res_all2_melm_key_iter0_seed123.jsonl,4,38.89,1.0,1.96,22.22,0.71,1.38
+TAG-BERT,MELM,123,修正前（LR 5e-6，单 seed）,tagbert_res_all2_melm_key_iter0_seed123.jsonl,5,22.6,16.19,18.86,22.01,20.18,21.05
+TAG-BERT,MELM,123,修正前（LR 5e-6，单 seed）,tagbert_res_all2_melm_key_iter0_seed123.jsonl,6,20.78,22.78,21.74,21.69,26.88,24.0
+TAG-BERT,MELM,123,修正前（LR 5e-6，单 seed）,tagbert_res_all2_melm_key_iter0_seed123.jsonl,7,21.98,24.21,23.04,25.18,28.39,26.69
+TAG-BERT,MELM,123,修正前（LR 5e-6，单 seed）,tagbert_res_all2_melm_key_iter0_seed123.jsonl,8,25.88,23.21,24.47,30.68,28.21,29.4
+TAG-BERT,MELM,123,修正前（LR 5e-6，单 seed）,tagbert_res_all2_melm_key_iter0_seed123.jsonl,9,29.0,20.77,24.21,35.47,26.7,30.46
+TAG-BERT,MELM,123,修正前（LR 5e-6，单 seed）,tagbert_res_all2_melm_key_iter0_seed123.jsonl,10,30.12,21.06,24.79,36.5,26.43,30.66
+TAG-BERT,MELM,123,修正前（LR 5e-6，单 seed）,tagbert_res_all2_melm_key_iter0_seed123.jsonl,11,28.83,22.64,25.36,35.13,28.57,31.51
+TAG-BERT,MELM,123,修正前（LR 5e-6，单 seed）,tagbert_res_all2_melm_key_iter0_seed123.jsonl,12,29.93,23.93,26.59,35.96,28.57,31.84
+TAG-BERT,MELM,123,修正前（LR 5e-6，单 seed）,tagbert_res_all2_melm_key_iter0_seed123.jsonl,13,28.76,24.36,26.38,35.51,30.09,32.58
+TAG-BERT,MELM,123,修正前（LR 5e-6，单 seed）,tagbert_res_all2_melm_key_iter0_seed123.jsonl,14,31.2,23.07,26.52,37.99,28.66,32.67
+TAG-BERT,MELM,123,修正前（LR 5e-6，单 seed）,tagbert_res_all2_melm_key_iter0_seed123.jsonl,15,29.0,26.22,27.54,34.93,31.96,33.38
+TAG-BERT,MELM,123,修正前（LR 5e-6，单 seed）,tagbert_res_all2_melm_key_iter0_seed123.jsonl,16,29.12,26.07,27.51,35.69,32.5,34.02
+TAG-BERT,MELM,123,修正前（LR 5e-6，单 seed）,tagbert_res_all2_melm_key_iter0_seed123.jsonl,17,30.27,25.5,27.68,36.54,31.52,33.84
+TAG-BERT,MELM,123,修正前（LR 5e-6，单 seed）,tagbert_res_all2_melm_key_iter0_seed123.jsonl,18,29.52,26.22,27.77,35.7,32.32,33.93
+TAG-BERT,MELM,123,修正前（LR 5e-6，单 seed）,tagbert_res_all2_melm_key_iter0_seed123.jsonl,19,30.3,25.79,27.86,36.29,31.79,33.89
+TAG-BERT,MELM,123,修正前（LR 5e-6，单 seed）,tagbert_res_all2_melm_key_iter0_seed123.jsonl,20,30.47,25.93,28.02,36.27,31.96,33.98
+TAG-BERT,MELM,123,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed123_paperfix_lr5e5.jsonl,1,28.23,15.04,19.63,30.09,20.18,24.16
+TAG-BERT,MELM,123,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed123_paperfix_lr5e5.jsonl,2,16.09,29.8,20.89,17.76,34.11,23.36
+TAG-BERT,MELM,123,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed123_paperfix_lr5e5.jsonl,3,27.37,28.51,27.93,31.91,35.36,33.55
+TAG-BERT,MELM,123,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed123_paperfix_lr5e5.jsonl,4,42.07,26.22,32.3,53.59,33.3,41.08
+TAG-BERT,MELM,123,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed123_paperfix_lr5e5.jsonl,5,35.66,21.92,27.15,45.23,30.45,36.39
+TAG-BERT,MELM,123,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed123_paperfix_lr5e5.jsonl,6,27.69,29.51,28.57,35.3,37.32,36.28
+TAG-BERT,MELM,123,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed123_paperfix_lr5e5.jsonl,7,29.78,35.67,32.46,38.24,44.11,40.96
+TAG-BERT,MELM,123,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed123_paperfix_lr5e5.jsonl,8,34.94,37.39,36.12,44.41,46.43,45.4
+TAG-BERT,MELM,123,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed123_paperfix_lr5e5.jsonl,9,34.32,29.94,31.98,43.63,39.73,41.59
+TAG-BERT,MELM,123,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed123_paperfix_lr5e5.jsonl,10,31.5,34.53,32.95,39.44,43.66,41.44
+TAG-BERT,MELM,123,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed123_paperfix_lr5e5.jsonl,11,31.85,34.81,33.26,40.54,44.2,42.29
+TAG-BERT,MELM,123,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed123_paperfix_lr5e5.jsonl,12,33.79,35.67,34.7,42.72,44.82,43.75
+TAG-BERT,MELM,123,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed123_paperfix_lr5e5.jsonl,13,35.01,29.94,32.28,42.62,37.41,39.85
+TAG-BERT,MELM,123,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed123_paperfix_lr5e5.jsonl,14,30.21,36.96,33.25,37.96,45.45,41.37
+TAG-BERT,MELM,123,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed123_paperfix_lr5e5.jsonl,15,32.86,33.38,33.12,40.74,42.05,41.39
+TAG-BERT,MELM,123,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed123_paperfix_lr5e5.jsonl,16,31.97,34.67,33.26,40.99,44.29,42.58
+TAG-BERT,MELM,123,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed123_paperfix_lr5e5.jsonl,17,33.24,33.95,33.59,41.48,42.59,42.03
+TAG-BERT,MELM,123,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed123_paperfix_lr5e5.jsonl,18,32.29,34.1,33.17,41.49,43.75,42.59
+TAG-BERT,MELM,123,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed123_paperfix_lr5e5.jsonl,19,32.47,34.1,33.26,41.61,43.39,42.48
+TAG-BERT,MELM,123,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed123_paperfix_lr5e5.jsonl,20,32.6,34.1,33.33,41.82,43.39,42.59
+TAG-BERT,MELM,456,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed456_paperfix_lr5e5.jsonl,1,17.26,22.78,19.64,17.79,28.04,21.77
+TAG-BERT,MELM,456,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed456_paperfix_lr5e5.jsonl,2,24.21,24.21,24.21,30.02,32.05,31.0
+TAG-BERT,MELM,456,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed456_paperfix_lr5e5.jsonl,3,30.11,32.09,31.07,32.96,37.14,34.93
+TAG-BERT,MELM,456,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed456_paperfix_lr5e5.jsonl,4,29.58,28.94,29.25,38.93,35.62,37.2
+TAG-BERT,MELM,456,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed456_paperfix_lr5e5.jsonl,5,28.5,25.07,26.68,36.83,31.34,33.86
+TAG-BERT,MELM,456,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed456_paperfix_lr5e5.jsonl,6,36.69,34.96,35.8,45.8,42.86,44.28
+TAG-BERT,MELM,456,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed456_paperfix_lr5e5.jsonl,7,28.24,39.97,33.1,33.12,45.36,38.28
+TAG-BERT,MELM,456,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed456_paperfix_lr5e5.jsonl,8,34.7,33.95,34.32,41.59,40.62,41.1
+TAG-BERT,MELM,456,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed456_paperfix_lr5e5.jsonl,9,34.12,35.39,34.74,43.2,43.93,43.56
+TAG-BERT,MELM,456,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed456_paperfix_lr5e5.jsonl,10,27.39,37.82,31.77,35.27,46.52,40.12
+TAG-BERT,MELM,456,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed456_paperfix_lr5e5.jsonl,11,34.99,32.23,33.56,43.21,39.2,41.1
+TAG-BERT,MELM,456,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed456_paperfix_lr5e5.jsonl,12,33.72,33.38,33.55,42.31,41.52,41.91
+TAG-BERT,MELM,456,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed456_paperfix_lr5e5.jsonl,13,32.81,33.09,32.95,41.3,41.34,41.32
+TAG-BERT,MELM,456,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed456_paperfix_lr5e5.jsonl,14,33.29,33.09,33.19,42.65,41.96,42.3
+TAG-BERT,MELM,456,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed456_paperfix_lr5e5.jsonl,15,33.88,32.52,33.19,43.87,41.52,42.66
+TAG-BERT,MELM,456,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed456_paperfix_lr5e5.jsonl,16,34.25,32.23,33.21,44.79,41.88,43.29
+TAG-BERT,MELM,456,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed456_paperfix_lr5e5.jsonl,17,34.37,31.66,32.96,45.0,41.43,43.14
+TAG-BERT,MELM,456,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed456_paperfix_lr5e5.jsonl,18,34.04,32.09,33.04,44.91,41.79,43.29
+TAG-BERT,MELM,456,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed456_paperfix_lr5e5.jsonl,19,34.26,31.95,33.06,44.93,41.52,43.16
+TAG-BERT,MELM,456,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed456_paperfix_lr5e5.jsonl,20,34.26,31.95,33.06,44.79,41.43,43.04
+TAG-BERT,MELM,789,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed789_paperfix_lr5e5.jsonl,1,29.39,13.9,18.87,32.45,18.66,23.7
+TAG-BERT,MELM,789,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed789_paperfix_lr5e5.jsonl,2,22.18,27.08,24.39,26.21,32.95,29.19
+TAG-BERT,MELM,789,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed789_paperfix_lr5e5.jsonl,3,25.64,38.54,30.8,31.96,45.62,37.59
+TAG-BERT,MELM,789,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed789_paperfix_lr5e5.jsonl,4,33.33,28.94,30.98,45.77,39.11,42.18
+TAG-BERT,MELM,789,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed789_paperfix_lr5e5.jsonl,5,35.22,32.09,33.58,47.15,41.43,44.11
+TAG-BERT,MELM,789,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed789_paperfix_lr5e5.jsonl,6,34.42,25.64,29.39,48.51,36.25,41.49
+TAG-BERT,MELM,789,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed789_paperfix_lr5e5.jsonl,7,32.34,32.52,32.43,41.96,41.7,41.83
+TAG-BERT,MELM,789,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed789_paperfix_lr5e5.jsonl,8,36.44,30.8,33.39,46.83,40.18,43.25
+TAG-BERT,MELM,789,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed789_paperfix_lr5e5.jsonl,9,30.69,30.52,30.6,39.07,38.93,39.0
+TAG-BERT,MELM,789,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed789_paperfix_lr5e5.jsonl,10,34.74,31.95,33.28,44.08,40.89,42.43
+TAG-BERT,MELM,789,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed789_paperfix_lr5e5.jsonl,11,35.8,26.36,30.36,47.51,36.61,41.35
+TAG-BERT,MELM,789,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed789_paperfix_lr5e5.jsonl,12,32.04,36.82,34.27,41.63,45.71,43.57
+TAG-BERT,MELM,789,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed789_paperfix_lr5e5.jsonl,13,32.55,29.66,31.03,42.84,39.02,40.84
+TAG-BERT,MELM,789,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed789_paperfix_lr5e5.jsonl,14,32.17,34.24,33.17,41.86,43.84,42.83
+TAG-BERT,MELM,789,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed789_paperfix_lr5e5.jsonl,15,33.86,30.8,32.26,43.97,40.36,42.09
+TAG-BERT,MELM,789,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed789_paperfix_lr5e5.jsonl,16,34.46,32.23,33.31,44.71,42.23,43.43
+TAG-BERT,MELM,789,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed789_paperfix_lr5e5.jsonl,17,34.6,31.38,32.91,44.78,40.98,42.8
+TAG-BERT,MELM,789,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed789_paperfix_lr5e5.jsonl,18,34.67,32.23,33.41,44.82,42.14,43.44
+TAG-BERT,MELM,789,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed789_paperfix_lr5e5.jsonl,19,34.59,31.66,33.06,44.85,41.25,42.98
+TAG-BERT,MELM,789,中间版：旧 MELM 数据 + LR 5e-5,tagbert_res_all2_melm_key_iter0_seed789_paperfix_lr5e5.jsonl,20,34.8,31.81,33.23,44.96,41.43,43.12
+TAG-BERT,MELM,123,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl,1,23.33,26.5,24.82,24.55,30.71,27.29
+TAG-BERT,MELM,123,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl,2,25.28,22.92,24.04,33.1,29.11,30.97
+TAG-BERT,MELM,123,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl,3,21.46,33.67,26.21,27.49,40.71,32.82
+TAG-BERT,MELM,123,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl,4,25.64,27.08,26.34,34.05,33.75,33.9
+TAG-BERT,MELM,123,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl,5,30.6,41.69,35.29,39.04,50.09,43.88
+TAG-BERT,MELM,123,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl,6,27.39,38.97,32.17,34.57,46.61,39.7
+TAG-BERT,MELM,123,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl,7,28.31,39.54,32.99,37.14,49.91,42.59
+TAG-BERT,MELM,123,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl,8,26.83,41.55,32.6,35.43,51.88,42.1
+TAG-BERT,MELM,123,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl,9,27.45,40.54,32.74,34.9,49.64,40.99
+TAG-BERT,MELM,123,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl,10,29.44,38.97,33.54,38.34,48.75,42.92
+TAG-BERT,MELM,123,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl,11,29.27,39.54,33.64,37.75,49.11,42.69
+TAG-BERT,MELM,123,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl,12,29.18,39.54,33.58,37.49,49.11,42.52
+TAG-BERT,MELM,123,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl,13,29.44,39.68,33.8,37.78,49.29,42.77
+TAG-BERT,MELM,123,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl,14,29.9,40.4,34.37,37.95,49.46,42.95
+TAG-BERT,MELM,123,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl,15,29.95,40.54,34.45,38.07,49.55,43.06
+TAG-BERT,MELM,123,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl,16,30.01,40.54,34.49,38.09,49.55,43.07
+TAG-BERT,MELM,123,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl,17,30.07,40.54,34.53,38.17,49.55,43.12
+TAG-BERT,MELM,123,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl,18,30.06,40.4,34.47,38.24,49.64,43.2
+TAG-BERT,MELM,123,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl,19,30.17,40.54,34.6,38.33,49.73,43.3
+TAG-BERT,MELM,123,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed123_melmfix_lr5e5.jsonl,20,30.17,40.54,34.6,38.33,49.73,43.3
+TAG-BERT,MELM,456,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed456_melmfix_lr5e5.jsonl,1,43.58,11.17,17.79,49.43,15.45,23.54
+TAG-BERT,MELM,456,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed456_melmfix_lr5e5.jsonl,2,29.51,28.37,28.93,40.02,36.52,38.19
+TAG-BERT,MELM,456,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed456_melmfix_lr5e5.jsonl,3,31.01,32.52,31.75,37.5,39.64,38.54
+TAG-BERT,MELM,456,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed456_melmfix_lr5e5.jsonl,4,29.84,39.11,33.85,39.04,47.23,42.75
+TAG-BERT,MELM,456,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed456_melmfix_lr5e5.jsonl,5,29.78,39.68,34.03,37.94,48.3,42.5
+TAG-BERT,MELM,456,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed456_melmfix_lr5e5.jsonl,6,29.01,40.4,33.77,37.18,50.0,42.65
+TAG-BERT,MELM,456,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed456_melmfix_lr5e5.jsonl,7,31.12,39.68,34.89,39.99,49.38,44.19
+TAG-BERT,MELM,456,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed456_melmfix_lr5e5.jsonl,8,34.64,40.54,37.36,44.12,50.54,47.11
+TAG-BERT,MELM,456,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed456_melmfix_lr5e5.jsonl,9,33.1,40.26,36.33,42.55,50.71,46.27
+TAG-BERT,MELM,456,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed456_melmfix_lr5e5.jsonl,10,34.01,40.83,37.11,42.72,50.54,46.3
+TAG-BERT,MELM,456,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed456_melmfix_lr5e5.jsonl,11,34.17,40.97,37.26,42.65,50.54,46.26
+TAG-BERT,MELM,456,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed456_melmfix_lr5e5.jsonl,12,34.17,40.97,37.26,42.56,50.54,46.2
+TAG-BERT,MELM,456,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed456_melmfix_lr5e5.jsonl,13,34.13,40.83,37.18,42.55,50.45,46.16
+TAG-BERT,MELM,456,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed456_melmfix_lr5e5.jsonl,14,34.01,40.69,37.05,42.55,50.45,46.16
+TAG-BERT,MELM,456,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed456_melmfix_lr5e5.jsonl,15,34.72,40.69,37.47,43.99,50.62,47.07
+TAG-BERT,MELM,456,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed456_melmfix_lr5e5.jsonl,16,34.33,40.97,37.36,42.79,50.62,46.38
+TAG-BERT,MELM,456,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed456_melmfix_lr5e5.jsonl,17,34.17,41.12,37.32,42.32,50.45,46.03
+TAG-BERT,MELM,456,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed456_melmfix_lr5e5.jsonl,18,33.93,40.97,37.12,42.15,50.36,45.89
+TAG-BERT,MELM,456,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed456_melmfix_lr5e5.jsonl,19,33.93,40.97,37.12,42.18,50.36,45.91
+TAG-BERT,MELM,456,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed456_melmfix_lr5e5.jsonl,20,33.93,40.97,37.12,42.18,50.36,45.91
+TAG-BERT,MELM,789,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed789_melmfix_lr5e5.jsonl,1,33.2,12.32,17.97,39.28,17.5,24.21
+TAG-BERT,MELM,789,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed789_melmfix_lr5e5.jsonl,2,25.57,35.39,29.69,32.58,41.43,36.48
+TAG-BERT,MELM,789,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed789_melmfix_lr5e5.jsonl,3,27.05,36.82,31.19,36.23,46.52,40.73
+TAG-BERT,MELM,789,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed789_melmfix_lr5e5.jsonl,4,28.43,40.4,33.37,37.0,49.82,42.47
+TAG-BERT,MELM,789,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed789_melmfix_lr5e5.jsonl,5,33.91,33.95,33.93,44.06,41.43,42.71
+TAG-BERT,MELM,789,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed789_melmfix_lr5e5.jsonl,6,32.65,40.97,36.34,40.73,49.64,44.75
+TAG-BERT,MELM,789,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed789_melmfix_lr5e5.jsonl,7,28.41,40.83,33.51,34.54,48.66,40.4
+TAG-BERT,MELM,789,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed789_melmfix_lr5e5.jsonl,8,33.75,38.83,36.11,41.63,46.43,43.9
+TAG-BERT,MELM,789,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed789_melmfix_lr5e5.jsonl,9,34.71,40.97,37.58,43.6,49.29,46.27
+TAG-BERT,MELM,789,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed789_melmfix_lr5e5.jsonl,10,37.48,39.68,38.55,45.77,47.86,46.79
+TAG-BERT,MELM,789,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed789_melmfix_lr5e5.jsonl,11,35.48,39.54,37.4,44.14,48.39,46.17
+TAG-BERT,MELM,789,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed789_melmfix_lr5e5.jsonl,12,35.0,40.11,37.38,43.21,48.57,45.73
+TAG-BERT,MELM,789,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed789_melmfix_lr5e5.jsonl,13,34.73,40.26,37.29,42.87,48.84,45.66
+TAG-BERT,MELM,789,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed789_melmfix_lr5e5.jsonl,14,34.52,40.26,37.17,42.95,49.2,45.86
+TAG-BERT,MELM,789,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed789_melmfix_lr5e5.jsonl,15,34.72,40.69,37.47,42.98,49.2,45.88
+TAG-BERT,MELM,789,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed789_melmfix_lr5e5.jsonl,16,34.72,40.69,37.47,43.1,49.38,46.03
+TAG-BERT,MELM,789,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed789_melmfix_lr5e5.jsonl,17,34.59,40.69,37.39,42.86,49.29,45.85
+TAG-BERT,MELM,789,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed789_melmfix_lr5e5.jsonl,18,34.55,40.69,37.37,42.81,49.46,45.9
+TAG-BERT,MELM,789,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed789_melmfix_lr5e5.jsonl,19,34.51,40.69,37.34,42.78,49.46,45.88
+TAG-BERT,MELM,789,最终：masked-entity 新数据 + LR 5e-5,tagbert_res_all2_melmfix_key_iter0_seed789_melmfix_lr5e5.jsonl,20,34.51,40.69,37.34,42.78,49.46,45.88
+TAG-BERT,DS2,123,stage0 合成预热,tagbert_res_all2_gpt-3.5-turbo-0125_mix_iter0_seed123.jsonl,1,50.7,52.01,51.34,55.49,58.21,56.82
+TAG-BERT,DS2,123,stage0 合成预热,tagbert_res_all2_gpt-3.5-turbo-0125_mix_iter0_seed123.jsonl,2,47.78,55.44,51.33,53.36,60.98,56.92
+TAG-BERT,DS2,123,stage0 合成预热,tagbert_res_all2_gpt-3.5-turbo-0125_mix_iter0_seed123.jsonl,3,48.74,55.3,51.81,54.39,61.34,57.66
+TAG-BERT,DS2,123,stage0 合成预热,tagbert_res_all2_gpt-3.5-turbo-0125_mix_iter0_seed123.jsonl,4,49.54,54.58,51.94,54.68,60.54,57.46
+TAG-BERT,DS2,123,stage0 合成预热,tagbert_res_all2_gpt-3.5-turbo-0125_mix_iter0_seed123.jsonl,5,53.58,53.58,53.58,59.24,59.82,59.53
+TAG-BERT,DS2,123,stage1 T0（gold SFT）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed123.jsonl,1,57.4,45.56,50.8,65.17,54.46,59.34
+TAG-BERT,DS2,123,stage1 T0（gold SFT）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed123.jsonl,2,55.54,48.85,51.98,61.7,56.96,59.24
+TAG-BERT,DS2,123,stage1 T0（gold SFT）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed123.jsonl,3,55.59,52.01,53.74,58.77,58.66,58.71
+TAG-BERT,DS2,123,stage1 T0（gold SFT）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed123.jsonl,4,55.74,49.43,52.39,61.03,57.32,59.12
+TAG-BERT,DS2,123,stage1 T0（gold SFT）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed123.jsonl,5,54.47,48.85,51.51,60.39,57.86,59.1
+TAG-BERT,DS2,123,stage1 T0（gold SFT）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed123.jsonl,6,55.25,51.29,53.19,59.75,58.57,59.15
+TAG-BERT,DS2,123,stage1 T0（gold SFT）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed123.jsonl,7,56.3,51.86,53.99,60.31,58.48,59.38
+TAG-BERT,DS2,123,stage1 T0（gold SFT）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed123.jsonl,8,55.37,51.0,53.09,60.53,58.75,59.63
+TAG-BERT,DS2,123,stage1 T0（gold SFT）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed123.jsonl,9,54.84,48.71,51.59,60.77,57.41,59.05
+TAG-BERT,DS2,123,stage1 T0（gold SFT）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed123.jsonl,10,55.45,48.85,51.94,61.25,57.59,59.36
+TAG-BERT,DS2,123,stage1 T0（gold SFT）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed123.jsonl,11,55.16,48.28,51.49,61.44,57.32,59.31
+TAG-BERT,DS2,123,stage1 T0（gold SFT）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed123.jsonl,12,54.63,49.0,51.66,61.03,58.3,59.63
+TAG-BERT,DS2,123,stage1 T0（gold SFT）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed123.jsonl,13,55.37,52.44,53.86,59.48,59.38,59.43
+TAG-BERT,DS2,123,stage1 T0（gold SFT）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed123.jsonl,14,54.45,52.58,53.5,59.11,59.38,59.24
+TAG-BERT,DS2,123,stage1 T0（gold SFT）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed123.jsonl,15,54.34,51.15,52.69,59.51,58.93,59.22
+TAG-BERT,DS2,123,stage1 T0（gold SFT）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed123.jsonl,16,53.25,49.28,51.19,59.43,58.21,58.82
+TAG-BERT,DS2,123,stage1 T0（gold SFT）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed123.jsonl,17,53.83,48.28,50.91,59.65,57.14,58.37
+TAG-BERT,DS2,123,stage1 T0（gold SFT）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed123.jsonl,18,53.61,47.85,50.57,59.76,57.14,58.42
+TAG-BERT,DS2,123,stage1 T0（gold SFT）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed123.jsonl,19,53.53,47.85,50.53,59.76,57.14,58.42
+TAG-BERT,DS2,123,stage1 T0（gold SFT）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter0_seed123.jsonl,20,53.67,48.14,50.76,59.7,57.14,58.39
+TAG-BERT,DS2,123,stage3 noisy student,tagbert_res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123.jsonl,1,50.75,53.58,52.13,55.02,58.75,56.82
+TAG-BERT,DS2,123,stage3 noisy student,tagbert_res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123.jsonl,2,49.93,54.73,52.22,54.74,59.82,57.17
+TAG-BERT,DS2,123,stage3 noisy student,tagbert_res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123.jsonl,3,49.93,54.3,52.02,54.62,59.64,57.02
+TAG-BERT,DS2,123,stage3 noisy student,tagbert_res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123.jsonl,4,50.68,53.15,51.89,55.46,59.38,57.35
+TAG-BERT,DS2,123,stage3 noisy student,tagbert_res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123.jsonl,5,52.59,53.72,53.15,56.6,59.38,57.95
+TAG-BERT,DS2,123,stage4 T1（最终）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,1,57.07,47.99,52.14,61.96,54.11,57.77
+TAG-BERT,DS2,123,stage4 T1（最终）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,2,55.18,49.57,52.23,59.21,55.98,57.55
+TAG-BERT,DS2,123,stage4 T1（最终）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,3,53.24,50.57,51.87,56.76,56.96,56.86
+TAG-BERT,DS2,123,stage4 T1（最终）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,4,53.46,50.86,52.13,56.53,56.43,56.48
+TAG-BERT,DS2,123,stage4 T1（最终）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,5,52.99,50.72,51.83,57.26,57.41,57.33
+TAG-BERT,DS2,123,stage4 T1（最终）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,6,54.01,50.14,52.01,59.01,57.32,58.15
+TAG-BERT,DS2,123,stage4 T1（最终）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,7,55.78,51.15,53.36,58.83,56.79,57.79
+TAG-BERT,DS2,123,stage4 T1（最终）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,8,54.45,50.86,52.59,58.84,57.95,58.39
+TAG-BERT,DS2,123,stage4 T1（最终）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,9,54.28,50.86,52.51,58.51,57.68,58.09
+TAG-BERT,DS2,123,stage4 T1（最终）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,10,54.29,50.72,52.44,59.07,58.13,58.6
+TAG-BERT,DS2,123,stage4 T1（最终）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,11,55.05,50.72,52.8,58.86,57.23,58.04
+TAG-BERT,DS2,123,stage4 T1（最终）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,12,54.95,50.86,52.83,58.9,57.59,58.24
+TAG-BERT,DS2,123,stage4 T1（最终）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,13,53.07,50.72,51.87,58.11,58.21,58.16
+TAG-BERT,DS2,123,stage4 T1（最终）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,14,53.34,51.43,52.37,57.36,58.48,57.91
+TAG-BERT,DS2,123,stage4 T1（最终）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,15,53.41,51.58,52.48,57.53,58.3,57.92
+TAG-BERT,DS2,123,stage4 T1（最终）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,16,52.46,50.43,51.42,57.64,57.95,57.79
+TAG-BERT,DS2,123,stage4 T1（最终）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,17,51.88,49.43,50.62,58.03,57.77,57.9
+TAG-BERT,DS2,123,stage4 T1（最终）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,18,51.88,49.43,50.62,58.04,57.68,57.86
+TAG-BERT,DS2,123,stage4 T1（最终）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,19,51.96,49.43,50.66,58.04,57.68,57.86
+TAG-BERT,DS2,123,stage4 T1（最终）,tagbert_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,20,51.96,49.43,50.66,58.04,57.68,57.86
+Paraphrase,Origin,123,BS8/LR1e-4/20ep,paraphrase_res_all2_origin_mix_sft_iter0_seed123.jsonl,1,12.5,0.14,0.28,0.0,0.0,0.0
+Paraphrase,Origin,123,BS8/LR1e-4/20ep,paraphrase_res_all2_origin_mix_sft_iter0_seed123.jsonl,2,5.56,0.14,0.27,3.85,0.09,0.17
+Paraphrase,Origin,123,BS8/LR1e-4/20ep,paraphrase_res_all2_origin_mix_sft_iter0_seed123.jsonl,3,0.0,0.0,0.0,2.7,0.09,0.17
+Paraphrase,Origin,123,BS8/LR1e-4/20ep,paraphrase_res_all2_origin_mix_sft_iter0_seed123.jsonl,4,51.0,7.12,12.5,62.5,12.38,20.66
+Paraphrase,Origin,123,BS8/LR1e-4/20ep,paraphrase_res_all2_origin_mix_sft_iter0_seed123.jsonl,5,39.15,20.67,27.06,56.52,31.03,40.07
+Paraphrase,Origin,123,BS8/LR1e-4/20ep,paraphrase_res_all2_origin_mix_sft_iter0_seed123.jsonl,6,41.44,32.12,36.19,52.8,38.37,44.44
+Paraphrase,Origin,123,BS8/LR1e-4/20ep,paraphrase_res_all2_origin_mix_sft_iter0_seed123.jsonl,7,46.1,37.15,41.14,54.5,42.26,47.61
+Paraphrase,Origin,123,BS8/LR1e-4/20ep,paraphrase_res_all2_origin_mix_sft_iter0_seed123.jsonl,8,49.91,37.99,43.14,58.84,46.51,51.95
+Paraphrase,Origin,123,BS8/LR1e-4/20ep,paraphrase_res_all2_origin_mix_sft_iter0_seed123.jsonl,9,51.34,37.57,43.39,61.33,47.13,53.3
+Paraphrase,Origin,123,BS8/LR1e-4/20ep,paraphrase_res_all2_origin_mix_sft_iter0_seed123.jsonl,10,56.26,34.5,42.77,67.57,44.03,53.32
+Paraphrase,Origin,123,BS8/LR1e-4/20ep,paraphrase_res_all2_origin_mix_sft_iter0_seed123.jsonl,11,55.63,33.8,42.05,66.26,42.88,52.07
+Paraphrase,Origin,123,BS8/LR1e-4/20ep,paraphrase_res_all2_origin_mix_sft_iter0_seed123.jsonl,12,54.35,35.75,43.13,61.38,46.24,52.75
+Paraphrase,Origin,123,BS8/LR1e-4/20ep,paraphrase_res_all2_origin_mix_sft_iter0_seed123.jsonl,13,52.6,36.73,43.26,60.75,47.21,53.13
+Paraphrase,Origin,123,BS8/LR1e-4/20ep,paraphrase_res_all2_origin_mix_sft_iter0_seed123.jsonl,14,52.57,37.15,43.54,62.64,48.63,54.75
+Paraphrase,Origin,123,BS8/LR1e-4/20ep,paraphrase_res_all2_origin_mix_sft_iter0_seed123.jsonl,15,52.6,36.73,43.26,63.14,48.01,54.55
+Paraphrase,Origin,123,BS8/LR1e-4/20ep,paraphrase_res_all2_origin_mix_sft_iter0_seed123.jsonl,16,51.68,36.59,42.85,61.9,47.83,53.97
+Paraphrase,Origin,123,BS8/LR1e-4/20ep,paraphrase_res_all2_origin_mix_sft_iter0_seed123.jsonl,17,51.46,36.87,42.96,61.92,48.01,54.08
+Paraphrase,Origin,123,BS8/LR1e-4/20ep,paraphrase_res_all2_origin_mix_sft_iter0_seed123.jsonl,18,51.97,36.87,43.14,61.78,48.45,54.31
+Paraphrase,Origin,123,BS8/LR1e-4/20ep,paraphrase_res_all2_origin_mix_sft_iter0_seed123.jsonl,19,51.95,37.15,43.32,61.7,48.01,54.0
+Paraphrase,Origin,123,BS8/LR1e-4/20ep,paraphrase_res_all2_origin_mix_sft_iter0_seed123.jsonl,20,52.06,37.01,43.27,61.7,48.01,54.0
+Paraphrase,MELM,123,修正前（旧 MELM 数据，单 seed）,paraphrase_res_all2_melm_key_iter0_seed123.jsonl,1,40.89,35.75,38.15,51.66,41.29,45.9
+Paraphrase,MELM,123,修正前（旧 MELM 数据，单 seed）,paraphrase_res_all2_melm_key_iter0_seed123.jsonl,2,48.09,35.2,40.65,53.72,42.79,47.64
+Paraphrase,MELM,123,修正前（旧 MELM 数据，单 seed）,paraphrase_res_all2_melm_key_iter0_seed123.jsonl,3,47.4,39.53,43.11,51.87,45.36,48.4
+Paraphrase,MELM,123,修正前（旧 MELM 数据，单 seed）,paraphrase_res_all2_melm_key_iter0_seed123.jsonl,4,47.29,36.59,41.26,55.04,44.92,49.46
+Paraphrase,MELM,123,修正前（旧 MELM 数据，单 seed）,paraphrase_res_all2_melm_key_iter0_seed123.jsonl,5,50.46,38.13,43.44,55.16,43.5,48.64
+Paraphrase,MELM,123,修正前（旧 MELM 数据，单 seed）,paraphrase_res_all2_melm_key_iter0_seed123.jsonl,6,49.65,39.25,43.84,55.79,45.98,50.41
+Paraphrase,MELM,123,修正前（旧 MELM 数据，单 seed）,paraphrase_res_all2_melm_key_iter0_seed123.jsonl,7,53.56,39.94,45.76,58.37,45.0,50.82
+Paraphrase,MELM,123,修正前（旧 MELM 数据，单 seed）,paraphrase_res_all2_melm_key_iter0_seed123.jsonl,8,49.01,37.99,42.8,53.25,43.41,47.83
+Paraphrase,MELM,123,修正前（旧 MELM 数据，单 seed）,paraphrase_res_all2_melm_key_iter0_seed123.jsonl,9,47.06,37.99,42.04,50.91,44.39,47.43
+Paraphrase,MELM,123,修正前（旧 MELM 数据，单 seed）,paraphrase_res_all2_melm_key_iter0_seed123.jsonl,10,48.76,35.61,41.16,55.63,43.24,48.66
+Paraphrase,MELM,123,修正前（旧 MELM 数据，单 seed）,paraphrase_res_all2_melm_key_iter0_seed123.jsonl,11,46.98,37.99,42.01,50.93,43.77,47.08
+Paraphrase,MELM,123,修正前（旧 MELM 数据，单 seed）,paraphrase_res_all2_melm_key_iter0_seed123.jsonl,12,49.81,36.03,41.82,55.2,43.15,48.44
+Paraphrase,MELM,123,修正前（旧 MELM 数据，单 seed）,paraphrase_res_all2_melm_key_iter0_seed123.jsonl,13,49.1,38.13,42.92,53.68,43.85,48.27
+Paraphrase,MELM,123,修正前（旧 MELM 数据，单 seed）,paraphrase_res_all2_melm_key_iter0_seed123.jsonl,14,48.02,37.29,41.98,52.57,43.41,47.55
+Paraphrase,MELM,123,修正前（旧 MELM 数据，单 seed）,paraphrase_res_all2_melm_key_iter0_seed123.jsonl,15,48.47,37.71,42.42,54.71,44.65,49.17
+Paraphrase,MELM,123,修正前（旧 MELM 数据，单 seed）,paraphrase_res_all2_melm_key_iter0_seed123.jsonl,16,48.66,38.13,42.76,53.77,44.12,48.47
+Paraphrase,MELM,123,修正前（旧 MELM 数据，单 seed）,paraphrase_res_all2_melm_key_iter0_seed123.jsonl,17,49.71,36.45,42.06,54.99,42.88,48.19
+Paraphrase,MELM,123,修正前（旧 MELM 数据，单 seed）,paraphrase_res_all2_melm_key_iter0_seed123.jsonl,18,48.61,36.59,41.75,54.09,43.24,48.06
+Paraphrase,MELM,123,修正前（旧 MELM 数据，单 seed）,paraphrase_res_all2_melm_key_iter0_seed123.jsonl,19,48.42,36.45,41.59,53.84,43.41,48.07
+Paraphrase,MELM,123,修正前（旧 MELM 数据，单 seed）,paraphrase_res_all2_melm_key_iter0_seed123.jsonl,20,48.52,36.59,41.72,53.6,43.41,47.97
+Paraphrase,MELM,123,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed123.jsonl,1,45.93,26.82,33.86,56.96,31.48,40.55
+Paraphrase,MELM,123,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed123.jsonl,2,39.78,40.5,40.14,51.62,49.43,50.5
+Paraphrase,MELM,123,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed123.jsonl,3,41.66,45.67,43.57,53.51,54.55,54.03
+Paraphrase,MELM,123,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed123.jsonl,4,42.13,44.83,43.44,53.65,54.55,54.1
+Paraphrase,MELM,123,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed123.jsonl,5,44.25,43.02,43.63,54.79,53.05,53.91
+Paraphrase,MELM,123,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed123.jsonl,6,51.04,47.77,49.35,59.89,55.97,57.86
+Paraphrase,MELM,123,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed123.jsonl,7,47.62,43.3,45.35,56.99,52.96,54.9
+Paraphrase,MELM,123,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed123.jsonl,8,46.35,47.07,46.71,53.78,55.97,54.85
+Paraphrase,MELM,123,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed123.jsonl,9,43.38,46.65,44.95,53.52,57.82,55.59
+Paraphrase,MELM,123,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed123.jsonl,10,43.21,46.23,44.67,52.38,56.32,54.28
+Paraphrase,MELM,123,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed123.jsonl,11,46.99,47.91,47.44,56.66,57.56,57.11
+Paraphrase,MELM,123,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed123.jsonl,12,46.57,47.35,46.95,56.26,56.85,56.55
+Paraphrase,MELM,123,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed123.jsonl,13,46.27,46.79,46.53,55.85,56.15,56.0
+Paraphrase,MELM,123,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed123.jsonl,14,47.05,47.91,47.47,55.09,55.97,55.53
+Paraphrase,MELM,123,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed123.jsonl,15,48.06,48.32,48.19,56.01,56.41,56.21
+Paraphrase,MELM,123,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed123.jsonl,16,45.47,46.23,45.84,54.44,55.79,55.11
+Paraphrase,MELM,123,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed123.jsonl,17,45.05,46.37,45.7,54.33,56.06,55.18
+Paraphrase,MELM,123,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed123.jsonl,18,45.64,47.49,46.54,54.39,56.94,55.64
+Paraphrase,MELM,123,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed123.jsonl,19,45.56,47.35,46.44,54.39,56.94,55.64
+Paraphrase,MELM,123,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed123.jsonl,20,45.25,47.21,46.21,54.56,57.12,55.81
+Paraphrase,MELM,456,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed456.jsonl,1,43.35,20.95,28.25,55.68,26.88,36.26
+Paraphrase,MELM,456,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed456.jsonl,2,37.48,40.36,38.87,51.31,51.99,51.65
+Paraphrase,MELM,456,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed456.jsonl,3,39.34,44.83,41.91,49.84,54.2,51.93
+Paraphrase,MELM,456,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed456.jsonl,4,43.26,51.12,46.86,51.83,58.71,55.06
+Paraphrase,MELM,456,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed456.jsonl,5,43.79,49.72,46.57,50.43,57.12,53.57
+Paraphrase,MELM,456,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed456.jsonl,6,46.54,48.88,47.68,53.16,55.79,54.44
+Paraphrase,MELM,456,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed456.jsonl,7,47.01,48.32,47.66,54.53,55.35,54.94
+Paraphrase,MELM,456,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed456.jsonl,8,46.83,48.46,47.63,54.03,55.08,54.55
+Paraphrase,MELM,456,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed456.jsonl,9,47.09,49.72,48.37,56.05,57.74,56.88
+Paraphrase,MELM,456,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed456.jsonl,10,46.93,50.14,48.48,56.24,59.33,57.75
+Paraphrase,MELM,456,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed456.jsonl,11,46.2,49.3,47.7,55.93,59.24,57.54
+Paraphrase,MELM,456,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed456.jsonl,12,49.0,47.77,48.37,58.95,57.38,58.15
+Paraphrase,MELM,456,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed456.jsonl,13,46.4,47.77,47.08,55.18,56.5,55.83
+Paraphrase,MELM,456,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed456.jsonl,14,46.32,48.32,47.3,55.88,57.56,56.71
+Paraphrase,MELM,456,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed456.jsonl,15,47.18,49.02,48.08,55.73,58.0,56.85
+Paraphrase,MELM,456,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed456.jsonl,16,46.97,48.74,47.84,55.35,57.65,56.47
+Paraphrase,MELM,456,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed456.jsonl,17,46.35,47.91,47.12,55.24,56.85,56.03
+Paraphrase,MELM,456,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed456.jsonl,18,46.7,46.51,46.61,55.67,55.97,55.82
+Paraphrase,MELM,456,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed456.jsonl,19,47.3,46.51,46.9,56.24,56.15,56.19
+Paraphrase,MELM,456,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed456.jsonl,20,47.3,46.51,46.9,56.29,56.15,56.22
+Paraphrase,MELM,789,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed789.jsonl,1,41.77,23.74,30.28,56.22,30.77,39.77
+Paraphrase,MELM,789,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed789.jsonl,2,39.23,37.15,38.16,51.12,46.33,48.61
+Paraphrase,MELM,789,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed789.jsonl,3,38.07,46.79,41.98,49.61,56.06,52.64
+Paraphrase,MELM,789,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed789.jsonl,4,41.71,48.46,44.83,52.14,58.18,54.99
+Paraphrase,MELM,789,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed789.jsonl,5,42.32,45.81,44.0,50.95,54.64,52.73
+Paraphrase,MELM,789,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed789.jsonl,6,47.32,44.41,45.82,55.88,52.52,54.15
+Paraphrase,MELM,789,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed789.jsonl,7,45.52,46.79,46.14,53.96,54.82,54.39
+Paraphrase,MELM,789,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed789.jsonl,8,47.8,48.46,48.13,54.38,54.91,54.64
+Paraphrase,MELM,789,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed789.jsonl,9,46.26,45.81,46.04,56.55,54.55,55.54
+Paraphrase,MELM,789,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed789.jsonl,10,44.91,44.97,44.94,55.46,54.82,55.14
+Paraphrase,MELM,789,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed789.jsonl,11,49.34,46.93,48.1,58.1,54.55,56.27
+Paraphrase,MELM,789,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed789.jsonl,12,47.18,45.53,46.34,56.86,53.85,55.31
+Paraphrase,MELM,789,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed789.jsonl,13,48.61,46.51,47.54,58.25,55.26,56.72
+Paraphrase,MELM,789,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed789.jsonl,14,47.18,47.91,47.54,55.87,55.97,55.92
+Paraphrase,MELM,789,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed789.jsonl,15,47.12,47.91,47.51,58.02,55.97,56.98
+Paraphrase,MELM,789,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed789.jsonl,16,47.33,48.32,47.82,57.0,56.15,56.57
+Paraphrase,MELM,789,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed789.jsonl,17,47.92,48.32,48.12,56.23,55.88,56.05
+Paraphrase,MELM,789,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed789.jsonl,18,47.44,47.91,47.67,56.53,55.88,56.2
+Paraphrase,MELM,789,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed789.jsonl,19,47.04,47.77,47.4,56.86,56.06,56.46
+Paraphrase,MELM,789,最终：masked-entity 新数据,paraphrase_res_all2_melmfix_key_iter0_seed789.jsonl,20,47.04,47.77,47.4,56.86,56.06,56.46
+Paraphrase,DS2,123,合成预热阶段,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123.jsonl,1,47.14,58.66,52.27,57.27,65.16,60.96
+Paraphrase,DS2,123,合成预热阶段,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123.jsonl,2,48.09,59.92,53.36,57.11,64.63,60.64
+Paraphrase,DS2,123,合成预热阶段,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123.jsonl,3,46.78,59.78,52.48,55.03,64.37,59.33
+Paraphrase,DS2,123,合成预热阶段,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123.jsonl,4,46.63,59.92,52.45,56.25,64.81,60.23
+Paraphrase,DS2,123,合成预热阶段,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123.jsonl,5,46.87,59.64,52.49,56.24,64.99,60.3
+Paraphrase,DS2,123,gold 微调（最终）,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,1,47.47,59.08,52.64,57.77,64.46,60.93
+Paraphrase,DS2,123,gold 微调（最终）,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,2,48.58,57.54,52.69,58.88,63.04,60.89
+Paraphrase,DS2,123,gold 微调（最终）,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,3,58.2,50.56,54.11,65.93,58.36,61.91
+Paraphrase,DS2,123,gold 微调（最终）,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,4,58.78,48.6,53.21,65.81,56.32,60.7
+Paraphrase,DS2,123,gold 微调（最终）,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,5,57.85,51.96,54.75,64.06,60.04,61.98
+Paraphrase,DS2,123,gold 微调（最终）,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,6,56.36,53.21,54.74,63.55,62.42,62.98
+Paraphrase,DS2,123,gold 微调（最终）,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,7,57.42,54.05,55.68,63.77,61.63,62.68
+Paraphrase,DS2,123,gold 微调（最终）,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,8,58.2,55.03,56.57,64.75,62.86,63.8
+Paraphrase,DS2,123,gold 微调（最终）,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,9,58.68,55.73,57.16,64.94,62.07,63.47
+Paraphrase,DS2,123,gold 微调（最终）,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,10,58.27,55.59,56.9,65.03,63.31,64.16
+Paraphrase,DS2,123,gold 微调（最终）,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,11,56.9,55.87,56.38,63.96,63.4,63.68
+Paraphrase,DS2,123,gold 微调（最终）,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,12,56.94,56.15,56.54,63.97,63.57,63.77
+Paraphrase,DS2,123,gold 微调（最终）,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,13,56.48,56.01,56.24,63.94,63.66,63.8
+Paraphrase,DS2,123,gold 微调（最终）,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,14,55.98,55.59,55.78,63.6,63.48,63.54
+Paraphrase,DS2,123,gold 微调（最终）,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,15,56.07,55.45,55.76,63.4,63.4,63.4
+Paraphrase,DS2,123,gold 微调（最终）,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,16,55.99,55.45,55.72,63.51,63.4,63.45
+Paraphrase,DS2,123,gold 微调（最终）,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,17,55.85,55.31,55.58,63.54,63.48,63.51
+Paraphrase,DS2,123,gold 微调（最终）,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,18,55.85,55.31,55.58,63.8,63.57,63.68
+Paraphrase,DS2,123,gold 微调（最终）,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,19,55.85,55.31,55.58,63.74,63.57,63.66
+Paraphrase,DS2,123,gold 微调（最终）,paraphrase_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,20,55.85,55.31,55.58,63.56,63.4,63.48
+INSTRUCTABSA,Origin,123,BS8/LR1e-4/20ep/max_len108,instructabsa_res_all2_origin_mix_sft_iter0_seed123.jsonl,1,37.54,35.34,36.4,48.31,44.21,46.17
+INSTRUCTABSA,Origin,123,BS8/LR1e-4/20ep/max_len108,instructabsa_res_all2_origin_mix_sft_iter0_seed123.jsonl,1,37.54,35.34,36.4,48.31,44.21,46.17
+INSTRUCTABSA,Origin,123,BS8/LR1e-4/20ep/max_len108,instructabsa_res_all2_origin_mix_sft_iter0_seed123.jsonl,2,38.75,24.3,29.87,45.51,31.39,37.15
+INSTRUCTABSA,Origin,123,BS8/LR1e-4/20ep/max_len108,instructabsa_res_all2_origin_mix_sft_iter0_seed123.jsonl,3,50.58,48.6,49.57,59.4,57.29,58.33
+INSTRUCTABSA,Origin,123,BS8/LR1e-4/20ep/max_len108,instructabsa_res_all2_origin_mix_sft_iter0_seed123.jsonl,4,65.67,48.88,56.04,71.52,56.85,63.35
+INSTRUCTABSA,Origin,123,BS8/LR1e-4/20ep/max_len108,instructabsa_res_all2_origin_mix_sft_iter0_seed123.jsonl,5,54.67,50.7,52.61,64.35,61.27,62.77
+INSTRUCTABSA,Origin,123,BS8/LR1e-4/20ep/max_len108,instructabsa_res_all2_origin_mix_sft_iter0_seed123.jsonl,6,61.21,49.58,54.78,67.92,57.65,62.36
+INSTRUCTABSA,Origin,123,BS8/LR1e-4/20ep/max_len108,instructabsa_res_all2_origin_mix_sft_iter0_seed123.jsonl,7,58.62,52.23,55.24,65.61,60.21,62.79
+INSTRUCTABSA,Origin,123,BS8/LR1e-4/20ep/max_len108,instructabsa_res_all2_origin_mix_sft_iter0_seed123.jsonl,8,50.56,50.7,50.63,59.95,60.48,60.21
+INSTRUCTABSA,Origin,123,BS8/LR1e-4/20ep/max_len108,instructabsa_res_all2_origin_mix_sft_iter0_seed123.jsonl,9,58.61,54.19,56.31,66.41,61.72,63.98
+INSTRUCTABSA,Origin,123,BS8/LR1e-4/20ep/max_len108,instructabsa_res_all2_origin_mix_sft_iter0_seed123.jsonl,10,54.25,48.18,51.04,64.98,56.94,60.7
+INSTRUCTABSA,Origin,123,BS8/LR1e-4/20ep/max_len108,instructabsa_res_all2_origin_mix_sft_iter0_seed123.jsonl,11,55.46,52.51,53.95,64.0,60.04,61.95
+INSTRUCTABSA,Origin,123,BS8/LR1e-4/20ep/max_len108,instructabsa_res_all2_origin_mix_sft_iter0_seed123.jsonl,12,55.49,55.73,55.61,64.09,62.33,63.2
+INSTRUCTABSA,Origin,123,BS8/LR1e-4/20ep/max_len108,instructabsa_res_all2_origin_mix_sft_iter0_seed123.jsonl,13,56.55,56.7,56.62,64.74,63.48,64.11
+INSTRUCTABSA,Origin,123,BS8/LR1e-4/20ep/max_len108,instructabsa_res_all2_origin_mix_sft_iter0_seed123.jsonl,14,56.17,56.56,56.37,64.52,63.66,64.09
+INSTRUCTABSA,Origin,123,BS8/LR1e-4/20ep/max_len108,instructabsa_res_all2_origin_mix_sft_iter0_seed123.jsonl,15,55.39,56.01,55.69,62.94,63.22,63.08
+INSTRUCTABSA,Origin,123,BS8/LR1e-4/20ep/max_len108,instructabsa_res_all2_origin_mix_sft_iter0_seed123.jsonl,16,54.5,55.87,55.17,62.01,63.93,62.95
+INSTRUCTABSA,Origin,123,BS8/LR1e-4/20ep/max_len108,instructabsa_res_all2_origin_mix_sft_iter0_seed123.jsonl,17,53.71,55.59,54.63,62.2,64.46,63.31
+INSTRUCTABSA,Origin,123,BS8/LR1e-4/20ep/max_len108,instructabsa_res_all2_origin_mix_sft_iter0_seed123.jsonl,18,54.38,55.45,54.91,63.04,64.1,63.57
+INSTRUCTABSA,Origin,123,BS8/LR1e-4/20ep/max_len108,instructabsa_res_all2_origin_mix_sft_iter0_seed123.jsonl,19,55.01,55.17,55.09,64.0,64.28,64.14
+INSTRUCTABSA,Origin,123,BS8/LR1e-4/20ep/max_len108,instructabsa_res_all2_origin_mix_sft_iter0_seed123.jsonl,20,55.38,55.31,55.35,64.38,63.75,64.06
+INSTRUCTABSA,MELM,123,修正前（旧 MELM 数据，单 seed）,instructabsa_res_all2_melm_key_iter0_seed123.jsonl,1,47.63,40.64,43.86,55.04,49.69,52.23
+INSTRUCTABSA,MELM,123,修正前（旧 MELM 数据，单 seed）,instructabsa_res_all2_melm_key_iter0_seed123.jsonl,2,54.05,44.69,48.93,63.21,52.87,57.58
+INSTRUCTABSA,MELM,123,修正前（旧 MELM 数据，单 seed）,instructabsa_res_all2_melm_key_iter0_seed123.jsonl,3,57.75,47.35,52.03,65.58,53.58,58.98
+INSTRUCTABSA,MELM,123,修正前（旧 MELM 数据，单 seed）,instructabsa_res_all2_melm_key_iter0_seed123.jsonl,4,54.01,50.84,52.37,61.95,57.29,59.53
+INSTRUCTABSA,MELM,123,修正前（旧 MELM 数据，单 seed）,instructabsa_res_all2_melm_key_iter0_seed123.jsonl,5,46.94,49.3,48.09,54.47,59.24,56.76
+INSTRUCTABSA,MELM,123,修正前（旧 MELM 数据，单 seed）,instructabsa_res_all2_melm_key_iter0_seed123.jsonl,6,42.78,44.69,43.72,54.19,56.06,55.11
+INSTRUCTABSA,MELM,123,修正前（旧 MELM 数据，单 seed）,instructabsa_res_all2_melm_key_iter0_seed123.jsonl,7,51.04,47.77,49.35,57.79,53.14,55.37
+INSTRUCTABSA,MELM,123,修正前（旧 MELM 数据，单 seed）,instructabsa_res_all2_melm_key_iter0_seed123.jsonl,8,48.76,46.65,47.68,58.86,54.64,56.67
+INSTRUCTABSA,MELM,123,修正前（旧 MELM 数据，单 seed）,instructabsa_res_all2_melm_key_iter0_seed123.jsonl,9,51.78,48.74,50.22,59.81,55.26,57.44
+INSTRUCTABSA,MELM,123,修正前（旧 MELM 数据，单 seed）,instructabsa_res_all2_melm_key_iter0_seed123.jsonl,10,52.27,45.11,48.43,63.5,54.91,58.89
+INSTRUCTABSA,MELM,123,修正前（旧 MELM 数据，单 seed）,instructabsa_res_all2_melm_key_iter0_seed123.jsonl,11,50.38,45.81,47.99,61.08,55.08,57.93
+INSTRUCTABSA,MELM,123,修正前（旧 MELM 数据，单 seed）,instructabsa_res_all2_melm_key_iter0_seed123.jsonl,12,52.29,46.23,49.07,62.29,54.91,58.36
+INSTRUCTABSA,MELM,123,修正前（旧 MELM 数据，单 seed）,instructabsa_res_all2_melm_key_iter0_seed123.jsonl,13,44.32,39.25,41.63,54.72,48.72,51.54
+INSTRUCTABSA,MELM,123,修正前（旧 MELM 数据，单 seed）,instructabsa_res_all2_melm_key_iter0_seed123.jsonl,14,46.3,41.9,43.99,56.15,50.49,53.17
+INSTRUCTABSA,MELM,123,修正前（旧 MELM 数据，单 seed）,instructabsa_res_all2_melm_key_iter0_seed123.jsonl,15,45.24,43.16,44.17,54.45,51.37,52.87
+INSTRUCTABSA,MELM,123,修正前（旧 MELM 数据，单 seed）,instructabsa_res_all2_melm_key_iter0_seed123.jsonl,16,46.73,42.88,44.72,56.29,50.22,53.08
+INSTRUCTABSA,MELM,123,修正前（旧 MELM 数据，单 seed）,instructabsa_res_all2_melm_key_iter0_seed123.jsonl,17,46.78,41.62,44.05,56.94,49.69,53.07
+INSTRUCTABSA,MELM,123,修正前（旧 MELM 数据，单 seed）,instructabsa_res_all2_melm_key_iter0_seed123.jsonl,18,47.56,42.18,44.71,57.04,49.78,53.16
+INSTRUCTABSA,MELM,123,修正前（旧 MELM 数据，单 seed）,instructabsa_res_all2_melm_key_iter0_seed123.jsonl,19,47.57,42.32,44.79,57.03,49.87,53.21
+INSTRUCTABSA,MELM,123,修正前（旧 MELM 数据，单 seed）,instructabsa_res_all2_melm_key_iter0_seed123.jsonl,20,47.57,42.46,44.87,57.11,50.04,53.35
+INSTRUCTABSA,MELM,123,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed123.jsonl,1,40.61,50.42,44.98,51.25,61.63,55.96
+INSTRUCTABSA,MELM,123,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed123.jsonl,2,40.68,53.35,46.16,53.48,65.16,58.75
+INSTRUCTABSA,MELM,123,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed123.jsonl,3,41.4,55.17,47.31,51.3,64.37,57.1
+INSTRUCTABSA,MELM,123,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed123.jsonl,4,61.39,48.18,53.99,68.04,56.85,61.95
+INSTRUCTABSA,MELM,123,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed123.jsonl,5,50.12,56.7,53.21,58.57,66.49,62.28
+INSTRUCTABSA,MELM,123,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed123.jsonl,6,51.45,52.09,51.77,59.76,60.92,60.33
+INSTRUCTABSA,MELM,123,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed123.jsonl,7,50.51,55.03,52.67,58.57,65.87,62.01
+INSTRUCTABSA,MELM,123,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed123.jsonl,8,50.26,54.05,52.09,60.07,64.63,62.27
+INSTRUCTABSA,MELM,123,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed123.jsonl,9,49.94,56.42,52.98,58.57,65.87,62.01
+INSTRUCTABSA,MELM,123,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed123.jsonl,10,55.26,54.33,54.79,64.78,62.6,63.67
+INSTRUCTABSA,MELM,123,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed123.jsonl,11,50.36,58.1,53.96,59.07,67.37,62.95
+INSTRUCTABSA,MELM,123,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed123.jsonl,12,54.94,52.79,53.85,63.72,61.18,62.43
+INSTRUCTABSA,MELM,123,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed123.jsonl,13,52.87,56.56,54.66,61.18,64.37,62.73
+INSTRUCTABSA,MELM,123,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed123.jsonl,14,54.87,57.4,56.11,62.0,64.63,63.29
+INSTRUCTABSA,MELM,123,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed123.jsonl,15,52.88,58.94,55.75,59.86,65.78,62.68
+INSTRUCTABSA,MELM,123,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed123.jsonl,16,49.75,56.15,52.76,58.94,64.99,61.82
+INSTRUCTABSA,MELM,123,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed123.jsonl,17,51.59,56.56,53.96,60.83,65.08,62.88
+INSTRUCTABSA,MELM,123,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed123.jsonl,18,52.73,56.7,54.64,61.47,64.9,63.14
+INSTRUCTABSA,MELM,123,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed123.jsonl,19,51.88,57.68,54.63,60.47,65.87,63.06
+INSTRUCTABSA,MELM,123,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed123.jsonl,20,51.82,57.68,54.59,60.32,66.14,63.1
+INSTRUCTABSA,MELM,456,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed456.jsonl,1,47.36,52.51,49.8,58.38,58.8,58.59
+INSTRUCTABSA,MELM,456,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed456.jsonl,2,50.84,55.17,52.91,59.65,62.6,61.09
+INSTRUCTABSA,MELM,456,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed456.jsonl,3,42.7,49.86,46.01,55.98,60.39,58.1
+INSTRUCTABSA,MELM,456,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed456.jsonl,4,47.61,47.35,47.48,59.58,58.27,58.92
+INSTRUCTABSA,MELM,456,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed456.jsonl,5,57.87,50.84,54.13,69.53,63.75,66.51
+INSTRUCTABSA,MELM,456,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed456.jsonl,6,51.95,53.91,52.91,63.05,63.22,63.13
+INSTRUCTABSA,MELM,456,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed456.jsonl,7,50.96,55.73,53.24,61.72,66.58,64.06
+INSTRUCTABSA,MELM,456,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed456.jsonl,8,51.77,55.17,53.41,61.53,66.05,63.71
+INSTRUCTABSA,MELM,456,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed456.jsonl,9,53.48,55.87,54.64,61.62,65.16,63.34
+INSTRUCTABSA,MELM,456,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed456.jsonl,10,54.14,53.91,54.02,64.01,64.01,64.01
+INSTRUCTABSA,MELM,456,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed456.jsonl,11,55.7,53.91,54.79,63.53,62.69,63.11
+INSTRUCTABSA,MELM,456,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed456.jsonl,12,51.02,55.87,53.33,59.07,65.08,61.93
+INSTRUCTABSA,MELM,456,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed456.jsonl,13,50.64,55.17,52.81,59.59,64.54,61.97
+INSTRUCTABSA,MELM,456,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed456.jsonl,14,48.21,56.28,51.93,57.98,66.84,62.09
+INSTRUCTABSA,MELM,456,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed456.jsonl,15,49.37,54.47,51.79,59.15,65.43,62.13
+INSTRUCTABSA,MELM,456,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed456.jsonl,16,51.39,54.33,52.82,60.43,65.08,62.67
+INSTRUCTABSA,MELM,456,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed456.jsonl,17,52.28,54.47,53.35,60.68,64.54,62.55
+INSTRUCTABSA,MELM,456,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed456.jsonl,18,54.39,54.47,54.43,62.47,64.01,63.23
+INSTRUCTABSA,MELM,456,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed456.jsonl,19,54.24,54.47,54.36,62.65,63.93,63.28
+INSTRUCTABSA,MELM,456,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed456.jsonl,20,54.31,54.61,54.46,62.85,64.01,63.43
+INSTRUCTABSA,MELM,789,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed789.jsonl,1,34.13,53.91,41.8,44.35,62.16,51.77
+INSTRUCTABSA,MELM,789,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed789.jsonl,2,41.11,48.74,44.6,54.99,60.39,57.56
+INSTRUCTABSA,MELM,789,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed789.jsonl,3,43.44,49.44,46.24,57.57,60.83,59.16
+INSTRUCTABSA,MELM,789,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed789.jsonl,4,42.87,48.32,45.44,56.64,58.44,57.53
+INSTRUCTABSA,MELM,789,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed789.jsonl,5,50.2,52.65,51.4,59.8,62.07,60.91
+INSTRUCTABSA,MELM,789,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed789.jsonl,6,46.97,49.72,48.3,60.48,60.74,60.61
+INSTRUCTABSA,MELM,789,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed789.jsonl,7,46.59,56.28,50.98,57.82,64.1,60.8
+INSTRUCTABSA,MELM,789,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed789.jsonl,8,54.65,52.51,53.56,63.68,61.54,62.59
+INSTRUCTABSA,MELM,789,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed789.jsonl,9,52.01,52.51,52.26,61.2,61.36,61.28
+INSTRUCTABSA,MELM,789,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed789.jsonl,10,49.32,50.56,49.93,60.33,61.45,60.88
+INSTRUCTABSA,MELM,789,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed789.jsonl,11,57.35,50.7,53.82,66.57,60.04,63.13
+INSTRUCTABSA,MELM,789,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed789.jsonl,12,54.02,53.49,53.75,63.88,62.07,62.96
+INSTRUCTABSA,MELM,789,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed789.jsonl,13,50.56,50.56,50.56,61.9,61.63,61.76
+INSTRUCTABSA,MELM,789,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed789.jsonl,14,53.47,49.44,51.38,63.95,60.39,62.12
+INSTRUCTABSA,MELM,789,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed789.jsonl,15,48.05,51.68,49.8,59.53,62.42,60.94
+INSTRUCTABSA,MELM,789,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed789.jsonl,16,47.85,51.26,49.49,60.61,63.13,61.85
+INSTRUCTABSA,MELM,789,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed789.jsonl,17,48.5,51.82,50.1,61.39,63.13,62.25
+INSTRUCTABSA,MELM,789,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed789.jsonl,18,49.01,51.68,50.31,61.39,63.13,62.25
+INSTRUCTABSA,MELM,789,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed789.jsonl,19,49.8,51.82,50.79,61.81,62.69,62.25
+INSTRUCTABSA,MELM,789,最终：masked-entity 新数据,instructabsa_res_all2_melmfix_key_iter0_seed789.jsonl,20,49.46,51.54,50.48,61.76,62.69,62.22
+INSTRUCTABSA,DS2,123,合成预热阶段,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123.jsonl,1,60.59,60.34,60.46,68.4,68.52,68.46
+INSTRUCTABSA,DS2,123,合成预热阶段,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123.jsonl,2,61.88,57.12,59.4,70.9,66.14,68.44
+INSTRUCTABSA,DS2,123,合成预热阶段,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123.jsonl,3,62.29,57.68,59.9,70.46,65.16,67.71
+INSTRUCTABSA,DS2,123,合成预热阶段,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123.jsonl,4,61.32,58.24,59.74,70.39,65.78,68.01
+INSTRUCTABSA,DS2,123,合成预热阶段,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_iter1_noise_seed123.jsonl,5,64.08,58.8,61.33,71.0,65.61,68.2
+INSTRUCTABSA,DS2,123,gold 微调（最终）,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,1,62.02,56.56,59.17,70.38,65.96,68.1
+INSTRUCTABSA,DS2,123,gold 微调（最终）,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,2,65.48,54.05,59.22,73.68,65.34,69.26
+INSTRUCTABSA,DS2,123,gold 微调（最终）,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,3,66.03,53.49,59.1,73.11,63.22,67.8
+INSTRUCTABSA,DS2,123,gold 微调（最终）,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,4,68.27,53.49,59.98,75.16,63.4,68.78
+INSTRUCTABSA,DS2,123,gold 微调（最终）,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,5,64.12,57.4,60.57,70.78,65.96,68.28
+INSTRUCTABSA,DS2,123,gold 微调（最终）,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,6,63.49,59.5,61.43,70.65,67.46,69.02
+INSTRUCTABSA,DS2,123,gold 微调（最终）,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,7,66.34,57.26,61.47,73.85,66.67,70.07
+INSTRUCTABSA,DS2,123,gold 微调（最终）,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,8,67.43,57.26,61.93,73.45,65.78,69.4
+INSTRUCTABSA,DS2,123,gold 微调（最终）,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,9,64.54,56.42,60.21,71.24,65.25,68.11
+INSTRUCTABSA,DS2,123,gold 微调（最终）,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,10,64.94,56.15,60.22,73.94,66.49,70.02
+INSTRUCTABSA,DS2,123,gold 微调（最终）,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,11,64.6,56.84,60.48,73.61,66.84,70.06
+INSTRUCTABSA,DS2,123,gold 微调（最终）,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,12,64.34,56.7,60.28,73.42,66.93,70.03
+INSTRUCTABSA,DS2,123,gold 微调（最终）,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,13,64.05,56.98,60.31,73.8,68.26,70.92
+INSTRUCTABSA,DS2,123,gold 微调（最终）,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,14,64.36,57.26,60.61,72.86,68.35,70.53
+INSTRUCTABSA,DS2,123,gold 微调（最终）,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,15,63.61,57.12,60.19,72.67,68.17,70.35
+INSTRUCTABSA,DS2,123,gold 微调（最终）,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,16,64.25,56.98,60.4,73.45,67.99,70.62
+INSTRUCTABSA,DS2,123,gold 微调（最终）,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,17,64.56,56.98,60.53,73.46,67.55,70.38
+INSTRUCTABSA,DS2,123,gold 微调（最终）,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,18,64.71,56.84,60.52,73.48,67.37,70.3
+INSTRUCTABSA,DS2,123,gold 微调（最终）,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,19,64.65,56.7,60.42,73.48,67.37,70.3
+INSTRUCTABSA,DS2,123,gold 微调（最终）,instructabsa_res_all2_gpt-3.5-turbo-0125_mix_sft_iter1_seed123.jsonl,20,64.6,56.84,60.48,73.37,67.46,70.29

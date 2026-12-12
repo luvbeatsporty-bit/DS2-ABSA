@@ -1,0 +1,687 @@
+
+===== para_melm_correct START 20261122_141835 =====
+CMD: ${CONDA_PREFIX}/envs/ai_env/bin/python train_paraphrase.py --model_path ${HOME}/Desktop/复现论文（2）/models/t5-base --domain res --dataset all --mode synthetic_data --engine melm --num_shots 5 --type key --iter 0 --epochs 20 --batch_size 8 --learning_rate 1e-4 --val_batch_size 64 --max_len 128 --seed 123 --device mps --log_step 30 --num_warmup_steps 0 --max_grad_norm 1.0 --num_workers 4
+MEMGUARD WARMUP: first 90s using hard floor 2.50 GiB (model loading peak tolerated; normal line 3.00 GiB)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${CONDA_PREFIX}/envs/ai_env/lib/python3.10/site-packages/torchvision/io/image.py:14: UserWarning: Failed to load image Python extension: 'dlopen(${CONDA_PREFIX}/envs/ai_env/lib/python3.10/site-packages/torchvision/image.so, 0x0006): Library not loaded: @rpath/libjpeg.9.dylib
+  Referenced from: <0B7EB158-53DC-3403-8A49-22178CAB4612> ${CONDA_PREFIX}/envs/ai_env/lib/python3.10/site-packages/torchvision/image.so
+  Reason: tried: '${CONDA_PREFIX}/envs/ai_env/lib/python3.10/site-packages/torchvision/../../../libjpeg.9.dylib' (no such file), '${CONDA_PREFIX}/envs/ai_env/lib/python3.10/site-packages/torchvision/../../../libjpeg.9.dylib' (no such file), '${CONDA_PREFIX}/envs/ai_env/lib/python3.10/lib-dynload/../../libjpeg.9.dylib' (no such file), '${CONDA_PREFIX}/envs/ai_env/bin/../lib/libjpeg.9.dylib' (no such file)'If you don't plan on using image functionality from `torchvision.io`, you can ignore this warning. Otherwise, there might be something wrong with your environment. Did you have `libjpeg` or `libpng` installed before building `torchvision` from source?
+  warn(
+Family: paraphrase | Domain: res | Iteration: 0 | Training samples: 704
+Batch config: micro_bs=8 x accum=1 = effective_bs=8 | steps/epoch=88 | total_steps=1760
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/DS2-ABSA-main/utils/seq2seq_train.py:177: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=use_bf16, dtype=torch.bfloat16):
+Passing a tuple of `past_key_values` is deprecated and will be removed in Transformers v4.48.0. You should pass an instance of `EncoderDecoderCache` instead, e.g. `past_key_values=EncoderDecoderCache.from_legacy_cache(past_key_values)`.
+MEMGUARD WARMUP END: resuming normal line 3.00 GiB
+Epoch: [1][0/88] Elapsed 0m 5s (remain 6m 38s) Loss: 5.4805 Grad: 16.1954 LR: 0.00009994
+Epoch: [1][30/88] Elapsed 0m 27s (remain 0m 50s) Loss: 1.4255 Grad: 7.4468 LR: 0.00009824
+Epoch: [1][60/88] Elapsed 0m 50s (remain 0m 22s) Loss: 0.8955 Grad: 8.7712 LR: 0.00009653
+Epoch: [1][87/88] Elapsed 1m 10s (remain 0m 0s) Loss: 0.3822 Grad: 4.8564 LR: 0.00009500
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 2)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch 1 - Train loss: 1.637034
+Epoch 1 - Val  Precision: 0.522654 Recall: 0.451117 F1: 0.484258
+Epoch 1 - Test Precision: 0.605970 Recall: 0.538462 F1: 0.570225
+Best checkpoint: res_all5_melm_key_iter0_seed123_best.bin
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 2)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch: [2][0/88] Elapsed 0m 4s (remain 6m 25s) Loss: 0.2921 Grad: 4.8278 LR: 0.00009494
+Epoch: [2][30/88] Elapsed 0m 28s (remain 0m 51s) Loss: 0.2369 Grad: 4.9995 LR: 0.00009324
+Epoch: [2][60/88] Elapsed 0m 50s (remain 0m 22s) Loss: 0.3133 Grad: 4.5089 LR: 0.00009153
+Epoch: [2][87/88] Elapsed 1m 11s (remain 0m 0s) Loss: 0.0384 Grad: 2.4383 LR: 0.00009000
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 3)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch 2 - Train loss: 0.235932
+Epoch 2 - Val  Precision: 0.552352 Recall: 0.508380 F1: 0.529455
+Epoch 2 - Test Precision: 0.656891 Recall: 0.594164 F1: 0.623955
+Best checkpoint: res_all5_melm_key_iter0_seed123_best.bin
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 3)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch: [3][0/88] Elapsed 0m 4s (remain 6m 26s) Loss: 0.0886 Grad: 1.7452 LR: 0.00008994
+Epoch: [3][30/88] Elapsed 0m 27s (remain 0m 50s) Loss: 0.1604 Grad: 4.9595 LR: 0.00008824
+Epoch: [3][60/88] Elapsed 0m 50s (remain 0m 22s) Loss: 0.0331 Grad: 3.3328 LR: 0.00008653
+Epoch: [3][87/88] Elapsed 1m 11s (remain 0m 0s) Loss: 0.0080 Grad: 0.4175 LR: 0.00008500
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 4)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch 3 - Train loss: 0.087980
+Epoch 3 - Val  Precision: 0.546667 Recall: 0.515363 F1: 0.530554
+Epoch 3 - Test Precision: 0.659533 Recall: 0.599469 F1: 0.628069
+Best checkpoint: res_all5_melm_key_iter0_seed123_best.bin
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 4)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch: [4][0/88] Elapsed 0m 4s (remain 6m 27s) Loss: 0.0466 Grad: 4.1233 LR: 0.00008494
+Epoch: [4][30/88] Elapsed 0m 27s (remain 0m 50s) Loss: 0.0205 Grad: 1.2015 LR: 0.00008324
+Epoch: [4][60/88] Elapsed 0m 50s (remain 0m 22s) Loss: 0.0409 Grad: 2.3680 LR: 0.00008153
+Epoch: [4][87/88] Elapsed 1m 11s (remain 0m 0s) Loss: 0.0026 Grad: 0.2175 LR: 0.00008000
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 5)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch 4 - Train loss: 0.071628
+Epoch 4 - Val  Precision: 0.526531 Recall: 0.540503 F1: 0.533425
+Epoch 4 - Test Precision: 0.640639 Recall: 0.638373 F1: 0.639504
+Best checkpoint: res_all5_melm_key_iter0_seed123_best.bin
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 5)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch: [5][0/88] Elapsed 0m 4s (remain 6m 24s) Loss: 0.0206 Grad: 2.1594 LR: 0.00007994
+Epoch: [5][30/88] Elapsed 0m 30s (remain 0m 55s) Loss: 0.0006 Grad: 0.0258 LR: 0.00007824
+Epoch: [5][60/88] Elapsed 0m 56s (remain 0m 25s) Loss: 0.0440 Grad: 5.3104 LR: 0.00007653
+Epoch: [5][87/88] Elapsed 1m 19s (remain 0m 0s) Loss: 0.0031 Grad: 0.1189 LR: 0.00007500
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 6)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch 5 - Train loss: 0.032985
+Epoch 5 - Val  Precision: 0.534435 Recall: 0.541899 F1: 0.538141
+Epoch 5 - Test Precision: 0.629433 Recall: 0.627763 F1: 0.628597
+Best checkpoint: res_all5_melm_key_iter0_seed123_best.bin
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 6)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch: [6][0/88] Elapsed 0m 4s (remain 6m 30s) Loss: 0.0333 Grad: 5.1383 LR: 0.00007494
+Epoch: [6][30/88] Elapsed 0m 28s (remain 0m 52s) Loss: 0.0046 Grad: 0.3098 LR: 0.00007324
+Epoch: [6][60/88] Elapsed 0m 52s (remain 0m 23s) Loss: 0.0030 Grad: 0.3995 LR: 0.00007153
+Epoch: [6][87/88] Elapsed 1m 14s (remain 0m 0s) Loss: 0.0023 Grad: 0.0908 LR: 0.00007000
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 7)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch 6 - Train loss: 0.024626
+Epoch 6 - Val  Precision: 0.537271 Recall: 0.533520 F1: 0.535389
+Epoch 6 - Test Precision: 0.642218 Recall: 0.634836 F1: 0.638506
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 7)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch: [7][0/88] Elapsed 0m 4s (remain 6m 29s) Loss: 0.0017 Grad: 0.1343 LR: 0.00006994
+Epoch: [7][30/88] Elapsed 0m 27s (remain 0m 50s) Loss: 0.0003 Grad: 0.0155 LR: 0.00006824
+Epoch: [7][60/88] Elapsed 0m 50s (remain 0m 22s) Loss: 0.0013 Grad: 0.0433 LR: 0.00006653
+Epoch: [7][87/88] Elapsed 1m 11s (remain 0m 0s) Loss: 0.0026 Grad: 0.3046 LR: 0.00006500
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 8)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch 7 - Train loss: 0.013542
+Epoch 7 - Val  Precision: 0.530864 Recall: 0.540503 F1: 0.535640
+Epoch 7 - Test Precision: 0.618964 Recall: 0.623342 F1: 0.621145
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 8)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch: [8][0/88] Elapsed 0m 4s (remain 6m 28s) Loss: 0.0034 Grad: 2.0648 LR: 0.00006494
+Epoch: [8][30/88] Elapsed 0m 27s (remain 0m 50s) Loss: 0.0012 Grad: 0.0652 LR: 0.00006324
+Epoch: [8][60/88] Elapsed 0m 50s (remain 0m 22s) Loss: 0.0010 Grad: 0.0902 LR: 0.00006153
+Epoch: [8][87/88] Elapsed 1m 11s (remain 0m 0s) Loss: 0.0076 Grad: 0.7219 LR: 0.00006000
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 9)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch 8 - Train loss: 0.007920
+Epoch 8 - Val  Precision: 0.531646 Recall: 0.527933 F1: 0.529783
+Epoch 8 - Test Precision: 0.624555 Recall: 0.620690 F1: 0.622616
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 9)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch: [9][0/88] Elapsed 0m 4s (remain 6m 21s) Loss: 0.0007 Grad: 0.0321 LR: 0.00005994
+Epoch: [9][30/88] Elapsed 0m 27s (remain 0m 50s) Loss: 0.0024 Grad: 0.1491 LR: 0.00005824
+Epoch: [9][60/88] Elapsed 0m 50s (remain 0m 22s) Loss: 0.0006 Grad: 0.0210 LR: 0.00005653
+Epoch: [9][87/88] Elapsed 1m 12s (remain 0m 0s) Loss: 0.0042 Grad: 0.7791 LR: 0.00005500
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 10)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch 9 - Train loss: 0.007821
+Epoch 9 - Val  Precision: 0.565809 Recall: 0.522346 F1: 0.543210
+Epoch 9 - Test Precision: 0.664762 Recall: 0.617153 F1: 0.640073
+Best checkpoint: res_all5_melm_key_iter0_seed123_best.bin
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 10)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch: [10][0/88] Elapsed 0m 5s (remain 6m 32s) Loss: 0.0013 Grad: 0.0492 LR: 0.00005494
+Epoch: [10][30/88] Elapsed 0m 27s (remain 0m 50s) Loss: 0.0043 Grad: 0.9855 LR: 0.00005324
+Epoch: [10][60/88] Elapsed 0m 50s (remain 0m 22s) Loss: 0.0004 Grad: 0.0241 LR: 0.00005153
+Epoch: [10][87/88] Elapsed 1m 11s (remain 0m 0s) Loss: 0.0013 Grad: 0.0732 LR: 0.00005000
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 11)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch 10 - Train loss: 0.012093
+Epoch 10 - Val  Precision: 0.534121 Recall: 0.568436 F1: 0.550744
+Epoch 10 - Test Precision: 0.623939 Recall: 0.649867 F1: 0.636639
+Best checkpoint: res_all5_melm_key_iter0_seed123_best.bin
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 11)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch: [11][0/88] Elapsed 0m 4s (remain 6m 25s) Loss: 0.0186 Grad: 3.2309 LR: 0.00004994
+Epoch: [11][30/88] Elapsed 0m 27s (remain 0m 50s) Loss: 0.0030 Grad: 0.2587 LR: 0.00004824
+Epoch: [11][60/88] Elapsed 0m 50s (remain 0m 22s) Loss: 0.0003 Grad: 0.0100 LR: 0.00004653
+Epoch: [11][87/88] Elapsed 1m 12s (remain 0m 0s) Loss: 0.0008 Grad: 0.0518 LR: 0.00004500
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 12)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch 11 - Train loss: 0.006991
+Epoch 11 - Val  Precision: 0.549575 Recall: 0.541899 F1: 0.545710
+Epoch 11 - Test Precision: 0.649774 Recall: 0.634836 F1: 0.642218
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 12)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch: [12][0/88] Elapsed 0m 5s (remain 6m 39s) Loss: 0.0004 Grad: 0.0196 LR: 0.00004494
+Epoch: [12][30/88] Elapsed 0m 27s (remain 0m 50s) Loss: 0.0008 Grad: 0.0544 LR: 0.00004324
+Epoch: [12][60/88] Elapsed 0m 50s (remain 0m 22s) Loss: 0.0002 Grad: 0.0086 LR: 0.00004153
+Epoch: [12][87/88] Elapsed 1m 12s (remain 0m 0s) Loss: 0.0004 Grad: 0.0203 LR: 0.00004000
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 13)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch 12 - Train loss: 0.006072
+Epoch 12 - Val  Precision: 0.560440 Recall: 0.569832 F1: 0.565097
+Epoch 12 - Test Precision: 0.656475 Recall: 0.645447 F1: 0.650914
+Best checkpoint: res_all5_melm_key_iter0_seed123_best.bin
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 13)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch: [13][0/88] Elapsed 0m 4s (remain 6m 28s) Loss: 0.0002 Grad: 0.0073 LR: 0.00003994
+Epoch: [13][30/88] Elapsed 0m 27s (remain 0m 50s) Loss: 0.0002 Grad: 0.0040 LR: 0.00003824
+Epoch: [13][60/88] Elapsed 0m 50s (remain 0m 22s) Loss: 0.0005 Grad: 0.0395 LR: 0.00003653
+Epoch: [13][87/88] Elapsed 1m 13s (remain 0m 0s) Loss: 0.0007 Grad: 0.0479 LR: 0.00003500
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 14)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch 13 - Train loss: 0.002714
+Epoch 13 - Val  Precision: 0.547425 Recall: 0.564246 F1: 0.555708
+Epoch 13 - Test Precision: 0.648361 Recall: 0.647215 F1: 0.647788
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 14)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch: [14][0/88] Elapsed 0m 5s (remain 6m 35s) Loss: 0.0003 Grad: 0.0110 LR: 0.00003494
+Epoch: [14][30/88] Elapsed 0m 28s (remain 0m 52s) Loss: 0.0021 Grad: 0.2945 LR: 0.00003324
+Epoch: [14][60/88] Elapsed 0m 52s (remain 0m 23s) Loss: 0.0004 Grad: 0.0217 LR: 0.00003153
+Epoch: [14][87/88] Elapsed 1m 14s (remain 0m 0s) Loss: 0.0003 Grad: 0.0220 LR: 0.00003000
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 15)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch 14 - Train loss: 0.002269
+Epoch 14 - Val  Precision: 0.555256 Recall: 0.575419 F1: 0.565158
+Epoch 14 - Test Precision: 0.643979 Recall: 0.652520 F1: 0.648221
+Best checkpoint: res_all5_melm_key_iter0_seed123_best.bin
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 15)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch: [15][0/88] Elapsed 0m 5s (remain 6m 37s) Loss: 0.0018 Grad: 0.1875 LR: 0.00002994
+Epoch: [15][30/88] Elapsed 0m 28s (remain 0m 52s) Loss: 0.0002 Grad: 0.0104 LR: 0.00002824
+Epoch: [15][60/88] Elapsed 0m 52s (remain 0m 23s) Loss: 0.0004 Grad: 0.0160 LR: 0.00002653
+Epoch: [15][87/88] Elapsed 1m 14s (remain 0m 0s) Loss: 0.0007 Grad: 0.0276 LR: 0.00002500
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 16)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch 15 - Train loss: 0.005382
+Epoch 15 - Val  Precision: 0.549451 Recall: 0.558659 F1: 0.554017
+Epoch 15 - Test Precision: 0.653641 Recall: 0.650752 F1: 0.652193
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 16)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch: [16][0/88] Elapsed 0m 5s (remain 6m 32s) Loss: 0.0003 Grad: 0.0127 LR: 0.00002494
+Epoch: [16][30/88] Elapsed 0m 27s (remain 0m 50s) Loss: 0.0006 Grad: 0.0379 LR: 0.00002324
+Epoch: [16][60/88] Elapsed 0m 50s (remain 0m 22s) Loss: 0.0002 Grad: 0.0113 LR: 0.00002153
+Epoch: [16][87/88] Elapsed 1m 12s (remain 0m 0s) Loss: 0.0009 Grad: 0.1136 LR: 0.00002000
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 17)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch 16 - Train loss: 0.003958
+Epoch 16 - Val  Precision: 0.543011 Recall: 0.564246 F1: 0.553425
+Epoch 16 - Test Precision: 0.646394 Recall: 0.657825 F1: 0.652060
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 17)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch: [17][0/88] Elapsed 0m 5s (remain 6m 35s) Loss: 0.0003 Grad: 0.0173 LR: 0.00001994
+Epoch: [17][30/88] Elapsed 0m 27s (remain 0m 50s) Loss: 0.0003 Grad: 0.0154 LR: 0.00001824
+Epoch: [17][60/88] Elapsed 0m 50s (remain 0m 22s) Loss: 0.0020 Grad: 0.3350 LR: 0.00001653
+Epoch: [17][87/88] Elapsed 1m 11s (remain 0m 0s) Loss: 0.0008 Grad: 0.0818 LR: 0.00001500
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 18)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch 17 - Train loss: 0.002905
+Epoch 17 - Val  Precision: 0.522293 Recall: 0.572626 F1: 0.546302
+Epoch 17 - Test Precision: 0.621982 Recall: 0.660477 F1: 0.640652
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 18)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch: [18][0/88] Elapsed 0m 5s (remain 6m 33s) Loss: 0.0001 Grad: 0.0026 LR: 0.00001494
+Epoch: [18][30/88] Elapsed 0m 27s (remain 0m 50s) Loss: 0.0003 Grad: 0.0161 LR: 0.00001324
+Epoch: [18][60/88] Elapsed 0m 50s (remain 0m 22s) Loss: 0.0001 Grad: 0.0031 LR: 0.00001153
+Epoch: [18][87/88] Elapsed 1m 12s (remain 0m 0s) Loss: 0.0003 Grad: 0.0124 LR: 0.00001000
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 19)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch 18 - Train loss: 0.001053
+Epoch 18 - Val  Precision: 0.526110 Recall: 0.562849 F1: 0.543860
+Epoch 18 - Test Precision: 0.632291 Recall: 0.661362 F1: 0.646500
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 19)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch: [19][0/88] Elapsed 0m 4s (remain 6m 31s) Loss: 0.0008 Grad: 0.0427 LR: 0.00000994
+Epoch: [19][30/88] Elapsed 0m 28s (remain 0m 51s) Loss: 0.0003 Grad: 0.0114 LR: 0.00000824
+Epoch: [19][60/88] Elapsed 0m 51s (remain 0m 23s) Loss: 0.0001 Grad: 0.0064 LR: 0.00000653
+Epoch: [19][87/88] Elapsed 1m 13s (remain 0m 0s) Loss: 0.0004 Grad: 0.0699 LR: 0.00000500
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 20)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch 19 - Train loss: 0.001082
+Epoch 19 - Val  Precision: 0.538051 Recall: 0.562849 F1: 0.550171
+Epoch 19 - Test Precision: 0.644521 Recall: 0.660477 F1: 0.652402
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 20)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch: [20][0/88] Elapsed 0m 5s (remain 6m 36s) Loss: 0.0003 Grad: 0.0135 LR: 0.00000494
+Epoch: [20][30/88] Elapsed 0m 27s (remain 0m 50s) Loss: 0.0003 Grad: 0.0052 LR: 0.00000324
+Epoch: [20][60/88] Elapsed 0m 50s (remain 0m 22s) Loss: 0.0004 Grad: 0.0159 LR: 0.00000153
+Epoch: [20][87/88] Elapsed 1m 12s (remain 0m 0s) Loss: 0.0003 Grad: 0.0102 LR: 0.00000000
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 21)
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+${HOME}/Desktop/复现论文（2）/.venv_pkgs/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Epoch 20 - Train loss: 0.001976
+Epoch 20 - Val  Precision: 0.538770 Recall: 0.562849 F1: 0.550546
+Epoch 20 - Test Precision: 0.644464 Recall: 0.658709 F1: 0.651509
+Training state saved: res_all5_melm_key_iter0_seed123_train_state.bin (next epoch 21)
+Best Val F1: 0.565158 | Paired Test F1: 0.648221 | Checkpoint: res_all5_melm_key_iter0_seed123_best.bin
+===== para_melm_correct END 20261122_153643 RC=0 =====

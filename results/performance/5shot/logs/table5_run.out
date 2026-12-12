@@ -1,0 +1,4 @@
+==============================================================
+Cell lap/key/iter0 | Mon Nov 23 11:07:33 CST 2026
+  ckpt : ${AUTODL_TMP}/DS2-ABSA-main/outputs/checkpoints/instructabsa/lap_all5_gpt-3.5-turbo-0125_key_iter0_seed123_best.bin
+  data : ${AUTODL_TMP}/DS2-ABSA-main/data_synthetic_norm/lap/all5_gpt-3.5-turbo-0125_key.json

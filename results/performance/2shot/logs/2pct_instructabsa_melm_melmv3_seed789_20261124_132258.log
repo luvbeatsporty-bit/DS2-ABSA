@@ -1,0 +1,39 @@
+TF32 kernels enabled.
+cuDNN benchmark enabled.
+Family: instructabsa | Domain: res | Iteration: 0 | Training samples: 229
+Batch config: micro_bs=8 x accum=1 = effective_bs=8 | steps/epoch=29 | total_steps=580
+${AUTODL_TMP}/DS2-ABSA-main/utils/seq2seq_train.py:243: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=use_bf16, dtype=torch.bfloat16):
+Passing a tuple of `past_key_values` is deprecated and will be removed in Transformers v4.48.0. You should pass an instance of `EncoderDecoderCache` instead, e.g. `past_key_values=EncoderDecoderCache.from_legacy_cache(past_key_values)`.
+Epoch: [1][0/29] Elapsed 0m 1s (remain 0m 37s) Loss: 1.5488 Grad: 9.5394 LR: 0.00009983
+Epoch: [1][20/29] Elapsed 0m 8s (remain 0m 3s) Loss: 0.0379 Grad: 0.8441 LR: 0.00009638
+Epoch: [1][28/29] Elapsed 0m 11s (remain 0m 0s) Loss: 0.0714 Grad: 1.3822 LR: 0.00009500
+Training state saved: res_all2_melmv3_key_iter0_seed789_train_state.bin (next epoch 2)
+Epoch 1 - Train loss: 0.377412
+Epoch 1 - Val  Precision: 0.560201 Recall: 0.467877 F1: 0.509893
+Epoch 1 - Test Precision: 0.613237 Recall: 0.524315 F1: 0.565300
+Epoch 1 - Val  Asp F1: 0.668698 Senti macro-F1: 0.287359 Pair F1: 0.509893
+Epoch 1 - Test Asp F1: 0.691464 Senti macro-F1: 0.300956 Pair F1: 0.565300
+Epoch metrics appended: ${AUTODL_TMP}/DS2-ABSA-main/outputs/metrics/instructabsa_res_all2_melmv3_key_iter0_seed789.jsonl
+Traceback (most recent call last):
+  File "${CONDA_PREFIX}/lib/python3.12/site-packages/torch/serialization.py", line 850, in save
+    _save(
+  File "${CONDA_PREFIX}/lib/python3.12/site-packages/torch/serialization.py", line 1114, in _save
+    zip_file.write_record(name, storage, num_bytes)
+RuntimeError: [enforce fail at inline_container.cc:778] . PytorchStreamWriter failed writing file data/315: file write failed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "${AUTODL_TMP}/DS2-ABSA-main/train_instructabsa.py", line 5, in <module>
+    run("instructabsa")
+  File "${AUTODL_TMP}/DS2-ABSA-main/utils/seq2seq_train.py", line 678, in run
+    if not evaluate_and_record(epoch, loss):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "${AUTODL_TMP}/DS2-ABSA-main/utils/seq2seq_train.py", line 641, in evaluate_and_record
+    torch.save(
+  File "${CONDA_PREFIX}/lib/python3.12/site-packages/torch/serialization.py", line 849, in save
+    with _open_zipfile_writer(f) as opened_zipfile:
+  File "${CONDA_PREFIX}/lib/python3.12/site-packages/torch/serialization.py", line 690, in __exit__
+    self.file_like.write_end_of_file()
+RuntimeError: [enforce fail at inline_container.cc:603] . unexpected pos 1381794752 vs 1381794640

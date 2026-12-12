@@ -1,0 +1,57 @@
+# ===== 模型权重与训练状态（不上传）=====
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+train_state.bin
+checkpoints/
+models_cache/
+
+# ===== 原始数据与合成数据（另行获取，见 data/README.md）=====
+data/*.json
+data/**/*.json
+!data/README.md
+
+# ===== 依赖与构建产物 =====
+node_modules/
+dist/
+build/
+*.egg-info/
+__pycache__/
+*.py[cod]
+*.egg
+.venv/
+venv/
+env/
+
+# ===== 缓存与临时文件 =====
+*.tmp
+*.log.tmp
+*.swp
+*~
+.cache/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# ===== 内部工作与审计文件（不上传）=====
+.workbuddy/
+_audit/
+*.genie
+backups/
+*.backup
+
+# ===== 本地真实数据/隐私 =====
+data/uploads/
+data/results/
+qa_phase*/
+*.db
+.env
+.env.*
+
+# ===== 大型结果明细（按需，见各实验 README）=====
+# 逐样本预测 CSV 与训练日志为可复核证据，默认保留；
+# 如需进一步减小体积，可取消注释以下行：
+# results/**/predictions/
+# results/ablation/logs/

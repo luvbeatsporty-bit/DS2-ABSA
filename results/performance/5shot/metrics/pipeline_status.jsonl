@@ -1,0 +1,49 @@
+{"ts":"2026-11-22T23:56:19","stage":"1","status":"waiting","detail":"waiting for stage1 completion marker in logs/baselines/inst_pipeline_stage1_retry.out"}
+{"ts":"2026-11-23T00:10:02","stage":"1","status":"done","detail":"teacher T0 checkpoint=res_all5_gpt-3.5-turbo-0125_mix_sft_iter0_seed123_best.bin"}
+{"ts":"2026-11-23T00:22:43","stage":"2","status":"done","detail":"predictions=outputs/predictions/instructabsa/res_all5_gpt-3.5-turbo-0125_mix_iter1.csv"}
+{"ts":"2026-11-23T01:51:01","stage":"3","status":"done","detail":"iter1 student checkpoint=res_all5_gpt-3.5-turbo-0125_mix_iter1_noise_seed123_best.bin"}
+{"ts":"2026-11-23T02:14:01","stage":"4","status":"done","detail":"final teacher T1 checkpoint=res_all5_gpt-3.5-turbo-0125_mix_sft_iter1_seed123_best.bin"}
+{"ts":"2026-11-23T02:14:01","stage":"all","status":"done","detail":"stage1-4 complete; final checkpoint=res_all5_gpt-3.5-turbo-0125_mix_sft_iter1_seed123_best.bin"}
+{"ts":"2026-11-23T02:14:16","stage":"inst_melm","status":"start","detail":"launched scripts/train_instructabsa_melm.sh"}
+{"ts":"2026-11-23T02:14:16","stage":"inst_melm","status":"start","detail":"BS8 LR1e-4 20ep, engine=melm type=key, log=${AUTODL_TMP}/DS2-ABSA-main/outputs/../logs/baselines/instructabsa_melm_20261123_021416.log"}
+{"ts":"2026-11-23T02:46:16","stage":"inst_melm","status":"done","detail":"best=res_all5_melm_key_iter0_seed123_best.bin"}
+{"ts":"2026-11-23T02:46:16","stage":"inst_melm","status":"done","detail":"scripts/train_instructabsa_melm.sh completed"}
+{"ts":"2026-11-23T02:46:16","stage":"para_ds2_all","status":"start","detail":"launched scripts/train_paraphrase_ds2_full.sh"}
+{"ts":"2026-11-23T02:46:16","stage":"para_ds2_syn","status":"start","detail":"5ep effBS32 LR3e-5, log=${AUTODL_TMP}/DS2-ABSA-main/outputs/../logs/baselines/paraphrase_ds2_syn_20261123_024616.log"}
+{"ts":"2026-11-23T02:46:26","stage":"para_ds2_syn","status":"done","detail":"best=res_all5_gpt-3.5-turbo-0125_mix_iter1_noise_seed123_best.bin"}
+{"ts":"2026-11-23T02:46:26","stage":"para_ds2_gold","status":"start","detail":"20ep BS8 LR1e-4, pre=res_all5_gpt-3.5-turbo-0125_mix_iter1_noise_seed123_best.bin, log=${AUTODL_TMP}/DS2-ABSA-main/outputs/../logs/baselines/paraphrase_ds2_gold_20261123_024616.log"}
+{"ts":"2026-11-23T02:56:11","stage":"para_ds2_gold","status":"done","detail":"final teacher=res_all5_gpt-3.5-turbo-0125_mix_sft_iter1_seed123_best.bin"}
+{"ts":"2026-11-23T02:56:11","stage":"para_ds2_all","status":"done","detail":"final checkpoint=res_all5_gpt-3.5-turbo-0125_mix_sft_iter1_seed123_best.bin"}
+{"ts":"2026-11-23T02:56:11","stage":"para_ds2_all","status":"done","detail":"scripts/train_paraphrase_ds2_full.sh completed"}
+{"ts":"2026-11-23T02:56:11","stage":"tagbert_origin","status":"start","detail":"launched scripts/train_tagbert_baselines.sh"}
+{"ts":"2026-11-23T02:56:11","stage":"tagbert_origin","status":"start","detail":"BS8 LR5e-6 20ep, log=${AUTODL_TMP}/DS2-ABSA-main/outputs/../logs/baselines/tagbert_origin_20261123_025611.log"}
+{"ts":"2026-11-23T03:00:00","stage":"tagbert_origin","status":"done","detail":"best=res_all5_origin_mix_sft_iter0_seed123_best.bin"}
+{"ts":"2026-11-23T03:00:00","stage":"tagbert_origin","status":"done","detail":"scripts/train_tagbert_baselines.sh completed"}
+{"ts":"2026-11-23T03:00:00","stage":"tagbert_melm","status":"start","detail":"launched scripts/train_tagbert_baselines.sh"}
+{"ts":"2026-11-23T03:00:00","stage":"tagbert_melm","status":"start","detail":"BS8 LR5e-6 20ep, log=${AUTODL_TMP}/DS2-ABSA-main/outputs/../logs/baselines/tagbert_melm_20261123_030000.log"}
+{"ts":"2026-11-23T03:08:41","stage":"tagbert_melm","status":"done","detail":"best=res_all5_melm_key_iter0_seed123_best.bin"}
+{"ts":"2026-11-23T03:08:41","stage":"tagbert_melm","status":"done","detail":"scripts/train_tagbert_baselines.sh completed"}
+{"ts":"2026-11-23T03:08:41","stage":"tagbert_ds2_all","status":"start","detail":"launched scripts/train_tagbert_ds2_full.sh"}
+{"ts":"2026-11-23T03:08:41","stage":"tagbert_ds2_syn0","status":"start","detail":"5ep BS32 LR3e-6, log=${AUTODL_TMP}/DS2-ABSA-main/outputs/../logs/baselines/tagbert_ds2_syn0_20261123_030841.log"}
+{"ts":"2026-11-23T03:27:51","stage":"tagbert_ds2_syn0","status":"done","detail":"best=res_all5_gpt-3.5-turbo-0125_mix_iter0_seed123_best.bin"}
+{"ts":"2026-11-23T03:27:51","stage":"tagbert_ds2_sft0","status":"start","detail":"20ep BS8 LR5e-6, pre=res_all5_gpt-3.5-turbo-0125_mix_iter0_seed123_best.bin"}
+{"ts":"2026-11-23T03:31:28","stage":"tagbert_ds2_sft0","status":"done","detail":"teacher T0=res_all5_gpt-3.5-turbo-0125_mix_sft_iter0_seed123_best.bin"}
+{"ts":"2026-11-23T03:31:28","stage":"tagbert_ds2_infer","status":"start","detail":"checkpoint=res_all5_gpt-3.5-turbo-0125_mix_sft_iter0_seed123_best.bin"}
+{"ts":"2026-11-23T03:32:15","stage":"tagbert_ds2_infer","status":"done","detail":"predictions=outputs/predictions/tagbert/res_all5_gpt-3.5-turbo-0125_mix_iter1.csv"}
+{"ts":"2026-11-23T03:32:15","stage":"tagbert_ds2_syn1","status":"start","detail":"refine + 5ep BS32 LR3e-6"}
+{"ts":"2026-11-23T03:50:50","stage":"tagbert_ds2_syn1","status":"done","detail":"best=res_all5_gpt-3.5-turbo-0125_mix_iter1_noise_seed123_best.bin"}
+{"ts":"2026-11-23T03:50:50","stage":"tagbert_ds2_sft1","status":"start","detail":"20ep BS8 LR5e-6, pre=res_all5_gpt-3.5-turbo-0125_mix_iter1_noise_seed123_best.bin"}
+{"ts":"2026-11-23T03:54:28","stage":"tagbert_ds2_sft1","status":"done","detail":"final teacher=res_all5_gpt-3.5-turbo-0125_mix_sft_iter1_seed123_best.bin"}
+{"ts":"2026-11-23T03:54:28","stage":"tagbert_ds2_all","status":"done","detail":"scripts/train_tagbert_ds2_full.sh completed"}
+{"ts":"2026-11-23T08:36:25","stage":"inst_origin","status":"start","detail":"gold 122, BS8 LR1e-4 20ep, log=${AUTODL_TMP}/DS2-ABSA-main/outputs/../logs/baselines/instructabsa_origin_20261123_083625.log"}
+{"ts":"2026-11-23T08:45:02","stage":"inst_origin","status":"start","detail":"gold 122, BS8 LR1e-4 20ep, log=${AUTODL_TMP}/DS2-ABSA-main/outputs/../logs/baselines/instructabsa_origin_20261123_084502.log"}
+{"ts":"2026-11-23T09:02:55","stage":"inst_origin","status":"done","detail":"best=res_all5_origin_mix_sft_iter0_seed123_best.bin"}
+{"ts":"2026-11-23T09:54:23","stage":"tagbert_diag10x_syn0","status":"start","detail":"5ep BS32 LR3e-5"}
+{"ts":"2026-11-23T10:13:45","stage":"tagbert_diag10x_syn0","status":"done","detail":"best=res_all5_gpt-3.5-turbo-0125_mix_iter0_seed123_diag10x_best.bin"}
+{"ts":"2026-11-23T10:13:45","stage":"tagbert_diag10x_sft0","status":"start","detail":"20ep BS8 LR5e-5"}
+{"ts":"2026-11-23T10:17:32","stage":"tagbert_diag10x_sft0","status":"done","detail":"teacher T0=res_all5_gpt-3.5-turbo-0125_mix_sft_iter0_seed123_diag10x_best.bin"}
+{"ts":"2026-11-23T10:17:32","stage":"tagbert_diag10x_infer","status":"start","detail":"checkpoint=res_all5_gpt-3.5-turbo-0125_mix_sft_iter0_seed123_diag10x_best.bin"}
+{"ts":"2026-11-23T10:18:30","stage":"tagbert_diag10x_infer","status":"done","detail":"predictions written"}
+{"ts":"2026-11-23T10:18:30","stage":"tagbert_diag10x_syn1","status":"start","detail":"refine + 5ep BS32 LR3e-5"}
+{"ts":"2026-11-23T10:37:46","stage":"tagbert_diag10x_syn1","status":"done","detail":"best=res_all5_gpt-3.5-turbo-0125_mix_iter1_noise_seed123_diag10x_best.bin"}
+{"ts":"2026-11-23T10:37:46","stage":"tagbert_diag10x_sft1","status":"start","detail":"20ep BS8 LR5e-5"}
